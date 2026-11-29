@@ -516,5 +516,20 @@ export const localizedBlogArticles = [
     "slug": "b2b-influencer-platform-expertise-coverage",
     "date": "2026-10-15",
     "topic": "discovery"
+  },
+  {
+    "slug": "influencer-contract-template-statement-of-work",
+    "date": "2026-10-23",
+    "topic": "commercial"
+  },
+  {
+    "slug": "instagram-followers-check-change-log",
+    "date": "2026-10-22",
+    "topic": "analytics"
+  },
+  {
+    "slug": "influencer-marketing-tools-team-rollout",
+    "date": "2026-10-15",
+    "topic": "campaign"
   }
 ];
