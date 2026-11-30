@@ -1,0 +1,486 @@
+[
+  {
+    "slug": "post-on-youtube-creator-sponsored-upload",
+    "sources": [
+      {
+        "id": "upload",
+        "terms": [
+          "YouTube 上传说明",
+          "YouTube upload instructions"
+        ],
+        "label": [
+          "YouTube 上传说明",
+          "YouTube upload instructions"
+        ],
+        "url": "https://support.google.com/youtube/answer/57407?hl=en",
+        "usedInSections": [
+          1,
+          3,
+          5
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "paid",
+        "terms": [
+          "YouTube 付费推广说明",
+          "YouTube paid-promotion guidance"
+        ],
+        "label": [
+          "YouTube 付费推广说明",
+          "YouTube paid-promotion guidance"
+        ],
+        "url": "https://support.google.com/youtube/answer/154235?hl=en",
+        "usedInSections": [
+          5
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "ftc",
+        "terms": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "label": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "usedInSections": [
+          5
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      }
+    ]
+  },
+  {
+    "slug": "twitch-subscriber-leaderboard-following-list",
+    "sources": [
+      {
+        "id": "tracker",
+        "terms": [
+          "TwitchTracker 订阅榜入口",
+          "TwitchTracker subscriber leaderboard"
+        ],
+        "label": [
+          "TwitchTracker 订阅榜入口",
+          "TwitchTracker subscriber leaderboard"
+        ],
+        "url": "https://twitchtracker.com/subscribers",
+        "usedInSections": [
+          1
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "charts",
+        "terms": [
+          "Streams Charts 方法说明",
+          "Streams Charts methodology"
+        ],
+        "label": [
+          "Streams Charts 方法说明",
+          "Streams Charts methodology"
+        ],
+        "url": "https://streamscharts.com/methodology",
+        "usedInSections": [
+          3
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "twitch",
+        "terms": [
+          "Twitch 内容浏览说明",
+          "Twitch content-browsing guidance"
+        ],
+        "label": [
+          "Twitch 内容浏览说明",
+          "Twitch content-browsing guidance"
+        ],
+        "url": "https://help.twitch.tv/s/article/how-to-customize-content?language=en_US",
+        "usedInSections": [
+          2
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "api",
+        "terms": [
+          "Twitch 关注频道接口说明",
+          "Twitch followed-channels documentation"
+        ],
+        "label": [
+          "Twitch 关注频道接口说明",
+          "Twitch followed-channels documentation"
+        ],
+        "url": "https://dev.twitch.tv/docs/api/reference/channels/#get-followed-channels",
+        "usedInSections": [
+          5
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      }
+    ]
+  },
+  {
+    "slug": "traackr-creator-platform-evaluation",
+    "sources": [
+      {
+        "id": "traackr",
+        "terms": [
+          "Traackr 官网介绍",
+          "Traackr product description"
+        ],
+        "label": [
+          "Traackr 官网介绍",
+          "Traackr product description"
+        ],
+        "url": "https://www.traackr.com/",
+        "usedInSections": [
+          1
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "pricing",
+        "terms": [
+          "Traackr 报价入口",
+          "Traackr pricing page"
+        ],
+        "label": [
+          "Traackr 报价入口",
+          "Traackr pricing page"
+        ],
+        "url": "https://www.traackr.com/pricing",
+        "usedInSections": [
+          4
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "privacy",
+        "terms": [
+          "Traackr 达人隐私说明",
+          "Traackr influencer privacy notice"
+        ],
+        "label": [
+          "Traackr 达人隐私说明",
+          "Traackr influencer privacy notice"
+        ],
+        "url": "https://www.traackr.com/legal/influencer-privacy-notice",
+        "usedInSections": [
+          3
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "quickkol",
+        "terms": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "label": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "url": "https://www.quickkol.com/",
+        "usedInSections": [
+          5
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      }
+    ]
+  },
+  {
+    "slug": "superfiliate-creator-affiliate-program-fit",
+    "sources": [
+      {
+        "id": "super",
+        "terms": [
+          "Superfiliate 官网介绍",
+          "Superfiliate product description"
+        ],
+        "label": [
+          "Superfiliate 官网介绍",
+          "Superfiliate product description"
+        ],
+        "url": "https://www.superfiliate.com/",
+        "usedInSections": [
+          1
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "ftc",
+        "terms": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "label": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "usedInSections": [
+          4
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "quickkol",
+        "terms": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "label": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "url": "https://www.quickkol.com/",
+        "usedInSections": [
+          5
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      }
+    ]
+  },
+  {
+    "slug": "relationship-marketing-modes-creator-partnerships",
+    "sources": [
+      {
+        "id": "ama",
+        "terms": [
+          "AMA 的营销定义说明",
+          "AMA marketing definitions"
+        ],
+        "label": [
+          "AMA 的营销定义说明",
+          "AMA marketing definitions"
+        ],
+        "url": "https://www.ama.org/the-definition-of-marketing-what-is-marketing/",
+        "usedInSections": [
+          1
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "framework",
+        "terms": [
+          "Tilburg 大学关系营销研究中的框架讨论",
+          "Tilburg University discussion of relationship-marketing frameworks"
+        ],
+        "label": [
+          "Tilburg 大学关系营销研究中的框架讨论",
+          "Tilburg University discussion of relationship-marketing frameworks"
+        ],
+        "url": "https://pure.uvt.nl/ws/portalfiles/portal/1391396/Kakeeto_relationship_NIEUW_01-02-2012.pdf",
+        "usedInSections": [
+          2
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Indexed excerpt reviewed;PDF403,not full-text review"
+      },
+      {
+        "id": "ftc",
+        "terms": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "label": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "usedInSections": [
+          4
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      }
+    ]
+  },
+  {
+    "slug": "instagram-followers-youtube-subscribers-brand-comparison",
+    "sources": [
+      {
+        "id": "audience",
+        "terms": [
+          "YouTube 受众报告说明",
+          "YouTube audience-report documentation"
+        ],
+        "label": [
+          "YouTube 受众报告说明",
+          "YouTube audience-report documentation"
+        ],
+        "url": "https://support.google.com/youtube/answer/9314416?hl=en",
+        "usedInSections": [
+          1
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "explore",
+        "terms": [
+          "Meta 的 Explore 推荐系统说明",
+          "Meta Explore recommendation-system explanation"
+        ],
+        "label": [
+          "Meta 的 Explore 推荐系统说明",
+          "Meta Explore recommendation-system explanation"
+        ],
+        "url": "https://engineering.fb.com/2023/08/09/ml-applications/scaling-instagram-explore-recommendations-system/",
+        "usedInSections": [
+          1
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "quickkol",
+        "terms": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "label": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "url": "https://www.quickkol.com/",
+        "usedInSections": [
+          6
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      }
+    ]
+  },
+  {
+    "slug": "college-fashionista-community-brand-partnerships",
+    "sources": [
+      {
+        "id": "college",
+        "terms": [
+          "College Fashionista 社区介绍",
+          "College Fashionista community description"
+        ],
+        "label": [
+          "College Fashionista 社区介绍",
+          "College Fashionista community description"
+        ],
+        "url": "https://www.collegefashionista.com/about-us/",
+        "usedInSections": [
+          1
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "apply",
+        "terms": [
+          "College Fashionista 申请页",
+          "College Fashionista application page"
+        ],
+        "label": [
+          "College Fashionista 申请页",
+          "College Fashionista application page"
+        ],
+        "url": "https://www.collegefashionista.com/apply",
+        "usedInSections": [
+          2
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "ftc",
+        "terms": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "label": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "usedInSections": [
+          4
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      }
+    ]
+  },
+  {
+    "slug": "leofame-free-tiktok-likes-claims-data-literacy",
+    "sources": [
+      {
+        "id": "tiktok",
+        "terms": [
+          "TikTok 虚假互动说明",
+          "TikTok fake-engagement explanation"
+        ],
+        "label": [
+          "TikTok 虚假互动说明",
+          "TikTok fake-engagement explanation"
+        ],
+        "url": "https://newsroom.tiktok.com/how-tiktok-counters-deceptive-behaviour",
+        "usedInSections": [
+          3
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "phishing",
+        "terms": [
+          "FTC 网络钓鱼说明",
+          "FTC phishing guidance"
+        ],
+        "label": [
+          "FTC 网络钓鱼说明",
+          "FTC phishing guidance"
+        ],
+        "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams",
+        "usedInSections": [
+          2
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      },
+      {
+        "id": "ftc",
+        "terms": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "label": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "usedInSections": [
+          8
+        ],
+        "observed_at": "2026-11-30",
+        "note": "Public page or current indexed text;see NOTES and raw records"
+      }
+    ]
+  }
+]

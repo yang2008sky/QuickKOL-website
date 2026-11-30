@@ -1,0 +1,1209 @@
+{
+  "date": "2026-11-30",
+  "pages": 32,
+  "results": [
+    {
+      "slug": "post-on-youtube-creator-sponsored-upload",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/post-on-youtube-creator-sponsored-upload/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/post-on-youtube-creator-sponsored-upload.jpg",
+          "alt": "视频窗口与上传箭头的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/post-on-youtube-creator-sponsored-upload.zh.svg",
+          "alt": "批准文件，上传与设置，公开页复核",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "post-on-youtube-creator-sponsored-upload",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/post-on-youtube-creator-sponsored-upload/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/post-on-youtube-creator-sponsored-upload.jpg",
+          "alt": "Editorial illustration of a video window and upload arrow",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/post-on-youtube-creator-sponsored-upload.en.svg",
+          "alt": "Task checks: Approved cut, Upload and settings, Check the watch page",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "twitch-subscriber-leaderboard-following-list",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/twitch-subscriber-leaderboard-following-list/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/twitch-subscriber-leaderboard-following-list.jpg",
+          "alt": "频道列表与耳机的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/twitch-subscriber-leaderboard-following-list.zh.svg",
+          "alt": "订阅榜入口，核对数据口径，研究具体节目",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 4
+    },
+    {
+      "slug": "twitch-subscriber-leaderboard-following-list",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/twitch-subscriber-leaderboard-following-list/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/twitch-subscriber-leaderboard-following-list.jpg",
+          "alt": "Editorial illustration of channel records and headphones",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/twitch-subscriber-leaderboard-following-list.en.svg",
+          "alt": "Task checks: Ranking entry point, Check metric scope, Review the programme",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 4
+    },
+    {
+      "slug": "traackr-creator-platform-evaluation",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/traackr-creator-platform-evaluation/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/traackr-creator-platform-evaluation.jpg",
+          "alt": "人物卡片与放大镜的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/traackr-creator-platform-evaluation.zh.svg",
+          "alt": "写清任务，演示具体流程，记录采购缺口",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 4
+    },
+    {
+      "slug": "traackr-creator-platform-evaluation",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/traackr-creator-platform-evaluation/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/traackr-creator-platform-evaluation.jpg",
+          "alt": "Editorial illustration of creator cards and a magnifier",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/traackr-creator-platform-evaluation.en.svg",
+          "alt": "Task checks: Define the job, Demonstrate the work, Record buying gaps",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 4
+    },
+    {
+      "slug": "superfiliate-creator-affiliate-program-fit",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/superfiliate-creator-affiliate-program-fit/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/superfiliate-creator-affiliate-program-fit.jpg",
+          "alt": "商品箱与创作者页面的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/superfiliate-creator-affiliate-program-fit.zh.svg",
+          "alt": "约定内容与报酬，核对授权与订单，确认结算范围",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "superfiliate-creator-affiliate-program-fit",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/superfiliate-creator-affiliate-program-fit/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/superfiliate-creator-affiliate-program-fit.jpg",
+          "alt": "Editorial illustration of a product box and creator page",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/superfiliate-creator-affiliate-program-fit.en.svg",
+          "alt": "Task checks: Agree work and payment, Inspect rights and orders, Confirm settlement",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "relationship-marketing-modes-creator-partnerships",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/relationship-marketing-modes-creator-partnerships/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/relationship-marketing-modes-creator-partnerships.jpg",
+          "alt": "三位人物相连的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/relationship-marketing-modes-creator-partnerships.zh.svg",
+          "alt": "约定要完成的事，响应与持续跟进，共同决定下一步",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "relationship-marketing-modes-creator-partnerships",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/relationship-marketing-modes-creator-partnerships/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/relationship-marketing-modes-creator-partnerships.jpg",
+          "alt": "Editorial illustration of three connected people",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/relationship-marketing-modes-creator-partnerships.en.svg",
+          "alt": "Task checks: Agree the contribution, Respond and follow up, Choose the next action",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "instagram-followers-youtube-subscribers-brand-comparison",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/instagram-followers-youtube-subscribers-brand-comparison/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-followers-youtube-subscribers-brand-comparison.jpg",
+          "alt": "竖屏与横屏视频画面的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-followers-youtube-subscribers-brand-comparison.zh.svg",
+          "alt": "定义内容任务，检查平台内作品，保留比较分母",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "instagram-followers-youtube-subscribers-brand-comparison",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/instagram-followers-youtube-subscribers-brand-comparison/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-followers-youtube-subscribers-brand-comparison.jpg",
+          "alt": "Editorial illustration of portrait and landscape viewing",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-followers-youtube-subscribers-brand-comparison.en.svg",
+          "alt": "Task checks: Define the content job, Inspect actual work, Keep the denominator",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "college-fashionista-community-brand-partnerships",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/college-fashionista-community-brand-partnerships/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/college-fashionista-community-brand-partnerships.jpg",
+          "alt": "服装与手提袋的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/college-fashionista-community-brand-partnerships.zh.svg",
+          "alt": "找到官方入口，区分会员与委托，确认具体参与者",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "college-fashionista-community-brand-partnerships",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/college-fashionista-community-brand-partnerships/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/college-fashionista-community-brand-partnerships.jpg",
+          "alt": "Editorial illustration of clothing and a tote bag",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/college-fashionista-community-brand-partnerships.en.svg",
+          "alt": "Task checks: Find the official route, Separate membership and work, Confirm participants",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "leofame-free-tiktok-likes-claims-data-literacy",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/leofame-free-tiktok-likes-claims-data-literacy/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/leofame-free-tiktok-likes-claims-data-literacy.jpg",
+          "alt": "计数图与盾牌的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/leofame-free-tiktok-likes-claims-data-literacy.zh.svg",
+          "alt": "保留承诺原话，区分权限与来源，写明事实与未知",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "leofame-free-tiktok-likes-claims-data-literacy",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/leofame-free-tiktok-likes-claims-data-literacy/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/leofame-free-tiktok-likes-claims-data-literacy.jpg",
+          "alt": "Editorial illustration of a counter chart and shield",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/leofame-free-tiktok-likes-claims-data-literacy.en.svg",
+          "alt": "Task checks: Preserve the exact claim, Separate access and source, State facts and unknowns",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "post-on-youtube-creator-sponsored-upload",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/post-on-youtube-creator-sponsored-upload/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/post-on-youtube-creator-sponsored-upload.jpg",
+          "alt": "视频窗口与上传箭头的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/post-on-youtube-creator-sponsored-upload.zh.svg",
+          "alt": "批准文件，上传与设置，公开页复核",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "post-on-youtube-creator-sponsored-upload",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/post-on-youtube-creator-sponsored-upload/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/post-on-youtube-creator-sponsored-upload.jpg",
+          "alt": "Editorial illustration of a video window and upload arrow",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/post-on-youtube-creator-sponsored-upload.en.svg",
+          "alt": "Task checks: Approved cut, Upload and settings, Check the watch page",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "twitch-subscriber-leaderboard-following-list",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/twitch-subscriber-leaderboard-following-list/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/twitch-subscriber-leaderboard-following-list.jpg",
+          "alt": "频道列表与耳机的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/twitch-subscriber-leaderboard-following-list.zh.svg",
+          "alt": "订阅榜入口，核对数据口径，研究具体节目",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 4
+    },
+    {
+      "slug": "twitch-subscriber-leaderboard-following-list",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/twitch-subscriber-leaderboard-following-list/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/twitch-subscriber-leaderboard-following-list.jpg",
+          "alt": "Editorial illustration of channel records and headphones",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/twitch-subscriber-leaderboard-following-list.en.svg",
+          "alt": "Task checks: Ranking entry point, Check metric scope, Review the programme",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 4
+    },
+    {
+      "slug": "traackr-creator-platform-evaluation",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/traackr-creator-platform-evaluation/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/traackr-creator-platform-evaluation.jpg",
+          "alt": "人物卡片与放大镜的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/traackr-creator-platform-evaluation.zh.svg",
+          "alt": "写清任务，演示具体流程，记录采购缺口",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 4
+    },
+    {
+      "slug": "traackr-creator-platform-evaluation",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/traackr-creator-platform-evaluation/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/traackr-creator-platform-evaluation.jpg",
+          "alt": "Editorial illustration of creator cards and a magnifier",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/traackr-creator-platform-evaluation.en.svg",
+          "alt": "Task checks: Define the job, Demonstrate the work, Record buying gaps",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 4
+    },
+    {
+      "slug": "superfiliate-creator-affiliate-program-fit",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/superfiliate-creator-affiliate-program-fit/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/superfiliate-creator-affiliate-program-fit.jpg",
+          "alt": "商品箱与创作者页面的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/superfiliate-creator-affiliate-program-fit.zh.svg",
+          "alt": "约定内容与报酬，核对授权与订单，确认结算范围",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "superfiliate-creator-affiliate-program-fit",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/superfiliate-creator-affiliate-program-fit/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/superfiliate-creator-affiliate-program-fit.jpg",
+          "alt": "Editorial illustration of a product box and creator page",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/superfiliate-creator-affiliate-program-fit.en.svg",
+          "alt": "Task checks: Agree work and payment, Inspect rights and orders, Confirm settlement",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "relationship-marketing-modes-creator-partnerships",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/relationship-marketing-modes-creator-partnerships/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/relationship-marketing-modes-creator-partnerships.jpg",
+          "alt": "三位人物相连的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/relationship-marketing-modes-creator-partnerships.zh.svg",
+          "alt": "约定要完成的事，响应与持续跟进，共同决定下一步",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "relationship-marketing-modes-creator-partnerships",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/relationship-marketing-modes-creator-partnerships/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/relationship-marketing-modes-creator-partnerships.jpg",
+          "alt": "Editorial illustration of three connected people",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/relationship-marketing-modes-creator-partnerships.en.svg",
+          "alt": "Task checks: Agree the contribution, Respond and follow up, Choose the next action",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "instagram-followers-youtube-subscribers-brand-comparison",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/instagram-followers-youtube-subscribers-brand-comparison/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-followers-youtube-subscribers-brand-comparison.jpg",
+          "alt": "竖屏与横屏视频画面的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-followers-youtube-subscribers-brand-comparison.zh.svg",
+          "alt": "定义内容任务，检查平台内作品，保留比较分母",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "instagram-followers-youtube-subscribers-brand-comparison",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/instagram-followers-youtube-subscribers-brand-comparison/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-followers-youtube-subscribers-brand-comparison.jpg",
+          "alt": "Editorial illustration of portrait and landscape viewing",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-followers-youtube-subscribers-brand-comparison.en.svg",
+          "alt": "Task checks: Define the content job, Inspect actual work, Keep the denominator",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "college-fashionista-community-brand-partnerships",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/college-fashionista-community-brand-partnerships/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/college-fashionista-community-brand-partnerships.jpg",
+          "alt": "服装与手提袋的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/college-fashionista-community-brand-partnerships.zh.svg",
+          "alt": "找到官方入口，区分会员与委托，确认具体参与者",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "college-fashionista-community-brand-partnerships",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/college-fashionista-community-brand-partnerships/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/college-fashionista-community-brand-partnerships.jpg",
+          "alt": "Editorial illustration of clothing and a tote bag",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/college-fashionista-community-brand-partnerships.en.svg",
+          "alt": "Task checks: Find the official route, Separate membership and work, Confirm participants",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "leofame-free-tiktok-likes-claims-data-literacy",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/leofame-free-tiktok-likes-claims-data-literacy/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/leofame-free-tiktok-likes-claims-data-literacy.jpg",
+          "alt": "计数图与盾牌的编辑插画",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/leofame-free-tiktok-likes-claims-data-literacy.zh.svg",
+          "alt": "保留承诺原话，区分权限与来源，写明事实与未知",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "leofame-free-tiktok-likes-claims-data-literacy",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/leofame-free-tiktok-likes-claims-data-literacy/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/leofame-free-tiktok-likes-claims-data-literacy.jpg",
+          "alt": "Editorial illustration of a counter chart and shield",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/leofame-free-tiktok-likes-claims-data-literacy.en.svg",
+          "alt": "Task checks: Preserve the exact claim, Separate access and source, State facts and unknowns",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    }
+  ],
+  "svgs": [
+    {
+      "file": "post-on-youtube-creator-sponsored-upload.zh.svg",
+      "texts": [
+        {
+          "text": "这项任务的三个检查点",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "批准文件",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "上传与设置",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "公开页复核",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "post-on-youtube-creator-sponsored-upload.en.svg",
+      "texts": [
+        {
+          "text": "Three checks for this task",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "Approved cut",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "Upload and settings",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "Check the watch page",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "twitch-subscriber-leaderboard-following-list.zh.svg",
+      "texts": [
+        {
+          "text": "这项任务的三个检查点",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "订阅榜入口",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "核对数据口径",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "研究具体节目",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "twitch-subscriber-leaderboard-following-list.en.svg",
+      "texts": [
+        {
+          "text": "Three checks for this task",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "Ranking entry point",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "Check metric scope",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "Review the programme",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "traackr-creator-platform-evaluation.zh.svg",
+      "texts": [
+        {
+          "text": "这项任务的三个检查点",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "写清任务",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "演示具体流程",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "记录采购缺口",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "traackr-creator-platform-evaluation.en.svg",
+      "texts": [
+        {
+          "text": "Three checks for this task",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "Define the job",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "Demonstrate the work",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "Record buying gaps",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "superfiliate-creator-affiliate-program-fit.zh.svg",
+      "texts": [
+        {
+          "text": "这项任务的三个检查点",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "约定内容与报酬",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "核对授权与订单",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "确认结算范围",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "superfiliate-creator-affiliate-program-fit.en.svg",
+      "texts": [
+        {
+          "text": "Three checks for this task",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "Agree work and payment",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "Inspect rights and orders",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "Confirm settlement",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "relationship-marketing-modes-creator-partnerships.zh.svg",
+      "texts": [
+        {
+          "text": "这项任务的三个检查点",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "约定要完成的事",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "响应与持续跟进",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "共同决定下一步",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "relationship-marketing-modes-creator-partnerships.en.svg",
+      "texts": [
+        {
+          "text": "Three checks for this task",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "Agree the contribution",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "Respond and follow up",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "Choose the next action",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "instagram-followers-youtube-subscribers-brand-comparison.zh.svg",
+      "texts": [
+        {
+          "text": "这项任务的三个检查点",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "定义内容任务",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "检查平台内作品",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "保留比较分母",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "instagram-followers-youtube-subscribers-brand-comparison.en.svg",
+      "texts": [
+        {
+          "text": "Three checks for this task",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "Define the content job",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "Inspect actual work",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "Keep the denominator",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "college-fashionista-community-brand-partnerships.zh.svg",
+      "texts": [
+        {
+          "text": "这项任务的三个检查点",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "找到官方入口",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "区分会员与委托",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "确认具体参与者",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "college-fashionista-community-brand-partnerships.en.svg",
+      "texts": [
+        {
+          "text": "Three checks for this task",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "Find the official route",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "Separate membership and work",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "Confirm participants",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "leofame-free-tiktok-likes-claims-data-literacy.zh.svg",
+      "texts": [
+        {
+          "text": "这项任务的三个检查点",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "保留承诺原话",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "区分权限与来源",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "写明事实与未知",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "file": "leofame-free-tiktok-likes-claims-data-literacy.en.svg",
+      "texts": [
+        {
+          "text": "Three checks for this task",
+          "inside": true
+        },
+        {
+          "text": "1",
+          "inside": true
+        },
+        {
+          "text": "Preserve the exact claim",
+          "inside": true
+        },
+        {
+          "text": "2",
+          "inside": true
+        },
+        {
+          "text": "Separate access and source",
+          "inside": true
+        },
+        {
+          "text": "3",
+          "inside": true
+        },
+        {
+          "text": "State facts and unknowns",
+          "inside": true
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
