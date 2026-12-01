@@ -26,6 +26,13 @@
   html[lang^='zh'] .blog-reading-v11 .blog-comparison-figure caption::after { content: '左右滑动查看完整表格 →'; }
 }
 
+.blog-reading-v11 .blog-comparison-figure.is-detailed table { min-width: 620px; }
+.blog-reading-v11 .blog-comparison-figure.is-detailed th:first-child { width: 22%; }
+.blog-reading-v11 .blog-comparison-figure.is-detailed th:nth-child(2),
+.blog-reading-v11 .blog-comparison-figure.is-detailed th:nth-child(3) { width: 39%; }
+.blog-reading-v11 .blog-comparison-figure.is-detailed tbody th,
+.blog-reading-v11 .blog-comparison-figure.is-detailed td { padding: 16px 14px; }
+
 .blog-reading-v11 .blog-process-figure { margin: 30px 0 38px; padding: 22px; border: 1px solid #e2e6ed; border-radius: 12px; background: #f8faff; }
 .blog-reading-v11 .blog-process-figure h3 { margin: 0 0 22px; font-size: 20px; line-height: 1.4; }
 .blog-reading-v11 .blog-process-figure ol { display: flex; gap: 24px; list-style: none; margin: 0; padding: 0; }

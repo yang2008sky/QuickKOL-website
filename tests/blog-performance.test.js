@@ -55,7 +55,7 @@ test('every generated article preserves its original content and sources', async
     const item = index.blogPosts.find(({ slug }) => slug === post.slug);
     assert.ok(!('sections' in item) && !('deepDive' in item), post.slug);
     assert.ok(item.readingTimes.en >= 1 && item.readingTimes['zh-CN'] >= 1, post.slug);
-    const { readingTimes, coverVariants, ...article } = await json(`public${item.contentUrl}`);
+    const { readingTimes, coverVariants, localizedCoverVariants, ...article } = await json(`public${item.contentUrl}`);
     if (article.figures) article.figures = article.figures.map(({ variants, ...figure }) => figure);
     assert.deepEqual(article, JSON.parse(JSON.stringify(post)), post.slug);
   }

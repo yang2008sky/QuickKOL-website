@@ -1,0 +1,29 @@
+{
+  "mode": "built-in image_gen",
+  "covers": [
+    {
+      "slug": "post-on-youtube-creator-sponsored-upload",
+      "prompt": "Use case: photorealistic-natural. Create one polished editorial photograph for a QuickKOL creator-marketing article about publishing a creator collaboration on YouTube. Wide horizontal 16:9, composed to crop safely to 1672x941. A Black woman video creator in her late twenties in a bright compact home production studio, preparing to publish a finished product explainer: she reviews a video on a desktop screen while holding a memory card beside a small camera and microphone. Candid side-angle, subject visibly engaged in a specific task, natural hands and realistic skin and fabric texture. The screen shows only a soft, indistinct video workspace, no legible interface text, no invented metrics. Natural daylight, cream surroundings, restrained cobalt blue and coral accents, contemporary editorial photography, believable and unstaged. No text, captions, logos, watermarks, brand marks or named real people. One coherent scene, not a collage.",
+      "file": "post-on-youtube-creator-sponsored-upload-cover-v2.jpg"
+    },
+    {
+      "slug": "superfiliate-creator-affiliate-program-fit",
+      "prompt": "Use case: photorealistic-natural. Create one editorial photograph for a QuickKOL article about creator affiliate programmes and product partnerships. Wide horizontal 16:9 with a safe central composition for 1672x941. An East Asian male creator around thirty records a short explanation of an unbranded home product on a phone mounted on a small tabletop tripod. An opened plain cardboard delivery box and product notes are on a light workbench; his attentive human expression and demonstration gesture are the focus. Shoot diagonally from the end of the bench, not a front-facing business meeting. Bright lived-in creative workshop with natural window light, pale green plants, a coral object and subtle blue detail. Photorealistic texture, natural hands, authentic work context. No readable text on notes or screen, no logos, no watermarks, no fabricated platform interface or results, no named real person. One coherent editorial scene.",
+      "file": "superfiliate-creator-affiliate-program-fit-cover-v2.jpg"
+    },
+    {
+      "slug": "relationship-marketing-modes-creator-partnerships",
+      "prompt": "Use case: photorealistic-natural. Create a wide horizontal 16:9 editorial photograph, safe to crop to 1672x941, illustrating an ongoing relationship between a creator and a brand producer. Two adults in their thirties, a Latina woman creator and a white male producer, standing beside a wall of content stills and a sample product in an airy production workspace after a shoot. One points to a work sample while the other listens and adds a small note; the scene conveys practical follow-up and planning together. Waist-up candid composition with a visible camera resting nearby, not a handshake or a boardroom meeting. Soft daylight, realistic faces and skin texture, relaxed professional clothing, ivory with cobalt and warm coral details. No text, no readable writing, no logos or watermark, no named real people, no charts or invented results. One believable photographic scene.",
+      "file": "relationship-marketing-modes-creator-partnerships-cover-v2.jpg"
+    },
+    {
+      "slug": "college-fashionista-community-brand-partnerships",
+      "prompt": "Use case: photorealistic-natural. Create a high quality editorial photograph for a QuickKOL article about campus fashion creators and brand partnerships. Wide horizontal 16:9, safe central crop to 1672x941. A stylish Black female college fashion creator and a South Asian female collaborator, both clearly adults aged 22-25, making an outfit video near the windows of a bright campus art-building corridor. One stands in a thoughtful natural pose with a coral jacket while the collaborator frames the outfit using a phone on a compact gimbal. Realistic candid human interaction, modern fashion without luxury logos, architectural daylight, cream stone, a little cobalt clothing, natural skin and fabric detail. This is a fictional illustrative scene, not a real College Fashionista member or brand event. No text, wordmarks, school identifiers, logos, watermark or invented UI. One coherent photograph, no collage.",
+      "file": "college-fashionista-community-brand-partnerships-cover-v2.jpg"
+    }
+  ],
+  "inline": {
+    "file": "college-fashionista-backpack-demonstration-v2.jpg",
+    "prompt": "Create one photorealistic editorial photograph for a practical creator-marketing article, landscape 16:9, 1672x941 composition. A fictional adult woman campus creator age 23, naturally dressed in a cobalt blue shirt and cream trousers, records a concrete everyday backpack capacity demonstration at a bright campus study-room wooden table. Show the actual task clearly: an unbranded open coral canvas backpack with its main compartment clearly visible, a closed silver laptop, two ordinary textbooks with plain covers, a reusable water bottle, and a small pouch arranged on the tabletop. She is putting one plain book into the open bag with natural hands; a phone on a small tripod at the side is recording the bag from an appropriate angle. Medium-wide candid documentary viewpoint, face and action visible, attractive soft daylight, warm cream architecture and green courtyard beyond a window, restrained coral/cobalt accents, realistic material detail. This is a fictional illustrative task, not a real College Fashionista event or named person's likeness. No text overlays, no fake UI labels, no readable text, no logos, no watermark, no giant infographic cards. Avoid showing school names, identifiable bystanders, graduation gowns, staged business meeting, duplicate objects or distorted hands. The purpose is to illustrate how a creator can visibly demonstrate what a commuting/classroom bag holds, not merely pose with a product."
+  }
+}

@@ -173,32 +173,124 @@ export const novemberThirtiethPosts = [
       "CreatorStrategy",
       "InfluencerMarketing"
     ],
-    "cover": "post-on-youtube-creator-sponsored-upload.jpg",
+    "cover": "post-on-youtube-creator-sponsored-upload-cover-v2.jpg",
     "coverAlt": [
-      "视频窗口与上传箭头的编辑插画",
-      "Editorial illustration of a video window and upload arrow"
+      "创作者在家庭工作室检查视频成片，桌上放着相机和麦克风。",
+      "A creator reviews a finished video in a home studio with a camera and microphone."
     ],
     "figures": [
       {
-        "afterSection": 2,
-        "file": "post-on-youtube-creator-sponsored-upload.en.svg",
-        "width": 720,
-        "height": 960,
-        "alt": [
-          "批准文件，上传与设置，公开页复核",
-          "Task checks: Approved cut, Upload and settings, Check the watch page"
+        "kind": "comparison-table",
+        "detailed": true,
+        "afterSection": 8,
+        "title": [
+          "合作视频发布检查表",
+          "Creator video release checklist"
+        ],
+        "headers": [
+          [
+            "检查项",
+            "Check"
+          ],
+          [
+            "怎样确认完成",
+            "Evidence of completion"
+          ],
+          [
+            "发现问题时",
+            "If something is wrong"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "版本与批准",
+              "Cut and approval"
+            ],
+            [
+              "核对最终文件名、批准人和日期；上传文件与批准版本一致。",
+              "Match the uploaded file to the final filename, approver and approval date."
+            ],
+            [
+              "缺镜头或版本不符时回到剪辑，不用标题补救。",
+              "Return missing shots or a mismatched cut to editing; a title cannot repair the file."
+            ]
+          ],
+          [
+            [
+              "频道与发布责任",
+              "Channel and ownership"
+            ],
+            [
+              "确认频道、获授权上传人、公开批准人，以及时区。",
+              "Confirm the channel, authorized uploader, publication approver and time zone."
+            ],
+            [
+              "频道不对先停下，由有权限的人处理；不索取达人密码。",
+              "Stop on the wrong channel and ask an authorized operator to resolve it; do not request the creator’s password."
+            ]
+          ],
+          [
+            [
+              "播放与字幕",
+              "Playback and captions"
+            ],
+            [
+              "检查实际播放、声音与字幕同步；问题反馈标出时间点。",
+              "Check actual playback, audible speech and caption timing; timestamp any issue."
+            ],
+            [
+              "写清听不清的句子、字幕错字及修改负责人，再复看。",
+              "Specify the unclear sentence or caption correction, name an owner and review again."
+            ]
+          ],
+          [
+            [
+              "标题、缩略图与链接",
+              "Details and destinations"
+            ],
+            [
+              "标题与缩略图兑现成片；打开链接核对国家、语言和商品。",
+              "Match the title and thumbnail to the cut; open links to check market, language and product."
+            ],
+            [
+              "修正误导表达或错误目的地，再确认对外版本。",
+              "Correct misleading wording or the wrong destination before confirming the public version."
+            ]
+          ],
+          [
+            [
+              "受众设置与商业说明",
+              "Audience and commercial disclosure"
+            ],
+            [
+              "按实际内容核对受众设置；分别检查适用的平台通知与片中说明。",
+              "Check audience settings against the content; review applicable platform notification and in-video disclosure separately."
+            ],
+            [
+              "交给负责审核的人处理，不把平台标签当作所有说明均已完成。",
+              "Return unresolved items to the reviewer; a platform label does not complete every disclosure check."
+            ]
+          ],
+          [
+            [
+              "最终公开状态",
+              "Final public state"
+            ],
+            [
+              "在适当访客环境打开最终链接；排期内容到约定时间后再查。",
+              "Open the final URL as an appropriate visitor; recheck scheduled content after the agreed release time."
+            ],
+            [
+              "记录实际状态、检查时间与修改；必要时由频道授权人调整可见性。",
+              "Record status, check time and changes; an authorized channel operator handles any visibility adjustment."
+            ]
+          ]
         ],
         "caption": [
-          "按顺序保留每一步的依据，再决定下一项动作。原创编辑流程图。",
-          "Retain the evidence for each step before choosing the next action. Original editorial workflow."
-        ],
-        "files": {
-          "zh-CN": "post-on-youtube-creator-sponsored-upload.zh.svg"
-        },
-        "heights": {
-          "en": 960,
-          "zh-CN": 960
-        }
+          "根据本文发布流程整理的交接清单；属于编辑建议，不是平台规定的固定验收格式。",
+          "An editorial handoff checklist drawn from the workflow above, not a platform-mandated acceptance format."
+        ]
       }
     ],
     "internalLinks": [
@@ -402,34 +494,12 @@ export const novemberThirtiethPosts = [
       "CreatorStrategy",
       "InfluencerMarketing"
     ],
-    "cover": "twitch-subscriber-leaderboard-following-list.jpg",
+    "cover": "twitch-subscriber-leaderboard-following-list-cover-v2.en.jpg",
     "coverAlt": [
-      "频道列表与耳机的编辑插画",
-      "Editorial illustration of channel records and headphones"
+      "Twitch 订阅榜与关注列表怎么用的主题文字封面",
+      "Twitch Subscriber Rankings and Your Following List editorial typography cover"
     ],
-    "figures": [
-      {
-        "afterSection": 2,
-        "file": "twitch-subscriber-leaderboard-following-list.en.svg",
-        "width": 720,
-        "height": 960,
-        "alt": [
-          "订阅榜入口，核对数据口径，研究具体节目",
-          "Task checks: Ranking entry point, Check metric scope, Review the programme"
-        ],
-        "caption": [
-          "按顺序保留每一步的依据，再决定下一项动作。原创编辑流程图。",
-          "Retain the evidence for each step before choosing the next action. Original editorial workflow."
-        ],
-        "files": {
-          "zh-CN": "twitch-subscriber-leaderboard-following-list.zh.svg"
-        },
-        "heights": {
-          "en": 960,
-          "zh-CN": 960
-        }
-      }
-    ],
+    "figures": [],
     "internalLinks": [
       {
         "terms": [
@@ -473,6 +543,9 @@ export const novemberThirtiethPosts = [
         "Explore QuickKOL"
       ],
       "href": "https://www.quickkol.com/"
+    },
+    "coverFiles": {
+      "zh-CN": "twitch-subscriber-leaderboard-following-list-cover-v2.zh.jpg"
     }
   },
   {
@@ -617,32 +690,110 @@ export const novemberThirtiethPosts = [
       "CreatorStrategy",
       "InfluencerMarketing"
     ],
-    "cover": "traackr-creator-platform-evaluation.jpg",
+    "cover": "traackr-creator-platform-evaluation-cover-v2.en.jpg",
     "coverAlt": [
-      "人物卡片与放大镜的编辑插画",
-      "Editorial illustration of creator cards and a magnifier"
+      "Traackr 是什么：达人团队怎样评估的主题文字封面",
+      "What Is Traackr? Evaluate It for Your Creator Team editorial typography cover"
     ],
     "figures": [
       {
-        "afterSection": 2,
-        "file": "traackr-creator-platform-evaluation.en.svg",
-        "width": 720,
-        "height": 960,
-        "alt": [
-          "写清任务，演示具体流程，记录采购缺口",
-          "Task checks: Define the job, Demonstrate the work, Record buying gaps"
+        "kind": "comparison-table",
+        "detailed": true,
+        "afterSection": 4,
+        "title": [
+          "带着这些问题看采购演示",
+          "Questions to take into a platform demonstration"
+        ],
+        "headers": [
+          [
+            "评估维度",
+            "Dimension"
+          ],
+          [
+            "请对方展示",
+            "Ask to see"
+          ],
+          [
+            "记录什么才有用",
+            "Useful decision record"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "任务匹配",
+              "Brief fit"
+            ],
+            [
+              "用你的市场、语言、使用动作和排除条件跑一份具体简报。",
+              "Use your market, language, required demonstration and exclusions in a concrete brief."
+            ],
+            [
+              "保存输入与未满足条件，不以数据库总量代替任务结果。",
+              "Keep the inputs and unmet conditions; database size does not establish brief fit."
+            ]
+          ],
+          [
+            [
+              "候选依据",
+              "Candidate evidence"
+            ],
+            [
+              "打开具体作品，说明它怎样证明候选能完成简报。",
+              "Open specific work and explain how it supports the proposed creator’s fit."
+            ],
+            [
+              "保留作品链接和推荐理由，让没参加演示的同事也能复核。",
+              "Keep work links and selection reasons that a colleague outside the demo can review."
+            ]
+          ],
+          [
+            [
+              "数据来源与缺失",
+              "Provenance and gaps"
+            ],
+            [
+              "说明字段的来源、观察时间、定义，以及未知值怎样显示。",
+              "Explain field sources, observation dates, definitions and how missing values appear."
+            ],
+            [
+              "区分公开、连接和估算数据；未确认项保留未知，不补零。",
+              "Separate public, connected and estimated data; retain unknowns instead of inserting zeros."
+            ]
+          ],
+          [
+            [
+              "团队交接",
+              "Team handoff"
+            ],
+            [
+              "演示候选如何移交、依据如何重开，以及谁负责维护、导出和解释。",
+              "Show candidate handoff, reopening of evidence and ownership of maintenance, exports and interpretation."
+            ],
+            [
+              "写明已演示到哪一步及内部负责人，不把功能名当成已经落地。",
+              "Record demonstrated steps and internal owners; a feature name does not prove implementation."
+            ]
+          ],
+          [
+            [
+              "方案与费用",
+              "Scope and cost"
+            ],
+            [
+              "按所需市场、席位、功能和服务给出当前书面范围。",
+              "Provide a current written scope for the required markets, seats, features and services."
+            ],
+            [
+              "平台费用与内部操作成本分开；不同产品使用同一简报比较。",
+              "Separate platform fees from internal work and compare products against the same brief."
+            ]
+          ]
         ],
         "caption": [
-          "按顺序保留每一步的依据，再决定下一项动作。原创编辑流程图。",
-          "Retain the evidence for each step before choosing the next action. Original editorial workflow."
-        ],
-        "files": {
-          "zh-CN": "traackr-creator-platform-evaluation.zh.svg"
-        },
-        "heights": {
-          "en": 960,
-          "zh-CN": 960
-        }
+          "采购问题由本文需求与交接方法整理，不表示上述能力均已亲测或包含在某个套餐中。",
+          "These procurement questions summarize the article’s method; they do not certify tested functionality or inclusion in any plan."
+        ]
       }
     ],
     "internalLinks": [
@@ -688,6 +839,9 @@ export const novemberThirtiethPosts = [
         "Explore QuickKOL"
       ],
       "href": "https://www.quickkol.com/"
+    },
+    "coverFiles": {
+      "zh-CN": "traackr-creator-platform-evaluation-cover-v2.zh.jpg"
     }
   },
   {
@@ -818,34 +972,12 @@ export const novemberThirtiethPosts = [
       "CreatorStrategy",
       "InfluencerMarketing"
     ],
-    "cover": "superfiliate-creator-affiliate-program-fit.jpg",
+    "cover": "superfiliate-creator-affiliate-program-fit-cover-v2.jpg",
     "coverAlt": [
-      "商品箱与创作者页面的编辑插画",
-      "Editorial illustration of a product box and creator page"
+      "创作者用手机拍摄产品演示，工作台上放着产品和包装。",
+      "A creator films a product demonstration with a phone beside a product and shipping box."
     ],
-    "figures": [
-      {
-        "afterSection": 2,
-        "file": "superfiliate-creator-affiliate-program-fit.en.svg",
-        "width": 720,
-        "height": 960,
-        "alt": [
-          "约定内容与报酬，核对授权与订单，确认结算范围",
-          "Task checks: Agree work and payment, Inspect rights and orders, Confirm settlement"
-        ],
-        "caption": [
-          "按顺序保留每一步的依据，再决定下一项动作。原创编辑流程图。",
-          "Retain the evidence for each step before choosing the next action. Original editorial workflow."
-        ],
-        "files": {
-          "zh-CN": "superfiliate-creator-affiliate-program-fit.zh.svg"
-        },
-        "heights": {
-          "en": 960,
-          "zh-CN": 960
-        }
-      }
-    ],
+    "figures": [],
     "internalLinks": [
       {
         "terms": [
@@ -1019,32 +1151,110 @@ export const novemberThirtiethPosts = [
       "CreatorStrategy",
       "InfluencerMarketing"
     ],
-    "cover": "relationship-marketing-modes-creator-partnerships.jpg",
+    "cover": "relationship-marketing-modes-creator-partnerships-cover-v2.jpg",
     "coverAlt": [
-      "三位人物相连的编辑插画",
-      "Editorial illustration of three connected people"
+      "创作者与制作人员在工作室讨论拍摄作品。",
+      "A creator and producer discuss content stills in a production studio."
     ],
     "figures": [
       {
-        "afterSection": 2,
-        "file": "relationship-marketing-modes-creator-partnerships.en.svg",
-        "width": 720,
-        "height": 960,
-        "alt": [
-          "约定要完成的事，响应与持续跟进，共同决定下一步",
-          "Task checks: Agree the contribution, Respond and follow up, Choose the next action"
+        "kind": "comparison-table",
+        "detailed": true,
+        "afterSection": 3,
+        "title": [
+          "五种关系模式，分别需要什么动作",
+          "What each relationship mode asks the team to do"
+        ],
+        "headers": [
+          [
+            "模式",
+            "Mode"
+          ],
+          [
+            "达人合作中的具体动作",
+            "Action in a creator collaboration"
+          ],
+          [
+            "适用情境与边界",
+            "Use and boundary"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "基础交易 Basic",
+              "Basic"
+            ],
+            [
+              "完成约定内容、署名和付款，并清楚交接。",
+              "Complete agreed content, attribution and payment with a clear handoff."
+            ],
+            [
+              "单次任务也可以止于此；不默认必须续约。",
+              "A one-off task may end here; renewal is not automatic."
+            ]
+          ],
+          [
+            [
+              "问题回应 Reactive",
+              "Reactive"
+            ],
+            [
+              "留下可用的问题入口；链接失效等问题出现时有人处理。",
+              "Keep a working contact route and respond to issues such as a broken destination link."
+            ],
+            [
+              "明确谁回应、怎样联系，避免只有一个无人维护的邮箱。",
+              "Name the responder and contact route rather than leaving an unattended inbox."
+            ]
+          ],
+          [
+            [
+              "交付后跟进 Accountable",
+              "Accountable"
+            ],
+            [
+              "主动确认演示条件、产品事实或已交付内容是否符合约定。",
+              "Check proactively whether demonstration conditions, product facts and delivery match the agreement."
+            ],
+            [
+              "围绕具体问题跟进，不把每周催问当作关系维护。",
+              "Follow up on a concrete issue instead of treating repeated reminders as relationship work."
+            ]
+          ],
+          [
+            [
+              "主动改进 Proactive",
+              "Proactive"
+            ],
+            [
+              "根据反复出现的观众问题，提出下一条内容或说明改进。",
+              "Use recurring audience questions to propose a useful follow-up or clearer explanation."
+            ],
+            [
+              "改进建议需对双方有用，不附带无限免费修改。",
+              "Proposals should help both parties and do not imply unlimited unpaid revisions."
+            ]
+          ],
+          [
+            [
+              "共同合作 Partnership",
+              "Partnership"
+            ],
+            [
+              "双方共同讨论系列安排、表达方法与下一步分工。",
+              "Agree together on a series, its explanation approach and ownership of the next steps."
+            ],
+            [
+              "双方都有继续合作的任务与意愿；不是必须升级到的终点。",
+              "Both parties need a useful next task and willingness to continue; this is not a compulsory final level."
+            ]
+          ]
         ],
         "caption": [
-          "按顺序保留每一步的依据，再决定下一项动作。原创编辑流程图。",
-          "Retain the evidence for each step before choosing the next action. Original editorial workflow."
-        ],
-        "files": {
-          "zh-CN": "relationship-marketing-modes-creator-partnerships.zh.svg"
-        },
-        "heights": {
-          "en": 960,
-          "zh-CN": 960
-        }
+          "依据前文引用的关系投入框架及收纳创作者假设情境整理；各模式是选择，不是收益或关系质量排名。",
+          "Based on the relationship-investment framework cited above and the hypothetical storage-creator scenario; these are options, not a revenue or quality ranking."
+        ]
       }
     ],
     "internalLinks": [
@@ -1230,32 +1440,110 @@ export const novemberThirtiethPosts = [
       "CreatorStrategy",
       "InfluencerMarketing"
     ],
-    "cover": "instagram-followers-youtube-subscribers-brand-comparison.jpg",
+    "cover": "instagram-followers-youtube-subscribers-brand-comparison-cover-v2.en.jpg",
     "coverAlt": [
-      "竖屏与横屏视频画面的编辑插画",
-      "Editorial illustration of portrait and landscape viewing"
+      "Instagram 粉丝与 YouTube 订阅怎样比较的主题文字封面",
+      "Instagram Followers vs YouTube Subscribers for Brands editorial typography cover"
     ],
     "figures": [
       {
-        "afterSection": 2,
-        "file": "instagram-followers-youtube-subscribers-brand-comparison.en.svg",
-        "width": 720,
-        "height": 960,
-        "alt": [
-          "定义内容任务，检查平台内作品，保留比较分母",
-          "Task checks: Define the content job, Inspect actual work, Keep the denominator"
+        "kind": "comparison-table",
+        "detailed": true,
+        "afterSection": 5,
+        "title": [
+          "同一份支架简报，怎样比较两端作品",
+          "Comparing two deliverables against the same stand brief"
+        ],
+        "headers": [
+          [
+            "比较项",
+            "Compare"
+          ],
+          [
+            "Instagram 一侧记录",
+            "Record for Instagram"
+          ],
+          [
+            "YouTube 一侧记录",
+            "Record for YouTube"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "实际演示",
+              "Demonstration"
+            ],
+            [
+              "这条作品怎样展示高度调节与收纳；保存能看清动作的片段。",
+              "How this work shows height adjustment and storage; retain the visible demonstration."
+            ],
+            [
+              "这条作品怎样解释使用条件与兼容性；保存相应讲解片段。",
+              "How this work explains use conditions and compatibility; retain the relevant explanation."
+            ]
+          ],
+          [
+            [
+              "作品与交付",
+              "Work and scope"
+            ],
+            [
+              "保存账号、作品链接、内容形式、日期和约定范围。",
+              "Keep the account, work URL, format, date and agreed scope."
+            ],
+            [
+              "独立保存频道、作品链接、形式、日期和范围，不沿用另一端表现。",
+              "Keep channel, work URL, format, date and scope separately; do not inherit the other account’s performance."
+            ]
+          ],
+          [
+            [
+              "发现与持续观看",
+              "Discovery and return"
+            ],
+            [
+              "分开记录内容被看到、粉丝变化与后续观看；缺失则写未知。",
+              "Separate discovery, follower changes and later viewing; mark unavailable evidence unknown."
+            ],
+            [
+              "区分订阅总量与观察窗口内实际观看；按可用报告记录回访信息。",
+              "Separate total subscribers from viewing in the observation window; record return information where available."
+            ]
+          ],
+          [
+            [
+              "窗口与分母",
+              "Window and denominator"
+            ],
+            [
+              "写出指标原名、计数、观察日期及自然或付费范围。",
+              "Keep metric names, counts, observation dates and organic or paid scope."
+            ],
+            [
+              "保留本端定义与窗口；未对齐前不把增长百分比直接排高低。",
+              "Retain this platform’s definitions and window; do not rank growth percentages before aligning them."
+            ]
+          ],
+          [
+            [
+              "下一步目的地",
+              "Next destination"
+            ],
+            [
+              "打开内容邀请对应的商品或咨询入口，检查是否兑现承诺。",
+              "Open the product or inquiry destination offered by the content and check the promise."
+            ],
+            [
+              "同样复核目的地；如比较订单或咨询，先统一有效结果与归因窗口。",
+              "Check the destination too; align valid outcomes and attribution windows before comparing orders or inquiries."
+            ]
+          ]
         ],
         "caption": [
-          "按顺序保留每一步的依据，再决定下一项动作。原创编辑流程图。",
-          "Retain the evidence for each step before choosing the next action. Original editorial workflow."
-        ],
-        "files": {
-          "zh-CN": "instagram-followers-youtube-subscribers-brand-comparison.zh.svg"
-        },
-        "heights": {
-          "en": 960,
-          "zh-CN": 960
-        }
+          "这是本文可折叠桌面支架的假设比较框架，不是平台能力限制，也不是跨平台效果实验。两端都可提出适合自身作品的演示方式。",
+          "A framework for the article’s hypothetical folding-stand brief, not a platform limitation or cross-platform performance experiment. Either creator may propose a suitable demonstration."
+        ]
       }
     ],
     "internalLinks": [
@@ -1301,6 +1589,9 @@ export const novemberThirtiethPosts = [
         "Explore QuickKOL"
       ],
       "href": "https://www.quickkol.com/"
+    },
+    "coverFiles": {
+      "zh-CN": "instagram-followers-youtube-subscribers-brand-comparison-cover-v2.zh.jpg"
     }
   },
   {
@@ -1431,32 +1722,28 @@ export const novemberThirtiethPosts = [
       "CreatorStrategy",
       "InfluencerMarketing"
     ],
-    "cover": "college-fashionista-community-brand-partnerships.jpg",
+    "cover": "college-fashionista-community-brand-partnerships-cover-v2.jpg",
     "coverAlt": [
-      "服装与手提袋的编辑插画",
-      "Editorial illustration of clothing and a tote bag"
+      "两位校园时尚创作者在明亮的走廊拍摄穿搭视频。",
+      "Two campus fashion creators film an outfit video in a bright corridor."
     ],
     "figures": [
       {
-        "afterSection": 2,
-        "file": "college-fashionista-community-brand-partnerships.en.svg",
-        "width": 720,
-        "height": 960,
+        "afterSection": 3,
+        "file": "college-fashionista-backpack-demonstration-v2.jpg",
+        "width": 1672,
+        "heights": {
+          "en": 941,
+          "zh-CN": 941
+        },
         "alt": [
-          "找到官方入口，区分会员与委托，确认具体参与者",
-          "Task checks: Find the official route, Separate membership and work, Confirm participants"
+          "一位成年校园创作者把书本放入打开的背包，桌上摆放电脑、水壶和小包，旁边的手机正在录制演示。",
+          "An adult campus creator puts a book into an open backpack beside a laptop, bottle and pouch while a phone records the demonstration."
         ],
         "caption": [
-          "按顺序保留每一步的依据，再决定下一项动作。原创编辑流程图。",
-          "Retain the evidence for each step before choosing the next action. Original editorial workflow."
-        ],
-        "files": {
-          "zh-CN": "college-fashionista-community-brand-partnerships.zh.svg"
-        },
-        "heights": {
-          "en": 960,
-          "zh-CN": 960
-        }
+          "假设拍摄场景示意：把简报中的“适合通勤与上课”转成可见动作，展示实际装载，而不是只拿着背包摆拍。",
+          "Illustrative fictional shoot: turn “suitable for commuting and classes” into a visible packing demonstration, rather than only posing with the bag."
+        ]
       }
     ],
     "internalLinks": [
@@ -1686,25 +1973,89 @@ export const novemberThirtiethPosts = [
     ],
     "figures": [
       {
-        "afterSection": 2,
-        "file": "leofame-free-tiktok-likes-claims-data-literacy.en.svg",
-        "width": 720,
-        "height": 960,
-        "alt": [
-          "保留承诺原话，区分权限与来源，写明事实与未知",
-          "Task checks: Preserve the exact claim, Separate access and source, State facts and unknowns"
+        "kind": "comparison-table",
+        "detailed": true,
+        "afterSection": 5,
+        "title": [
+          "同一个算式，不能替你核实输入",
+          "The same formula cannot verify its inputs"
+        ],
+        "headers": [
+          [
+            "观察",
+            "Observation"
+          ],
+          [
+            "记录与计算",
+            "Counts and calculation"
+          ],
+          [
+            "可以与不可以得出的结论",
+            "What the record does and does not establish"
+          ]
+        ],
+        "rows": [
+          [
+            [
+              "观察一（假设）",
+              "Observation one (hypothetical)"
+            ],
+            [
+              "80 次点赞 ÷ 1,000 次观看 × 100% = 8%。",
+              "80 likes ÷ 1,000 views × 100% = 8%."
+            ],
+            [
+              "只说明这组输入下的点赞／观看比；不自动证明互动来源。",
+              "This gives the likes-to-views ratio for these inputs; it does not authenticate the interactions."
+            ]
+          ],
+          [
+            [
+              "观察二（假设）",
+              "Observation two (hypothetical)"
+            ],
+            [
+              "130 次点赞 ÷ 1,000 次观看 × 100% = 13%。",
+              "130 likes ÷ 1,000 views × 100% = 13%."
+            ],
+            [
+              "表面比例上升，但新增 50 次点赞的来源、窗口和更新延迟仍待核对。",
+              "The displayed ratio rises, but the source of the additional 50 likes, reporting window and update delays remain unresolved."
+            ]
+          ],
+          [
+            [
+              "两次记录的差异",
+              "Difference between records"
+            ],
+            [
+              "13% − 8% = 5 个百分点；同时保留原始计数和观察时间。",
+              "13% − 8% = 5 percentage points; retain the original counts and observation times."
+            ],
+            [
+              "不能从时间先后断定原因，也不能据此认定某位创作者购买互动。",
+              "Sequence alone does not establish cause or prove that a creator purchased engagement."
+            ]
+          ],
+          [
+            [
+              "用于后续报表",
+              "Use in the next report"
+            ],
+            [
+              "标明假设示例；实际记录另补指标定义、来源与窗口，不用未知值补零。",
+              "Label this as hypothetical; real records need definitions, sources and windows, with unknowns kept distinct from zero."
+            ],
+            [
+              "公式用于复核计算，来源核验用于判断这些数字能支持什么决定。",
+              "Use the formula to review arithmetic and provenance checks to decide which judgments the counts support."
+            ]
+          ]
         ],
         "caption": [
-          "按顺序保留每一步的依据，再决定下一项动作。原创编辑流程图。",
-          "Retain the evidence for each step before choosing the next action. Original editorial workflow."
-        ],
-        "files": {
-          "zh-CN": "leofame-free-tiktok-likes-claims-data-literacy.zh.svg"
-        },
-        "heights": {
-          "en": 960,
-          "zh-CN": 960
-        }
+          "以上沿用正文假设数字，不对应真实账号或投放，也不构成“操作前后”的因果试验。",
+          "These are the hypothetical numbers used in the text, not a real account, campaign or causal before-and-after experiment."
+        ]
       }
     ],
     "internalLinks": [

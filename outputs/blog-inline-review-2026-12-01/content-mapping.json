@@ -1,0 +1,302 @@
+[
+  {
+    "slug": "post-on-youtube-creator-sponsored-upload",
+    "action": "substantive-table",
+    "purpose": "可执行的版本、账号、播放、说明与公开状态检查",
+    "sourceSections": [
+      {
+        "section": 2,
+        "heading": [
+          "准备文件和发布责任",
+          "Prepare the file and release ownership"
+        ]
+      },
+      {
+        "section": 3,
+        "heading": [
+          "在 Studio 选择创建和上传视频",
+          "Use Create and Upload videos in Studio"
+        ]
+      },
+      {
+        "section": 4,
+        "heading": [
+          "填写标题、说明和真实的观看预期",
+          "Complete details around the viewing promise"
+        ]
+      },
+      {
+        "section": 5,
+        "heading": [
+          "分别处理受众设置与商业披露",
+          "Handle audience settings and sponsorship disclosure separately"
+        ]
+      },
+      {
+        "section": 6,
+        "heading": [
+          "用非公开检查而不是上传成功通知验收",
+          "Review the viewing page before the public release"
+        ]
+      },
+      {
+        "section": 7,
+        "heading": [
+          "假设案例：一条音箱合作视频的发布单",
+          "Worked example: a speaker collaboration release"
+        ]
+      },
+      {
+        "section": 8,
+        "heading": [
+          "发布后复核链接、播放和实际状态",
+          "Check the released URL and actual state"
+        ]
+      }
+    ],
+    "placement": 8
+  },
+  {
+    "slug": "twitch-subscriber-leaderboard-following-list",
+    "action": "remove-redundant-module",
+    "purpose": "原模块重复正文入口与口径说明，移除",
+    "sourceSections": [
+      {
+        "section": 1,
+        "heading": [
+          "先确定你要找的是哪张列表",
+          "Choose the list that answers your question"
+        ]
+      },
+      {
+        "section": 2,
+        "heading": [
+          "打开个人关注频道并保留研究笔记",
+          "Open your followed channels and keep research notes"
+        ]
+      },
+      {
+        "section": 3,
+        "heading": [
+          "把订阅事件与活跃订阅分开",
+          "Separate subscription events from active subscriptions"
+        ]
+      },
+      {
+        "section": 4,
+        "heading": [
+          "让榜单变成长名单，而不是报价公式",
+          "Use rankings for a longlist, not a rate formula"
+        ]
+      },
+      {
+        "section": 5,
+        "heading": [
+          "列表为空时先排查账号和范围",
+          "Check identity and scope when a list looks empty"
+        ]
+      },
+      {
+        "section": 6,
+        "heading": [
+          "交付一份可以重新打开的候选表",
+          "Make the shortlist revisitable"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "traackr-creator-platform-evaluation",
+    "action": "substantive-table",
+    "purpose": "采购演示应展示与留存的证据",
+    "sourceSections": [
+      {
+        "section": 1,
+        "heading": [
+          "从产品入口理解三个任务",
+          "Read the product through three jobs"
+        ]
+      },
+      {
+        "section": 2,
+        "heading": [
+          "给演示一份能检验的简报",
+          "Bring a brief that can test the workflow"
+        ]
+      },
+      {
+        "section": 3,
+        "heading": [
+          "核对数据是什么以及从哪里来",
+          "Inspect what the data represents"
+        ]
+      },
+      {
+        "section": 4,
+        "heading": [
+          "报价围绕范围、人数和交付确认",
+          "Price the required scope"
+        ]
+      }
+    ],
+    "placement": 4
+  },
+  {
+    "slug": "superfiliate-creator-affiliate-program-fit",
+    "action": "remove-redundant-module",
+    "purpose": "原模块重复邀请、执行与结算叙述，移除",
+    "sourceSections": [
+      {
+        "section": 1,
+        "heading": [
+          "先看平台声明覆盖哪段合作",
+          "Identify the stated operating scope"
+        ]
+      },
+      {
+        "section": 2,
+        "heading": [
+          "跟随一位假设创作者走完整条路径",
+          "Follow one hypothetical creator through the programme"
+        ]
+      },
+      {
+        "section": 3,
+        "heading": [
+          "落地页、追踪和结算需要不同核对",
+          "Check destinations, tracking and settlement separately"
+        ]
+      },
+      {
+        "section": 4,
+        "heading": [
+          "广告授权不是内容收集的同义词",
+          "Separate ad permission from collecting content"
+        ]
+      },
+      {
+        "section": 5,
+        "heading": [
+          "用能重放的结果结束演示",
+          "End the demonstration with a revisitable output"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "relationship-marketing-modes-creator-partnerships",
+    "action": "substantive-table",
+    "purpose": "五种模式的动作和适用边界对照",
+    "sourceSections": [
+      {
+        "section": 2,
+        "heading": [
+          "把五种称呼看成选择，而不是等级",
+          "Treat the five labels as choices, not ranks"
+        ]
+      },
+      {
+        "section": 3,
+        "heading": [
+          "用一个系列说明关系怎样加深",
+          "Apply the distinction to a recurring series"
+        ]
+      }
+    ],
+    "placement": 3
+  },
+  {
+    "slug": "instagram-followers-youtube-subscribers-brand-comparison",
+    "action": "substantive-table",
+    "purpose": "用同一简报分别保存两端作品与指标证据",
+    "sourceSections": [
+      {
+        "section": 1,
+        "heading": [
+          "一个关注动作不等于一次必达曝光",
+          "A connection is not guaranteed exposure"
+        ]
+      },
+      {
+        "section": 2,
+        "heading": [
+          "先比较内容任务，再比较平台",
+          "Compare content jobs before platforms"
+        ]
+      },
+      {
+        "section": 3,
+        "heading": [
+          "把增长拆成发现、关系和持续观看",
+          "Separate discovery, connection and continued viewing"
+        ]
+      },
+      {
+        "section": 4,
+        "heading": [
+          "用一个假设简报做公平比较",
+          "Use one brief for a fair comparison"
+        ]
+      },
+      {
+        "section": 5,
+        "heading": [
+          "制作一张保持分母的比较表",
+          "Keep the denominator in the comparison"
+        ]
+      }
+    ],
+    "placement": 5
+  },
+  {
+    "slug": "college-fashionista-community-brand-partnerships",
+    "action": "task-scene",
+    "purpose": "拍摄动作把“通勤与上课”转成可见装载演示",
+    "sourceSections": [
+      {
+        "section": 3,
+        "heading": [
+          "品牌先提出校园生活中的具体任务",
+          "Give the brand brief a concrete campus task"
+        ]
+      }
+    ],
+    "placement": 3
+  },
+  {
+    "slug": "leofame-free-tiktok-likes-claims-data-literacy",
+    "action": "substantive-table",
+    "purpose": "保留假设数字、计算、百分点与结论边界",
+    "sourceSections": [
+      {
+        "section": 4,
+        "heading": [
+          "异常增长需要背景与交叉来源",
+          "Put unusual changes in context"
+        ]
+      },
+      {
+        "section": 5,
+        "heading": [
+          "用假设数字看清报表为什么会失真",
+          "Use hypothetical arithmetic to see the reporting problem"
+        ]
+      },
+      {
+        "section": 6,
+        "heading": [
+          "假设情境：合作前收到免费互动邀约",
+          "Worked scenario: an offer before a release"
+        ]
+      },
+      {
+        "section": 8,
+        "heading": [
+          "更正结论，不把未知删成零",
+          "Correct conclusions without rewriting unknowns as zero"
+        ]
+      }
+    ],
+    "placement": 5
+  }
+]

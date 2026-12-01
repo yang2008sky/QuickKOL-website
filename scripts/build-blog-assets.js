@@ -17,7 +17,7 @@ export async function generateBlogAssets() {
   const images = new Map();
   const imageFiles = new Set();
   const dataFiles = new Set();
-  const files = [...new Set(blogPosts.flatMap((post) => [post.cover, ...(post.figures || []).flatMap((figure) => [figure.file, ...Object.values(figure.files || {})])]).filter((file) => file && /\.(jpe?g|png|webp)$/i.test(file)))];
+  const files = [...new Set(blogPosts.flatMap((post) => [post.cover, ...Object.values(post.coverFiles || {}), ...(post.figures || []).flatMap((figure) => [figure.file, ...Object.values(figure.files || {})])]).filter((file) => file && /\.(jpe?g|png|webp)$/i.test(file)))];
   // Bound image work; reuse content-addressed outputs on subsequent builds.
   const pending = [...files];
   await Promise.all(Array.from({ length: 4 }, async () => {
@@ -60,13 +60,14 @@ export async function generateBlogAssets() {
       return [locale, Math.max(1, Math.ceil(locale === 'zh-CN' ? body.length / 300 : body.split(/\s+/).length / 200))];
     }));
     const coverVariants = images.get(post.cover);
-    const article = { ...post, readingTimes, coverVariants, figures: post.figures?.map((figure) => ({
+    const localizedCoverVariants = post.coverFiles ? Object.fromEntries(Object.entries(post.coverFiles).map(([locale, file]) => [locale, images.get(file)])) : undefined;
+    const article = { ...post, readingTimes, coverVariants, localizedCoverVariants, figures: post.figures?.map((figure) => ({
       ...figure,
       variants: Object.fromEntries([figure.file, ...Object.values(figure.files || {})].filter((file) => images.has(file)).map((file) => [file, images.get(file)])),
     })) };
     const contentUrl = await writeData(post.slug, article);
-    const { slug, title, summary, topic, tags, cover, coverAlt, date } = post;
-    index.push({ slug, title, summary, topic, tags, cover, coverAlt, date, readingTimes, coverVariants, contentUrl });
+    const { slug, title, summary, topic, tags, cover, coverAlt, coverFiles, date } = post;
+    index.push({ slug, title, summary, topic, tags, cover, coverAlt, coverFiles, date, readingTimes, coverVariants, localizedCoverVariants, contentUrl });
   }
 
   const searchUrls = {};
