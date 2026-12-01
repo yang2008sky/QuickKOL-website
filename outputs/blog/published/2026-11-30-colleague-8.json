@@ -1,0 +1,57 @@
+{
+  "publicationDate": "2026-12-01",
+  "articleCount": 8,
+  "sourceBranch": "seo-blog",
+  "sourceCommit": "812624f4b69960593c9d5bcb3cedc758bb7bb02d",
+  "mainCommit": "02d7d3061ba8fc9ba98a91310e7680e64a88eeeb",
+  "deploymentId": "dpl_HTN4VmM7d9arRy2ZputDethCetLs",
+  "deploymentVerified": true,
+  "archivePathOnMain": "outputs/blog/seo-creator-marketing-2026-11-30/",
+  "originalSourceSHA256": "a96ce793ade97100275883b9dad4cc89a55b86c76ce9aabd8a819dd0d428387f",
+  "articles": [
+    {
+      "slug": "post-on-youtube-creator-sponsored-upload",
+      "en": "https://www.quickkol.com/blog/post-on-youtube-creator-sponsored-upload/",
+      "zh": "https://www.quickkol.com/zh/blog/post-on-youtube-creator-sponsored-upload/"
+    },
+    {
+      "slug": "twitch-subscriber-leaderboard-following-list",
+      "en": "https://www.quickkol.com/blog/twitch-subscriber-leaderboard-following-list/",
+      "zh": "https://www.quickkol.com/zh/blog/twitch-subscriber-leaderboard-following-list/"
+    },
+    {
+      "slug": "traackr-creator-platform-evaluation",
+      "en": "https://www.quickkol.com/blog/traackr-creator-platform-evaluation/",
+      "zh": "https://www.quickkol.com/zh/blog/traackr-creator-platform-evaluation/"
+    },
+    {
+      "slug": "superfiliate-creator-affiliate-program-fit",
+      "en": "https://www.quickkol.com/blog/superfiliate-creator-affiliate-program-fit/",
+      "zh": "https://www.quickkol.com/zh/blog/superfiliate-creator-affiliate-program-fit/"
+    },
+    {
+      "slug": "relationship-marketing-modes-creator-partnerships",
+      "en": "https://www.quickkol.com/blog/relationship-marketing-modes-creator-partnerships/",
+      "zh": "https://www.quickkol.com/zh/blog/relationship-marketing-modes-creator-partnerships/"
+    },
+    {
+      "slug": "instagram-followers-youtube-subscribers-brand-comparison",
+      "en": "https://www.quickkol.com/blog/instagram-followers-youtube-subscribers-brand-comparison/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-followers-youtube-subscribers-brand-comparison/"
+    },
+    {
+      "slug": "college-fashionista-community-brand-partnerships",
+      "en": "https://www.quickkol.com/blog/college-fashionista-community-brand-partnerships/",
+      "zh": "https://www.quickkol.com/zh/blog/college-fashionista-community-brand-partnerships/"
+    },
+    {
+      "slug": "leofame-free-tiktok-likes-claims-data-literacy",
+      "en": "https://www.quickkol.com/blog/leofame-free-tiktok-likes-claims-data-literacy/",
+      "zh": "https://www.quickkol.com/zh/blog/leofame-free-tiktok-likes-claims-data-literacy/"
+    }
+  ],
+  "verifiedAt": "2026-12-01T08:26:20.601841+00:00",
+  "productionChecks": 22,
+  "liveBlogGzipBytes": 250889,
+  "deploymentUrl": "https://quick-kol-website-lwz8dzjkj-daniel-projects01.vercel.app"
+}
