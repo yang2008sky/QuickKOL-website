@@ -1,4 +1,5 @@
 import { generateLocaleAssets } from './scripts/build-locales.js';
+import { generateBlogAssets } from './scripts/build-blog-assets.js';
 import { defineConfig } from "vite";
 import middleware from './middleware.js';
 
@@ -14,7 +15,7 @@ const redirects = (server) => {
 };
 
 export default defineConfig({
-  plugins: [{ name: 'localized-catalogs', configResolved: generateLocaleAssets }, { name: 'site-redirects', configureServer: redirects, configurePreviewServer: redirects }],
+  plugins: [{ name: 'blog-assets', async configResolved() { await generateBlogAssets(); await generateLocaleAssets(); } }, { name: 'site-redirects', configureServer: redirects, configurePreviewServer: redirects }],
   build: {
     manifest: true,
     rollupOptions: {

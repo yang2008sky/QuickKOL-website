@@ -5,7 +5,7 @@ import { renderCreatorShowcase, mountCreatorShowcase } from "./creator-showcase.
 import { createCampaignWorkflow } from "./campaign-workflow.js";
 import { renderCapabilityDemo, mountCapabilityDemo, capabilityPlaybackDuration } from "./capability-demos.js";
 import { mountHeroParticles } from "./hero-particles.js";
-import { initI18n, setPageLocale, languages, resolveLocale, localizeText, isLocaleAvailable, loadLocale, applyTranslations, loadLocalizedSearch } from "./i18n.js";
+import { initI18n, setPageLocale, languages, resolveLocale, localizeText, isLocaleAvailable, loadLocale, applyTranslations } from "./i18n.js";
 import "@phosphor-icons/web/regular";
 
 const savedTheme = window.localStorage.getItem("quickkol-theme");
@@ -233,7 +233,7 @@ const pathname = routePath(window.location.pathname);
 
 const isBlogPage = /^\/blog(?:\/|$)/.test(pathname);
 const blogModule = isBlogPage ? await import('./blog.js') : null;
-if (isBlogPage && new URLSearchParams(window.location.search).get('q')?.trim()) await loadLocalizedSearch(currentLanguage);
+const blogData = isBlogPage ? await blogModule.prepareBlog(currentLanguage) : null;
 const isPricingPage = /^\/pricing\/?$/.test(pathname);
 const isAboutPage = /^\/about\/?$/.test(pathname);
 const isContactPage = /^\/contact\/?$/.test(pathname);
@@ -517,7 +517,8 @@ const siteMarkup = `
   <div class="toast" data-toast role="status" aria-live="polite"></div>
 `;
 
-app.innerHTML = isBlogPage || isPricingPage || isAboutPage || isContactPage || isFaqPage || isRateCalculatorPage || isCampaignCalculatorPage || isInvoiceGeneratorPage || legalPageType ? siteMarkup.replace(/<main id="main">[\s\S]*?<\/main>/, '<main id="main"></main>') : siteMarkup;
+const preserveBlogContent = isBlogPage && !!app.querySelector('.blog-library, .blog-article-content');
+if (!preserveBlogContent) app.innerHTML = isBlogPage || isPricingPage || isAboutPage || isContactPage || isFaqPage || isRateCalculatorPage || isCampaignCalculatorPage || isInvoiceGeneratorPage || legalPageType ? siteMarkup.replace(/<main id="main">[\s\S]*?<\/main>/, '<main id="main"></main>') : siteMarkup;
 
 window.addEventListener("quickkol:locale", () => {
   for (const link of document.querySelectorAll("[data-footer-ai]")) {
@@ -553,7 +554,7 @@ if (isInvoiceGeneratorPage) {
   mountPricing(currentLanguage);
 } else if (isBlogPage) {
   const { mountBlog } = blogModule;
-  await mountBlog(currentLanguage);
+  await mountBlog(currentLanguage, blogData, preserveBlogContent);
 } else {
 
 const toast = document.querySelector("[data-toast]");

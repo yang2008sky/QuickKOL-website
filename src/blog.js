@@ -1,5 +1,5 @@
 import { localizedBlogArticles } from './blog-localization-manifest.js';
-import { blogPosts, blogTopics } from './blog-registry.js';
+import { blogPosts, blogTopics, loadBlogPost, loadBlogSearch } from './blog-data.js';
 import { instagramActionGoal } from './blog-instagram-goal-math.js';
 import './blog.css';
 import './blog-reading-v11.css';
@@ -8,12 +8,25 @@ import { routePath, localizedPath, pathLocale, isBlogLanguage } from './localize
 import { BLOG_PAGE_SIZE as PAGE_SIZE, blogPageItems, blogPagePath } from './blog-pagination.js';
 import { aggregateEngagement, compareEngagement, viewEngagement } from './blog-engagement-math.js';
 import { followerNetChange } from './blog-follower-math.js';
-import { initI18n, setPageLocale, localizeCopy, applyTranslations, loadLocale, localizeText, localizedReadTime, loadLocalizedSearch } from './i18n.js';
+import { initI18n, setPageLocale, localizeCopy, applyTranslations, loadLocale, localizeText, localizedReadTime } from './i18n.js';
 
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 const arrow = '<i class="ph ph-arrow-up-right" aria-hidden="true"></i>';
 
-export async function mountBlog(initialLocale) {
+export async function prepareBlog(initialLocale) {
+  const slug = routePath(window.location.pathname).match(/^\/blog\/([^/]+)\/?$/)?.[1];
+  const item = blogPosts.find((post) => post.slug === slug);
+  const allowed = item && (!isBlogLanguage(initialLocale) || localizedBlogArticles.some((post) => post.slug === slug));
+  const query = new URLSearchParams(window.location.search).get('q')?.trim();
+  const [post, search] = await Promise.all([
+    allowed ? loadBlogPost(item) : null,
+    !slug && query ? loadBlogSearch(initialLocale) : {},
+  ]);
+  return { post, search };
+}
+
+export async function mountBlog(initialLocale, prepared, preserveContent = false) {
+  prepared ??= await prepareBlog(initialLocale);
   const translatedSlugs = new Set(localizedBlogArticles.map(({ slug }) => slug));
   const availablePosts = isBlogLanguage(initialLocale) ? blogPosts.filter(({ slug }) => translatedSlugs.has(slug)) : blogPosts;
   document.documentElement.dataset.theme = window.localStorage.getItem('quickkol-blog-theme') || 'dark';
@@ -21,7 +34,7 @@ export async function mountBlog(initialLocale) {
   const main = document.querySelector('#main');
   const params = new URLSearchParams(window.location.search);
   let query = params.get('q') || '';
-  let localizedSearch = query ? await loadLocalizedSearch(locale) : {};
+  let localizedSearch = prepared.search;
   let tag = params.get('tag') || '';
   const pathname = routePath(window.location.pathname);
   const pageRoute = pathname.match(/^\/blog(?:\/topic\/([a-z-]+))?(?:\/page\/(\d+))?\/?$/);
@@ -30,7 +43,7 @@ export async function mountBlog(initialLocale) {
   let topic = archive?.key || legacyTopic;
   let page = Math.max(1, Number.parseInt(pageRoute?.[2] || params.get('page'), 10) || 1);
   const slug = pageRoute && (!pageRoute[1] || archive) ? '' : pathname.replace(/^\/blog\/?/, '').replace(/\/$/, '');
-  const post = availablePosts.find((item) => item.slug === slug);
+  const post = prepared.post;
   const allTags = [...new Set(availablePosts.flatMap((item) => item.tags))];
   const tagCounts = new Map(allTags.map((item) => [item, availablePosts.filter((post) => post.tags.includes(item)).length]));
   const tags = [...allTags].sort((a, b) => tagCounts.get(b) - tagCounts.get(a) || a.localeCompare(b)).slice(0, 10);
@@ -43,6 +56,7 @@ export async function mountBlog(initialLocale) {
   const readTime = (item) => {
     const generated = localizedReadTime(item.slug);
     if (generated !== undefined) return generated;
+    if (item.readingTimes?.[locale] !== undefined) return item.readingTimes[locale];
     const content = [
       text(item.summary),
       text(item.answer),
@@ -53,6 +67,10 @@ export async function mountBlog(initialLocale) {
     return Math.max(1, Math.ceil(['zh-CN', 'ja', 'ko'].includes(locale) ? content.length / 300 : content.split(/\s+/).length / 200));
   };
   const coverUrl = (item) => `/assets/blog/${item.cover}`;
+  const imageAttributes = (file, variants, sizes, width) => {
+    const image = variants?.find((variant) => variant.width >= width) || variants?.at(-1);
+    return `src="${escapeHtml(image?.src || `/assets/blog/${file}`)}"${variants?.length ? ` srcset="${variants.map((variant) => `${escapeHtml(variant.src)} ${variant.width}w`).join(', ')}" sizes="${sizes}"` : ''}`;
+  };
   const sitePath = (path) => localizedPath(path, pathLocale(window.location.pathname));
   const listUrl = () => sitePath(`/blog/${window.location.search}`);
   const postUrl = (item) => sitePath(`/blog/${item.slug}/${window.location.search}`);
@@ -272,7 +290,7 @@ export async function mountBlog(initialLocale) {
   }
 
   function renderCard(item) {
-    return `<a class="blog-card" href="${escapeHtml(postUrl(item))}"><div class="blog-cover"><img src="${coverUrl(item)}" alt="${escapeHtml(text(item.coverAlt))}" loading="lazy" width="640" height="360" /></div><div class="blog-card-meta"><span class="blog-badge">${topicName(item.topic)}</span><time datetime="${item.date}">${date(item.date)}</time></div><h3>${escapeHtml(text(item.title))}</h3><p class="blog-card-description">${escapeHtml(text(item.summary))}</p><div class="blog-card-bottom"><small>Daniel Craig · ${readTime(item)} ${copy('分钟阅读', 'min read')}</small><span>${copy('阅读', 'Read')} ${arrow}</span></div></a>`;
+    return `<a class="blog-card" href="${escapeHtml(postUrl(item))}"><div class="blog-cover"><img ${imageAttributes(item.cover, item.coverVariants, "(max-width: 680px) calc(100vw - 40px), (max-width: 1100px) 40vw, 360px", 480)} alt="${escapeHtml(text(item.coverAlt))}" loading="lazy" width="640" height="360" /></div><div class="blog-card-meta"><span class="blog-badge">${topicName(item.topic)}</span><time datetime="${item.date}">${date(item.date)}</time></div><h3>${escapeHtml(text(item.title))}</h3><p class="blog-card-description">${escapeHtml(text(item.summary))}</p><div class="blog-card-bottom"><small>Daniel Craig · ${readTime(item)} ${copy('分钟阅读', 'min read')}</small><span>${copy('阅读', 'Read')} ${arrow}</span></div></a>`;
   }
 
   function activeFilters() {
@@ -294,8 +312,7 @@ export async function mountBlog(initialLocale) {
     const matching = availablePosts.filter((item) => {
       if ((topic && item.topic !== topic) || (tag && !item.tags.includes(tag))) return false;
       if (!terms.length) return true;
-      const localizedContent = [text(item.title), text(item.summary), ...item.sections.flatMap(([heading, body]) => [text(heading), text(body)])].join(' ');
-      const searchable = (JSON.stringify(item) + ' ' + (localizedSearch[item.slug] || localizedContent)).toLocaleLowerCase();
+      const searchable = localizedSearch[item.slug] || '';
       return terms.every((term) => searchable.includes(term));
     });
     const pages = Math.max(1, Math.ceil(matching.length / PAGE_SIZE));
@@ -662,13 +679,13 @@ export async function mountBlog(initialLocale) {
       linkedInternalUrls.clear();
       // Link neighboring articles in each topic so older guides stay connected.
       const topicPosts = availablePosts.filter((item) => item.topic === post.topic);
-      const topicIndex = topicPosts.indexOf(post);
+      const topicIndex = topicPosts.findIndex((item) => item.slug === post.slug);
       const relatedStart = Math.max(0, Math.min(topicIndex - 1, topicPosts.length - 3));
-      const relatedPosts = topicPosts.slice(relatedStart, relatedStart + 3).filter((item) => item !== post);
+      const relatedPosts = topicPosts.slice(relatedStart, relatedStart + 3).filter((item) => item.slug !== post.slug);
       const renderDeepDive = () => post.deepDive.map((section, index) => `<section id="deep-dive-${index + 1}"><h2>${escapeHtml(text(section.heading))}</h2>${linkedParagraphs(post, section.body, section.citations)}</section>`).join('');
       const sourceList = `<section class="blog-sources" id="sources"><h2>${copy('资料来源与延伸阅读', 'Sources and further reading')}</h2><ul>${post.sources.map((source, index) => `<li><span class="blog-list-index">${String(index + 1).padStart(2, '0')}</span><a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(text(source.label))} ${arrow}</a></li>`).join('')}</ul><p>${copy('外部页面可能更新；平台规则、合同与当地法规应在 Campaign 启动前再次确认。', 'External pages can change. Recheck platform rules, contracts and local law before launch.')}</p></section>`;
       const toc = `<nav class="blog-toc" aria-label="${copy('文章目录', 'Article contents')}"><p>${copy('本文目录', 'IN THIS ARTICLE')}</p><a href="#answer">${copy('先给结论', 'The short answer')}</a>${post.sections.map(([heading], index) => `<a href="#section-${index + 1}">${escapeHtml(text(heading))}</a>`).join('')}${post.deepDive.map((section, index) => `<a href="#deep-dive-${index + 1}">${escapeHtml(text(section.heading))}</a>`).join('')}${post.table ? `<a href="#evidence-table">${escapeHtml(text(post.table.title))}</a>` : ''}${post.tool ? `<a href="#interactive-tool">${escapeHtml(text(post.tool.title))}</a>` : ''}<a href="#sources">${copy('资料来源与延伸阅读', 'Sources')}</a></nav>`;
-      main.innerHTML = `<article class="${post.readingStyle === 'v1.1' ? 'blog-reading-v11' : ''}"><div class="blog-article-hero"><a class="blog-back" href="${escapeHtml(listUrl())}">← ${copy('所有文章', 'All articles')}</a><p class="blog-kicker">QUICKKOL BLOG / ${topicName(post.topic)}</p><h1>${escapeHtml(text(post.title))}</h1><p class="blog-intro">${escapeHtml(text(post.summary))}</p><div class="blog-article-meta"><span><a href="${sitePath('/about/')}#daniel-craig" rel="author">Daniel Craig</a></span><time datetime="${post.date}">${date(post.date)}</time><span>${readTime(post)} ${copy('分钟阅读', 'min read')}</span></div></div><div class="blog-article-layout"><div class="blog-article-inner">${toc}<div class="blog-article-content"><img class="blog-article-cover" src="${coverUrl(post)}" alt="${escapeHtml(text(post.coverAlt))}" width="640" height="360" />${post.coverCredit ? `<p class="blog-cover-credit">${escapeHtml(text(post.coverCredit))}</p>` : ''}<section class="blog-answer" id="answer"><p class="blog-answer-label">${copy('总结', 'THE SHORT ANSWER')}</p>${renderAnswer(post)}</section>${post.sections.map(([heading, body, citations = []], index) => `<section id="section-${index + 1}"><h2>${escapeHtml(text(heading))}</h2>${linkedParagraphs(post, body, citations)}${(post.figures || []).filter(figure => figure.afterSection === index + 1).map(figure => figure.kind === 'comparison-table' ? renderComparisonFigure(figure) : figure.kind === 'process-flow' ? renderProcessFigure(figure) : `<figure class="blog-inline-figure"><img src="/assets/blog/${escapeHtml(figure.files?.[locale] || figure.file)}" alt="${escapeHtml(text(figure.alt))}" loading="lazy" width="${figure.width || 1200}" height="${figure.heights?.[locale] || 540}" /><figcaption>${escapeHtml(text(figure.caption))}</figcaption></figure>`).join('')}</section>`).join('')}${renderDeepDive()}${renderTable(post)}${renderTool(post.tool)}<aside class="blog-product-note"><p class="blog-kicker">IN QUICKKOL</p><h2>${post.cta ? escapeHtml(text(post.cta.title)) : copy('把方法变成可执行的 Campaign', 'Turn the method into an executable campaign')}</h2><p>${post.cta ? escapeHtml(text(post.cta.body)) : copy('用 QuickKOL Agent 整理需求、发现达人、准备个性化外联，并把关键状态留在同一条工作流里。', 'Use QuickKOL Agent to structure requirements, discover creators, prepare personalized outreach and keep campaign decisions in one workflow.')}</p><a href="${escapeHtml(post.cta?.href || '/#agent-team')}">${post.cta ? escapeHtml(text(post.cta.label)) : copy('体验 QuickKOL Agent', 'Try QuickKOL Agent')} ${arrow}</a></aside>${sourceList}<div class="blog-related"><p class="blog-kicker">${copy('继续阅读', 'KEEP READING')}</p>${relatedPosts.map((item, index) => `<a href="${escapeHtml(postUrl(item))}"><span class="blog-list-index">${String(index + 1).padStart(2, '0')}</span><span>${escapeHtml(text(item.title))} ${arrow}</span></a>`).join('')}<a href="${sitePath(blogPagePath(1, post.topic))}"><span class="blog-list-index">${arrow}</span><span>${copy('浏览主题：', 'Explore topic: ')}${escapeHtml(topicName(post.topic))}</span></a></div></div></div></div></article>${cta()}`;
+      main.innerHTML = `<article class="${post.readingStyle === 'v1.1' ? 'blog-reading-v11' : ''}"><div class="blog-article-hero"><a class="blog-back" href="${escapeHtml(listUrl())}">← ${copy('所有文章', 'All articles')}</a><p class="blog-kicker">QUICKKOL BLOG / ${topicName(post.topic)}</p><h1>${escapeHtml(text(post.title))}</h1><p class="blog-intro">${escapeHtml(text(post.summary))}</p><div class="blog-article-meta"><span><a href="${sitePath('/about/')}#daniel-craig" rel="author">Daniel Craig</a></span><time datetime="${post.date}">${date(post.date)}</time><span>${readTime(post)} ${copy('分钟阅读', 'min read')}</span></div></div><div class="blog-article-layout"><div class="blog-article-inner">${toc}<div class="blog-article-content"><img class="blog-article-cover" data-share-image="${escapeHtml(coverUrl(post))}" ${imageAttributes(post.cover, post.coverVariants, "(max-width: 900px) calc(100vw - 40px), 860px", 1280)} alt="${escapeHtml(text(post.coverAlt))}" width="640" height="360" />${post.coverCredit ? `<p class="blog-cover-credit">${escapeHtml(text(post.coverCredit))}</p>` : ''}<section class="blog-answer" id="answer"><p class="blog-answer-label">${copy('总结', 'THE SHORT ANSWER')}</p>${renderAnswer(post)}</section>${post.sections.map(([heading, body, citations = []], index) => `<section id="section-${index + 1}"><h2>${escapeHtml(text(heading))}</h2>${linkedParagraphs(post, body, citations)}${(post.figures || []).filter(figure => figure.afterSection === index + 1).map(figure => figure.kind === 'comparison-table' ? renderComparisonFigure(figure) : figure.kind === 'process-flow' ? renderProcessFigure(figure) : `<figure class="blog-inline-figure"><img ${imageAttributes(figure.files?.[locale] || figure.file, figure.variants?.[figure.files?.[locale] || figure.file], "(max-width: 900px) calc(100vw - 40px), 860px", 1280)} alt="${escapeHtml(text(figure.alt))}" loading="lazy" width="${figure.width || 1200}" height="${figure.heights?.[locale] || 540}" /><figcaption>${escapeHtml(text(figure.caption))}</figcaption></figure>`).join('')}</section>`).join('')}${renderDeepDive()}${renderTable(post)}${renderTool(post.tool)}<aside class="blog-product-note"><p class="blog-kicker">IN QUICKKOL</p><h2>${post.cta ? escapeHtml(text(post.cta.title)) : copy('把方法变成可执行的 Campaign', 'Turn the method into an executable campaign')}</h2><p>${post.cta ? escapeHtml(text(post.cta.body)) : copy('用 QuickKOL Agent 整理需求、发现达人、准备个性化外联，并把关键状态留在同一条工作流里。', 'Use QuickKOL Agent to structure requirements, discover creators, prepare personalized outreach and keep campaign decisions in one workflow.')}</p><a href="${escapeHtml(post.cta?.href || '/#agent-team')}">${post.cta ? escapeHtml(text(post.cta.label)) : copy('体验 QuickKOL Agent', 'Try QuickKOL Agent')} ${arrow}</a></aside>${sourceList}<div class="blog-related"><p class="blog-kicker">${copy('继续阅读', 'KEEP READING')}</p>${relatedPosts.map((item, index) => `<a href="${escapeHtml(postUrl(item))}"><span class="blog-list-index">${String(index + 1).padStart(2, '0')}</span><span>${escapeHtml(text(item.title))} ${arrow}</span></a>`).join('')}<a href="${sitePath(blogPagePath(1, post.topic))}"><span class="blog-list-index">${arrow}</span><span>${copy('浏览主题：', 'Explore topic: ')}${escapeHtml(topicName(post.topic))}</span></a></div></div></div></div></article>${cta()}`;
       document.querySelectorAll('[data-blog-tool]').forEach(updateBlogTool);
     } else {
       const guide = archive && availablePosts.find((item) => item.slug === archive.guide);
@@ -714,7 +731,12 @@ export async function mountBlog(initialLocale) {
     if (!event.target.matches('[data-blog-search]')) return;
     query = event.target.value;
     page = 1;
-    if (query.trim() && isBlogLanguage(locale)) localizedSearch = await loadLocalizedSearch(locale);
+    if (query.trim()) {
+      const results = document.querySelector('.blog-results');
+      results.setAttribute('aria-busy', 'true');
+      try { localizedSearch = await loadBlogSearch(locale); }
+      finally { results.removeAttribute('aria-busy'); }
+    }
     renderResults();
   });
   document.addEventListener('submit', (event) => {
@@ -763,6 +785,12 @@ export async function mountBlog(initialLocale) {
   }, { passive: true });
   initI18n(locale);
   updateTheme();
-  render();
+  if (preserveContent) {
+    if (!post) {
+      document.querySelector('[data-blog-search]').value = query;
+      if (activeFilters().length) renderResults();
+    }
+    metadata();
+  } else render();
   applyTranslations();
 }

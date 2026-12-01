@@ -25,6 +25,7 @@ export async function createPrerenderer() {
   });
   const code = `(async () => {${bundle.outputFiles[0].text}\n})()`;
   const localeFiles = new Map();
+  const blogFiles = new Map();
   const localeFile = async (file, optional = false) => {
     if (!localeFiles.has(file)) {
       try { localeFiles.set(file, JSON.parse(await readFile(new URL('../public/locales/' + file, import.meta.url), 'utf8'))); }
@@ -41,6 +42,10 @@ export async function createPrerenderer() {
       },
     });
     try {
+      window.__quickkolReadBlogData = async (path) => {
+        if (!blogFiles.has(path)) blogFiles.set(path, JSON.parse(await readFile(new URL('../public' + path, import.meta.url), 'utf8')));
+        return blogFiles.get(path);
+      };
       window.__quickkolLoadLocale = async (language, slug) => {
         const core = await localeFile(language + '/core.json');
         return { strings: { ...core.strings, ...(slug ? await localeFile(language + '/articles/' + slug + '.json', true) : {}) }, readingTimes: core.readingTimes };

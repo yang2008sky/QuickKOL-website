@@ -11,3 +11,6 @@ exports/
 design-qa.md
 public/assets/blog/share/
 public/locales/
+public/assets/blog-data/
+public/assets/blog/optimized/
+src/generated/blog-index.json

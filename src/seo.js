@@ -92,7 +92,7 @@ export function initSeo() {
       path: window.location.pathname,
       title: document.title,
       description: document.querySelector('meta[name="description"]').content,
-      image: cover ? articleShareImage(cover.getAttribute('src')) : shareImage,
+      image: cover ? articleShareImage(cover.dataset.shareImage || cover.getAttribute('src')) : shareImage,
       imageAlt: cover ? cover.alt : shareImageAlt,
       type: cover ? 'article' : 'website',
     });

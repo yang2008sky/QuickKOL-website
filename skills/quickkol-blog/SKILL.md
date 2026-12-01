@@ -2,7 +2,7 @@
 name: quickkol-blog
 description: 为 QuickKOL（AI 找达人工具）策划、研究、撰写与交付 SEO/GEO 博客。适用于从竞品关键词批量生产文章（如一次 40 个词）、单篇写作、旧稿优化和网站内容接入；先判断产品相关性、搜索意图与站内覆盖，再按页面类型写作并完成单篇及批次验收。
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # QuickKOL Blog
@@ -64,7 +64,7 @@ CTA 与当前任务对应，不每段插产品，也不以产品推广替代答�
 
 ### 6. 接入与交接
 
-需要资源制作或网站接入时，阅读 [资源、接入与验证](references/delivery.md)，文章呈现默认沿用 [白底阅读样式](references/reading-layout.md)。只交稿时无需运行整站构建；写作 skill 的说明不会自动改变站点渲染器。
+需要资源制作或网站接入时，阅读 [资源、接入与验证](references/delivery.md)，文章呈现默认沿用 [白底阅读样式](references/reading-layout.md)。只交稿时无需运行整站构建；网站接入沿用构建时拆包与自动缩略图流程，不把完整文章库重新导入浏览器。写作 skill 的说明不会自动安装这些站点代码。
 
 输出建议放在目标工作区的 `outputs/blog/<batch-id>/`：
 
