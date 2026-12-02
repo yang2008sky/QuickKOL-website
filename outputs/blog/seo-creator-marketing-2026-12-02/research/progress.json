@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "inputs": 30,
+  "new_bilingual_articles": 9,
+  "new_page_keyword_coverage": 11,
+  "existing_coverage_keywords": 19,
+  "drafts": "complete",
+  "images": "complete",
+  "preview": "integrated and checked",
+  "githubUploaded": false,
+  "productionDeployed": false,
+  "coverRevision": {
+    "replacedTextCovers": 5,
+    "photographicCoversNow": 9,
+    "retainedOriginalCovers": 4,
+    "bodyPhotosUnchanged": 2,
+    "preview": "complete",
+    "githubUploaded": false
+  },
+  "uploadAuthorized": true,
+  "deliveryStatus": "authorized handoff package; production pending"
+}

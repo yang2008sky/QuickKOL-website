@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-02",
+  "origin": "built-in image_gen fictional editorial photographs",
+  "coverDesigns": 9,
+  "coverJPEGFiles": 9,
+  "bodyPhotos": 2,
+  "publicJPEGFiles": 11,
+  "latestReplacementCovers": 5,
+  "retainedCovers": 4,
+  "retainedBodyPhotos": 2,
+  "coverSpec": "1672x941 sRGB JPEG quality85",
+  "bodySpec": "1200x800 sRGB JPEG quality85",
+  "sourceDirectories": [
+    "source-images/photos/",
+    "source-images/cover-photo-revision/"
+  ],
+  "prompts": "research/image-prompts.json",
+  "latestPrompts": "research/cover-photo-revision/prompts.json",
+  "publicAIProductionLabel": false,
+  "typographicCovers": 0,
+  "oldTypographyArchive": "qa/cover-photo-revision/superseded-text-covers/;not for upload",
+  "githubUploaded": false
+}

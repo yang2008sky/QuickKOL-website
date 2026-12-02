@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-02",
+  "article_html_pages": 18,
+  "results": [
+    {
+      "slug": "twitter-marketing-creator-conversation-plan",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "twitter-marketing-creator-conversation-plan",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "youtube-commenting-creator-campaign-participation",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "youtube-commenting-creator-campaign-participation",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "brand-audit-before-creator-brief",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "brand-audit-before-creator-brief",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "audience-analysis-creator-content-decision",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "audience-analysis-creator-content-decision",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "facebook-video-ads-creator-footage-brief",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "facebook-video-ads-creator-footage-brief",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "digital-marketing-july-2026-creator-brief-review",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "digital-marketing-july-2026-creator-brief-review",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "most-popular-youtube-videos-record-examples",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 6,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "most-popular-youtube-videos-record-examples",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 6,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "linkedin-groups-b2b-creator-community",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "linkedin-groups-b2b-creator-community",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "google-brand-account-youtube-team-access",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "google-brand-account-youtube-team-access",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    }
+  ],
+  "figurePreflight": {
+    "pass": 0,
+    "fail": 0,
+    "review": 40
+  }
+}

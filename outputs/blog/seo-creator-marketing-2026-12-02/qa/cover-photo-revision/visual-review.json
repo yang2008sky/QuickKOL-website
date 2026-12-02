@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "revision": "five rejected typographic covers replaced by scene photographs",
+  "status": "passed",
+  "photographicCovers": 9,
+  "replacedCovers": 5,
+  "retainedCovers": 4,
+  "unchangedBodyPhotos": 2,
+  "uniqueJPEGs": 11,
+  "rasterReviewRows": 40,
+  "manualReview": "All nine covers viewed together;five new photographs individually inspected;actual 12-card list including three adjacent old covers inspected;selected mobile crops inspected",
+  "actualBrowserChecks": 36,
+  "listChecks": 4,
+  "nativeTableChecks": 16,
+  "files": [
+    "qa/covers-zh.png",
+    "qa/covers-en.png",
+    "qa/cover-review/list-boundary-en.png",
+    "qa/screens/youtube-commenting-creator-campaign-participation-en-mobile-cover.png"
+  ],
+  "oldTypeImages": "archived only under qa/cover-photo-revision/superseded-text-covers;not referenced or publication resources",
+  "generationMode": "built-in image_gen",
+  "githubUploaded": false
+}
