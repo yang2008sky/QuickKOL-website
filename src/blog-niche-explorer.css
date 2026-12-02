@@ -1,0 +1,20 @@
+.blog-reading-v11 .blog-niche-explorer { margin: 30px 0 38px; padding: 24px; border: 1px solid #dfdeea; border-radius: 16px; background: #fbf9fd; color: #252035; }
+.blog-reading-v11 .blog-niche-explorer h3 { margin: 0 0 10px; font-size: 21px; line-height: 1.45; }
+.blog-reading-v11 .blog-article-content .blog-niche-explorer p.niche-intro,
+.blog-reading-v11 .blog-article-content .blog-niche-explorer p.niche-note { margin: 0 0 18px; font-size: 14px; line-height: 1.65; color: #625d70; }
+.niche-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.niche-controls button { padding: 10px 14px; border: 1px solid #d3cedf; border-radius: 8px; background: #fff; color: #514967; font: inherit; font-size: 13px; cursor: pointer; }
+.niche-controls button[aria-pressed='true'] { background: #513582; color: #fff; border-color: #513582; }
+.niche-controls button:focus-visible { outline: 3px solid #a68dcf; outline-offset: 3px; }
+.blog-reading-v11 .blog-article-content .blog-niche-explorer p.niche-scope { margin: 0 0 18px; font-size: 14px; line-height: 1.6; }
+.niche-bars { display: grid; gap: 16px; padding: 0; margin: 0 0 22px; list-style: none; }
+.niche-row-label { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 7px; font-size: 14px; }
+.niche-track { height: 12px; overflow: hidden; border-radius: 4px; background: #ede9f1; }
+.niche-bar { display: block; height: 100%; background: #7952ad; }
+.niche-bar-1 { background: #cd7962; }
+.niche-bar-2 { background: #8b8994; }
+.blog-niche-explorer figcaption { padding-top: 14px; border-top: 1px solid #e3deeb; font-size: 12px; line-height: 1.6; color: #70697d; }
+@media (max-width:760px) {
+  .blog-reading-v11 .blog-niche-explorer { padding: 18px; }
+  .blog-reading-v11 .blog-niche-explorer h3 { font-size: 18px; }
+}

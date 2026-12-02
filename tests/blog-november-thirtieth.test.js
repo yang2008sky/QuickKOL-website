@@ -9,8 +9,8 @@ import { articleShareImage } from '../src/seo.js';
 
 test('all eight handed-off articles retain their bilingual content and sources', () => {
   assert.equal(posts.length, 8);
-  assert.equal(blogPosts.length, 720);
-  assert.deepEqual(blogPosts.slice(0, 8).map((post) => post.slug), posts.map((post) => post.slug));
+  const handedOffSlugs = new Set(posts.map((post) => post.slug));
+  assert.deepEqual(blogPosts.filter((post) => handedOffSlugs.has(post.slug)).map((post) => post.slug), posts.map((post) => post.slug));
   for (const post of posts) {
     const before = original.find((item) => item.slug === post.slug);
     for (const key of ['title', 'summary', 'metaDescription', 'answer', 'sections', 'deepDive', 'sources', 'internalLinks', 'date', 'updatedDate']) {

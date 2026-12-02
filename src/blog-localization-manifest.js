@@ -2,6 +2,7 @@ export const blogLanguages = ["vi","id","hi","bn","ja","ko","de","fr","es","pt"]
 
 // Completed publication coverage; original dates are preserved.
 export const localizedBlogArticles = [
+  { slug: "gta-6-influencer-marketing-launch-research", date: "2026-12-01", topic: "campaign" },
   {
     "slug": "creator-campaign-status-system",
     "date": "2026-07-31",

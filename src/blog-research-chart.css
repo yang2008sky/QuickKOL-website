@@ -1,0 +1,29 @@
+.blog-reading-v11 .blog-research-chart { padding: 24px; margin: 30px 0 38px; border: 1px solid #dedbe7; border-radius: 16px; background: #fff; }
+.blog-reading-v11 .blog-research-chart h3 { margin: 0 0 12px; font-size: 21px; line-height: 1.45; }
+.blog-reading-v11 .blog-article-content .blog-research-chart p.research-chart-intro,
+.blog-reading-v11 .blog-article-content .blog-research-chart p.research-chart-scope { margin: 0 0 18px; color: #635c70; font-size: 14px; line-height: 1.65; }
+.research-chart-controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; }
+.research-chart-controls button { padding: 9px 14px; border: 1px solid #d8d1e3; border-radius: 8px; background: #fff; color: #534165; font: inherit; font-size: 13px; cursor: pointer; }
+.research-chart-controls button[aria-pressed='true'] { background: #523581; color: #fff; border-color: #523581; }
+.research-chart-controls button:focus-visible,
+.research-chart-data summary:focus-visible { outline: 3px solid #a68dcf; outline-offset: 3px; }
+.research-chart-bars { display: grid; gap: 18px; margin: 0 0 24px; padding: 0; list-style: none; }
+.research-chart-label { display: flex; justify-content: space-between; gap: 14px; margin-bottom: 7px; font-size: 14px; line-height: 1.5; }
+.research-chart-label strong { flex-shrink: 0; color: #35303c; }
+.research-chart-track { height: 11px; border-radius: 4px; overflow: hidden; background: #efedf3; }
+.research-chart-bar { display: block; height: 100%; background: #7952ad; }
+.research-color-1 { background: #ce7d65; }
+.research-color-2 { background: #568780; }
+.research-chart-data { margin-top: 20px; }
+.research-chart-data summary { color: #594178; font-size: 13px; cursor: pointer; }
+.research-chart-scroll { overflow-x: auto; margin-top: 12px; }
+.research-chart-scroll table { width: 100%; min-width: 440px; border-collapse: collapse; font-size: 12px; line-height: 1.6; }
+.research-chart-scroll th,
+.research-chart-scroll td { padding: 9px 10px; text-align: left; border-bottom: 1px solid #ebe8ef; }
+.research-chart-scroll tbody th { font-weight: 500; }
+.blog-research-chart figcaption { margin-top: 20px; padding-top: 14px; border-top: 1px solid #e6e1ec; color: #736b7e; font-size: 12px; line-height: 1.65; }
+@media (max-width:760px) {
+  .blog-reading-v11 .blog-research-chart { padding: 18px; }
+  .blog-reading-v11 .blog-research-chart h3 { font-size: 18px; }
+  .research-chart-label { font-size: 13px; }
+}
