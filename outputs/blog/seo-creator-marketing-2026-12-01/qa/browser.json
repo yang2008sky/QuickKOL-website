@@ -1,0 +1,644 @@
+{
+  "date": "2026-12-01",
+  "pages": 36,
+  "results": [
+    {
+      "slug": "tiktok-like-follower-bots-automation-literacy",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/tiktok-like-follower-bots-automation-literacy/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-like-follower-bots-automation-literacy.zh.jpg",
+          "alt": "浅色主题文字封面：TikTok机器人，互动从何而来；自动化不等于真实互动",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "tiktok-like-follower-bots-automation-literacy",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/tiktok-like-follower-bots-automation-literacy/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-like-follower-bots-automation-literacy.jpg",
+          "alt": "Light typographic cover: TikTok bots; automation is not authenticity",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "favikon-discovery-scores-brand-work",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/favikon-discovery-scores-brand-work/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/favikon-discovery-scores-brand-work.jpg",
+          "alt": "研究人员站在冷色评审室，挑选作品墙上的摄影样本",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "favikon-discovery-scores-brand-work",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/favikon-discovery-scores-brand-work/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/favikon-discovery-scores-brand-work.jpg",
+          "alt": "A standing researcher selects photographic work samples from a review wall",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "afluencer-collab-marketplace-brand-creator-guide",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/afluencer-collab-marketplace-brand-creator-guide/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/afluencer-collab-marketplace-brand-creator-guide.jpg",
+          "alt": "创作者在海边对着三脚架手机独立录制水瓶使用演示",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "afluencer-collab-marketplace-brand-creator-guide",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/afluencer-collab-marketplace-brand-creator-guide/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/afluencer-collab-marketplace-brand-creator-guide.jpg",
+          "alt": "A creator independently films a bottle demonstration with a tripod phone beside the sea",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "seo-share-of-voice-creator-content-measurement",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/seo-share-of-voice-creator-content-measurement/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/seo-share-of-voice-creator-content-measurement.zh.jpg",
+          "alt": "深色主题文字封面：SEO声量怎样比较；关键词、市场与观察窗口",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "seo-share-of-voice-creator-content-measurement",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/seo-share-of-voice-creator-content-measurement/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/seo-share-of-voice-creator-content-measurement.jpg",
+          "alt": "Dark typographic cover: SEO share of voice; keywords, market and window",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "pinterest-analytics-creator-pin-review",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/pinterest-analytics-creator-pin-review/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/pinterest-analytics-creator-pin-review.jpg",
+          "alt": "家居创作者与同事为玄关收纳场景安排手机取景",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/pinterest-analytics-creator-pin-review-photo.jpg",
+          "alt": "创作者整理玄关篮筐，竖放手机对准实物与手部动作",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "pinterest-analytics-creator-pin-review",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/pinterest-analytics-creator-pin-review/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/pinterest-analytics-creator-pin-review.jpg",
+          "alt": "A home creator and colleague prepare portrait-phone framing for an entryway scene",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/pinterest-analytics-creator-pin-review-photo.jpg",
+          "alt": "A creator arranges entryway baskets while a portrait phone frames the objects and hand movement",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/instagram-content-strategy-chefs-restaurants-food-brands/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands.jpg",
+          "alt": "厨师在餐厅摆盘，内容创作者调整相机记录过程",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands-photo.jpg",
+          "alt": "厨师用夹子摆放面食，创作者在近处调整相机角度",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/instagram-content-strategy-chefs-restaurants-food-brands/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands.jpg",
+          "alt": "A chef plates a dish while a content creator positions a camera to record the process",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands-photo.jpg",
+          "alt": "A chef plates pasta with tongs while a creator adjusts the nearby camera angle",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "sports-activewear-brands-creator-reference-examples",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/sports-activewear-brands-creator-reference-examples/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/sports-activewear-brands-creator-reference-examples.jpg",
+          "alt": "运动创作者在健身房演示服装口袋，摄影人员记录动作",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/sports-activewear-brands-creator-reference-examples-photo.jpg",
+          "alt": "运动创作者迈步时从训练裤侧袋取手机，旁边人员拍摄手部动作",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "sports-activewear-brands-creator-reference-examples",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/sports-activewear-brands-creator-reference-examples/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/sports-activewear-brands-creator-reference-examples.jpg",
+          "alt": "A fitness creator demonstrates a garment pocket while a camera operator records the movement",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/sports-activewear-brands-creator-reference-examples-photo.jpg",
+          "alt": "A fitness creator reaches for a phone in a trouser pocket during a step while an operator films the hand movement",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "el-salvador-public-figures-brand-research",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/el-salvador-public-figures-brand-research/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/el-salvador-public-figures-brand-research.jpg",
+          "alt": "编辑研究人员在剧场后排观察排练并记录笔记",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 5
+    },
+    {
+      "slug": "el-salvador-public-figures-brand-research",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/el-salvador-public-figures-brand-research/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/el-salvador-public-figures-brand-research.jpg",
+          "alt": "An editorial researcher observes a rehearsal and takes notes from the rear of a theater",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 5
+    },
+    {
+      "slug": "brand-reputation-creator-partnership-perception",
+      "lang": "zh",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/zh/blog/brand-reputation-creator-partnership-perception/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/brand-reputation-creator-partnership-perception.zh.jpg",
+          "alt": "珊瑚色主题文字封面：品牌声誉，从达人合作看公众认知",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 2
+    },
+    {
+      "slug": "brand-reputation-creator-partnership-perception",
+      "lang": "en",
+      "device": "desktop",
+      "url": "http://127.0.0.1:5174/blog/brand-reputation-creator-partnership-perception/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/brand-reputation-creator-partnership-perception.jpg",
+          "alt": "Coral typographic cover: brand reputation and what creator partnerships can reveal about perception",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 2
+    },
+    {
+      "slug": "tiktok-like-follower-bots-automation-literacy",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/tiktok-like-follower-bots-automation-literacy/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-like-follower-bots-automation-literacy.zh.jpg",
+          "alt": "浅色主题文字封面：TikTok机器人，互动从何而来；自动化不等于真实互动",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "tiktok-like-follower-bots-automation-literacy",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/tiktok-like-follower-bots-automation-literacy/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-like-follower-bots-automation-literacy.jpg",
+          "alt": "Light typographic cover: TikTok bots; automation is not authenticity",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "favikon-discovery-scores-brand-work",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/favikon-discovery-scores-brand-work/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/favikon-discovery-scores-brand-work.jpg",
+          "alt": "研究人员站在冷色评审室，挑选作品墙上的摄影样本",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "favikon-discovery-scores-brand-work",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/favikon-discovery-scores-brand-work/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/favikon-discovery-scores-brand-work.jpg",
+          "alt": "A standing researcher selects photographic work samples from a review wall",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "afluencer-collab-marketplace-brand-creator-guide",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/afluencer-collab-marketplace-brand-creator-guide/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/afluencer-collab-marketplace-brand-creator-guide.jpg",
+          "alt": "创作者在海边对着三脚架手机独立录制水瓶使用演示",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "afluencer-collab-marketplace-brand-creator-guide",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/afluencer-collab-marketplace-brand-creator-guide/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/afluencer-collab-marketplace-brand-creator-guide.jpg",
+          "alt": "A creator independently films a bottle demonstration with a tripod phone beside the sea",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "seo-share-of-voice-creator-content-measurement",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/seo-share-of-voice-creator-content-measurement/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/seo-share-of-voice-creator-content-measurement.zh.jpg",
+          "alt": "深色主题文字封面：SEO声量怎样比较；关键词、市场与观察窗口",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "seo-share-of-voice-creator-content-measurement",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/seo-share-of-voice-creator-content-measurement/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/seo-share-of-voice-creator-content-measurement.jpg",
+          "alt": "Dark typographic cover: SEO share of voice; keywords, market and window",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "pinterest-analytics-creator-pin-review",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/pinterest-analytics-creator-pin-review/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/pinterest-analytics-creator-pin-review.jpg",
+          "alt": "家居创作者与同事为玄关收纳场景安排手机取景",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/pinterest-analytics-creator-pin-review-photo.jpg",
+          "alt": "创作者整理玄关篮筐，竖放手机对准实物与手部动作",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "pinterest-analytics-creator-pin-review",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/pinterest-analytics-creator-pin-review/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/pinterest-analytics-creator-pin-review.jpg",
+          "alt": "A home creator and colleague prepare portrait-phone framing for an entryway scene",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/pinterest-analytics-creator-pin-review-photo.jpg",
+          "alt": "A creator arranges entryway baskets while a portrait phone frames the objects and hand movement",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/instagram-content-strategy-chefs-restaurants-food-brands/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands.jpg",
+          "alt": "厨师在餐厅摆盘，内容创作者调整相机记录过程",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands-photo.jpg",
+          "alt": "厨师用夹子摆放面食，创作者在近处调整相机角度",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/instagram-content-strategy-chefs-restaurants-food-brands/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands.jpg",
+          "alt": "A chef plates a dish while a content creator positions a camera to record the process",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands-photo.jpg",
+          "alt": "A chef plates pasta with tongs while a creator adjusts the nearby camera angle",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "sports-activewear-brands-creator-reference-examples",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/sports-activewear-brands-creator-reference-examples/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/sports-activewear-brands-creator-reference-examples.jpg",
+          "alt": "运动创作者在健身房演示服装口袋，摄影人员记录动作",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/sports-activewear-brands-creator-reference-examples-photo.jpg",
+          "alt": "运动创作者迈步时从训练裤侧袋取手机，旁边人员拍摄手部动作",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "sports-activewear-brands-creator-reference-examples",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/sports-activewear-brands-creator-reference-examples/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/sports-activewear-brands-creator-reference-examples.jpg",
+          "alt": "A fitness creator demonstrates a garment pocket while a camera operator records the movement",
+          "loaded": true
+        },
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/sports-activewear-brands-creator-reference-examples-photo.jpg",
+          "alt": "A fitness creator reaches for a phone in a trouser pocket during a step while an operator films the hand movement",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 3
+    },
+    {
+      "slug": "el-salvador-public-figures-brand-research",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/el-salvador-public-figures-brand-research/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/el-salvador-public-figures-brand-research.jpg",
+          "alt": "编辑研究人员在剧场后排观察排练并记录笔记",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 5
+    },
+    {
+      "slug": "el-salvador-public-figures-brand-research",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/el-salvador-public-figures-brand-research/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/el-salvador-public-figures-brand-research.jpg",
+          "alt": "An editorial researcher observes a rehearsal and takes notes from the rear of a theater",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 5
+    },
+    {
+      "slug": "brand-reputation-creator-partnership-perception",
+      "lang": "zh",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/zh/blog/brand-reputation-creator-partnership-perception/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/brand-reputation-creator-partnership-perception.zh.jpg",
+          "alt": "珊瑚色主题文字封面：品牌声誉，从达人合作看公众认知",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 2
+    },
+    {
+      "slug": "brand-reputation-creator-partnership-perception",
+      "lang": "en",
+      "device": "mobile",
+      "url": "http://127.0.0.1:5174/blog/brand-reputation-creator-partnership-perception/",
+      "images": [
+        {
+          "currentSrc": "http://127.0.0.1:5174/assets/blog/brand-reputation-creator-partnership-perception.jpg",
+          "alt": "Coral typographic cover: brand reputation and what creator partnerships can reveal about perception",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "white": true,
+      "citations": 2
+    }
+  ],
+  "svgs": [],
+  "errors": []
+}

@@ -1,0 +1,525 @@
+[
+  {
+    "slug": "tiktok-like-follower-bots-automation-literacy",
+    "sources": [
+      {
+        "id": "tiktok",
+        "terms": [
+          "TikTok 虚假互动说明",
+          "TikTok fake-engagement explanation"
+        ],
+        "label": [
+          "TikTok 虚假互动说明",
+          "TikTok fake-engagement explanation"
+        ],
+        "url": "https://newsroom.tiktok.com/how-tiktok-counters-deceptive-behaviour",
+        "sections": [
+          2
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "security",
+        "terms": [
+          "FTC 网络钓鱼指南",
+          "FTC phishing guidance"
+        ],
+        "label": [
+          "FTC 网络钓鱼指南",
+          "FTC phishing guidance"
+        ],
+        "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams",
+        "sections": [
+          3
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "ftc",
+        "terms": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "label": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "sections": [
+          8
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      }
+    ]
+  },
+  {
+    "slug": "favikon-discovery-scores-brand-work",
+    "sources": [
+      {
+        "id": "favikon",
+        "terms": [
+          "Favikon 官网说明",
+          "Favikon product description"
+        ],
+        "label": [
+          "Favikon 官网说明",
+          "Favikon product description"
+        ],
+        "url": "https://www.favikon.com/",
+        "sections": [
+          1
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "favhelp",
+        "terms": [
+          "Favikon 功能帮助页",
+          "Favikon feature documentation"
+        ],
+        "label": [
+          "Favikon 功能帮助页",
+          "Favikon feature documentation"
+        ],
+        "url": "https://help.favikon.com/en/articles/11712243-favikon-all-features",
+        "sections": [
+          2,
+          3
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "quickkol",
+        "terms": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "label": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "url": "https://www.quickkol.com/",
+        "sections": [
+          5
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      }
+    ]
+  },
+  {
+    "slug": "afluencer-collab-marketplace-brand-creator-guide",
+    "sources": [
+      {
+        "id": "afluencer",
+        "terms": [
+          "Afluencer 社区说明",
+          "Afluencer community explanation"
+        ],
+        "label": [
+          "Afluencer 社区说明",
+          "Afluencer community explanation"
+        ],
+        "url": "https://afluencer.com/about/",
+        "sections": [
+          1
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "aflhelp",
+        "terms": [
+          "Afluencer 创作者帮助页",
+          "Afluencer creator FAQ"
+        ],
+        "label": [
+          "Afluencer 创作者帮助页",
+          "Afluencer creator FAQ"
+        ],
+        "url": "https://afluencer.zendesk.com/hc/en-us/articles/28653804999965-FAQs-for-Influencers",
+        "sections": [
+          2
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "ftc",
+        "terms": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "label": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "sections": [
+          4
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      }
+    ]
+  },
+  {
+    "slug": "seo-share-of-voice-creator-content-measurement",
+    "sources": [
+      {
+        "id": "semrush",
+        "terms": [
+          "Semrush SEO 声量说明",
+          "Semrush SEO share-of-voice explanation"
+        ],
+        "label": [
+          "Semrush SEO 声量说明",
+          "Semrush SEO share-of-voice explanation"
+        ],
+        "url": "https://www.semrush.com/blog/measure-seo-share-of-voice/",
+        "sections": [
+          1
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "google",
+        "terms": [
+          "Google Search Console 成效说明",
+          "Google Search Console performance documentation"
+        ],
+        "label": [
+          "Google Search Console 成效说明",
+          "Google Search Console performance documentation"
+        ],
+        "url": "https://support.google.com/webmasters/answer/7576553?hl=en",
+        "sections": [
+          6
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "quickkol",
+        "terms": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "label": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "url": "https://www.quickkol.com/",
+        "sections": [
+          9
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      }
+    ]
+  },
+  {
+    "slug": "pinterest-analytics-creator-pin-review",
+    "sources": [
+      {
+        "id": "pin",
+        "terms": [
+          "Pinterest Analytics 官方说明",
+          "Pinterest Analytics documentation"
+        ],
+        "label": [
+          "Pinterest Analytics 官方说明",
+          "Pinterest Analytics documentation"
+        ],
+        "url": "https://help.pinterest.com/en/business/article/pinterest-analytics",
+        "sections": [
+          1,
+          3
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "pinclaim",
+        "terms": [
+          "Pinterest 网站认领说明",
+          "Pinterest website-claiming guidance"
+        ],
+        "label": [
+          "Pinterest 网站认领说明",
+          "Pinterest website-claiming guidance"
+        ],
+        "url": "https://help.pinterest.com/en/business/article/claim-your-website",
+        "sections": [
+          5
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "quickkol",
+        "terms": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "label": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "url": "https://www.quickkol.com/",
+        "sections": [
+          9
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      }
+    ]
+  },
+  {
+    "slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+    "sources": [
+      {
+        "id": "meta",
+        "terms": [
+          "Meta Explore 推荐系统说明",
+          "Meta Explore recommendation-system explanation"
+        ],
+        "label": [
+          "Meta Explore 推荐系统说明",
+          "Meta Explore recommendation-system explanation"
+        ],
+        "url": "https://engineering.fb.com/2023/08/09/ml-applications/scaling-instagram-explore-recommendations-system/",
+        "sections": [
+          3
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "ftc",
+        "terms": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "label": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "sections": [
+          7
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "quickkol",
+        "terms": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "label": [
+          "QuickKOL 产品说明",
+          "QuickKOL product explanation"
+        ],
+        "url": "https://www.quickkol.com/",
+        "sections": [
+          9
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      }
+    ]
+  },
+  {
+    "slug": "sports-activewear-brands-creator-reference-examples",
+    "sources": [
+      {
+        "id": "adidas",
+        "terms": [
+          "adidas 2025 活动说明",
+          "adidas 2025 campaign explanation"
+        ],
+        "label": [
+          "adidas 2025 活动说明",
+          "adidas 2025 campaign explanation"
+        ],
+        "url": "https://company.adidas.com/en/magazine/behind-the-scenes/behind-the-2025-brand-campaign-we-all-need-someone-to-make-us-believe-you-got-this",
+        "sections": [
+          2
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "gymshark",
+        "terms": [
+          "Gymshark 合作请求说明",
+          "Gymshark partnership-request guidance"
+        ],
+        "label": [
+          "Gymshark 合作请求说明",
+          "Gymshark partnership-request guidance"
+        ],
+        "url": "https://support.gymshark.com/en/articles/15193093-sponsorship-pr-partnership-requests",
+        "sections": [
+          3
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "ua",
+        "terms": [
+          "Under Armour 的 Curry 活动记录",
+          "Under Armour Curry campaign record"
+        ],
+        "label": [
+          "Under Armour 的 Curry 活动记录",
+          "Under Armour Curry campaign record"
+        ],
+        "url": "https://about.underarmour.com/en/stories/2024/02/under-armour-and-curry-brand-are-knocking-down-straight-3-s-for-.html",
+        "sections": [
+          4
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      }
+    ]
+  },
+  {
+    "slug": "el-salvador-public-figures-brand-research",
+    "sources": [
+      {
+        "id": "torres",
+        "terms": [
+          "Álvaro Torres 官方介绍",
+          "Álvaro Torres official profile"
+        ],
+        "label": [
+          "Álvaro Torres 官方介绍",
+          "Álvaro Torres official profile"
+        ],
+        "url": "https://www.alvarotorres.com/artist/alvarotorres/",
+        "sections": [
+          2
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "torresmusic",
+        "terms": [
+          "Álvaro Torres 官方传记",
+          "Álvaro Torres official biography"
+        ],
+        "label": [
+          "Álvaro Torres 官方传记",
+          "Álvaro Torres official biography"
+        ],
+        "url": "https://www.alvarotorres.com/biografia/",
+        "sections": [
+          2
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "arevalo",
+        "terms": [
+          "ATP 对 Marcelo Arévalo 的报道",
+          "ATP report on Marcelo Arévalo"
+        ],
+        "label": [
+          "ATP 对 Marcelo Arévalo 的报道",
+          "ATP report on Marcelo Arévalo"
+        ],
+        "url": "https://www.atptour.com/es/news/arevalo-el-salvador-male-athlete-of-the-year-2024",
+        "sections": [
+          3
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Official indexed excerpt;full article403,not a live ranking"
+      },
+      {
+        "id": "cortez",
+        "terms": [
+          "Beatriz Cortez 作品履历",
+          "Beatriz Cortez exhibition record"
+        ],
+        "label": [
+          "Beatriz Cortez 作品履历",
+          "Beatriz Cortez exhibition record"
+        ],
+        "url": "https://beatrizcortez.com/cv/",
+        "sections": [
+          4
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "museum",
+        "terms": [
+          "Anahuacalli 博物馆的艺术家介绍",
+          "Anahuacalli Museum artist profile"
+        ],
+        "label": [
+          "Anahuacalli 博物馆的艺术家介绍",
+          "Anahuacalli Museum artist profile"
+        ],
+        "url": "https://museoanahuacalli.org.mx/artistas/beatriz-cortez/",
+        "sections": [
+          4
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      }
+    ]
+  },
+  {
+    "slug": "brand-reputation-creator-partnership-perception",
+    "sources": [
+      {
+        "id": "reputation",
+        "terms": [
+          "Ipsos 品牌认知问题示例",
+          "Ipsos brand-perception question examples"
+        ],
+        "label": [
+          "Ipsos 品牌认知问题示例",
+          "Ipsos brand-perception question examples"
+        ],
+        "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2024-05/Flaminjoy_Ipsos-TrendScout_0.pdf",
+        "sections": [
+          1
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      },
+      {
+        "id": "ftc",
+        "terms": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "label": [
+          "FTC 达人披露指南",
+          "FTC influencer disclosure guide"
+        ],
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "sections": [
+          3
+        ],
+        "observed_at": "2026-12-01",
+        "note": "Public documentation or first-party record;see NOTES and raw source captures"
+      }
+    ]
+  }
+]

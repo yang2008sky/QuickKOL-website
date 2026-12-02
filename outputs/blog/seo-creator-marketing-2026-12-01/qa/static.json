@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-01",
+  "article_html_pages": 18,
+  "results": [
+    {
+      "slug": "tiktok-like-follower-bots-automation-literacy",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "tiktok-like-follower-bots-automation-literacy",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "favikon-discovery-scores-brand-work",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "favikon-discovery-scores-brand-work",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "afluencer-collab-marketplace-brand-creator-guide",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "afluencer-collab-marketplace-brand-creator-guide",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "seo-share-of-voice-creator-content-measurement",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "seo-share-of-voice-creator-content-measurement",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "pinterest-analytics-creator-pin-review",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "pinterest-analytics-creator-pin-review",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "sports-activewear-brands-creator-reference-examples",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "sports-activewear-brands-creator-reference-examples",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "el-salvador-public-figures-brand-research",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 5,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "el-salvador-public-figures-brand-research",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 5,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "brand-reputation-creator-partnership-perception",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "brand-reputation-creator-partnership-perception",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    }
+  ],
+  "figurePreflight": {
+    "pass": 0,
+    "fail": 0,
+    "review": 42
+  }
+}

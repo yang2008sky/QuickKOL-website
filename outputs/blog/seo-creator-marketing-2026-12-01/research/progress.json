@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-01",
+  "inputs": 29,
+  "new_bilingual_articles": 9,
+  "new_page_keyword_coverage": 16,
+  "existing_coverage_keywords": 12,
+  "deferred_keywords": 1,
+  "writing": "complete",
+  "preview": "integrated and checked",
+  "github_uploaded": true,
+  "production_deployed": false,
+  "historical_figure_repair": "paused",
+  "photo_revision": {
+    "status": "complete",
+    "photographic_covers": 9,
+    "body_photos": 3,
+    "simple_diagrams": 0,
+    "localized_svg_files_removed": 18,
+    "browser_checks": 36,
+    "list_checks": 4,
+    "text_unchanged": true
+  },
+  "latest_skill": "quickkol-blog 1.5 folder (metadata1.3.4)",
+  "cover_revision": {
+    "status": "complete",
+    "replaced": 6,
+    "retained": 3,
+    "photo_designs": 6,
+    "localized_text_designs": 3,
+    "actual_order_boundary_checked": 12,
+    "body_unchanged": true
+  },
+  "github_branch": "seo-blog",
+  "githubUploaded": true
+}
