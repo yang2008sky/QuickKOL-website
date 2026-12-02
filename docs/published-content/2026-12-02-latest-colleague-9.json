@@ -1,0 +1,53 @@
+{
+  "integrationDate": "2026-12-02",
+  "articleCount": 9,
+  "sourceBranch": "seo-blog",
+  "sourceCommit": "a284190bbb3084e6346c808d4ead2122cb6cfd9e",
+  "articles": [
+    {
+      "slug": "twitter-marketing-creator-conversation-plan",
+      "en": "https://www.quickkol.com/blog/twitter-marketing-creator-conversation-plan/",
+      "zh": "https://www.quickkol.com/zh/blog/twitter-marketing-creator-conversation-plan/"
+    },
+    {
+      "slug": "youtube-commenting-creator-campaign-participation",
+      "en": "https://www.quickkol.com/blog/youtube-commenting-creator-campaign-participation/",
+      "zh": "https://www.quickkol.com/zh/blog/youtube-commenting-creator-campaign-participation/"
+    },
+    {
+      "slug": "brand-audit-before-creator-brief",
+      "en": "https://www.quickkol.com/blog/brand-audit-before-creator-brief/",
+      "zh": "https://www.quickkol.com/zh/blog/brand-audit-before-creator-brief/"
+    },
+    {
+      "slug": "audience-analysis-creator-content-decision",
+      "en": "https://www.quickkol.com/blog/audience-analysis-creator-content-decision/",
+      "zh": "https://www.quickkol.com/zh/blog/audience-analysis-creator-content-decision/"
+    },
+    {
+      "slug": "facebook-video-ads-creator-footage-brief",
+      "en": "https://www.quickkol.com/blog/facebook-video-ads-creator-footage-brief/",
+      "zh": "https://www.quickkol.com/zh/blog/facebook-video-ads-creator-footage-brief/"
+    },
+    {
+      "slug": "digital-marketing-july-2026-creator-brief-review",
+      "en": "https://www.quickkol.com/blog/digital-marketing-july-2026-creator-brief-review/",
+      "zh": "https://www.quickkol.com/zh/blog/digital-marketing-july-2026-creator-brief-review/"
+    },
+    {
+      "slug": "most-popular-youtube-videos-record-examples",
+      "en": "https://www.quickkol.com/blog/most-popular-youtube-videos-record-examples/",
+      "zh": "https://www.quickkol.com/zh/blog/most-popular-youtube-videos-record-examples/"
+    },
+    {
+      "slug": "linkedin-groups-b2b-creator-community",
+      "en": "https://www.quickkol.com/blog/linkedin-groups-b2b-creator-community/",
+      "zh": "https://www.quickkol.com/zh/blog/linkedin-groups-b2b-creator-community/"
+    },
+    {
+      "slug": "google-brand-account-youtube-team-access",
+      "en": "https://www.quickkol.com/blog/google-brand-account-youtube-team-access/",
+      "zh": "https://www.quickkol.com/zh/blog/google-brand-account-youtube-team-access/"
+    }
+  ]
+}

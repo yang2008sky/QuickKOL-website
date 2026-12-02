@@ -8,7 +8,7 @@ import {blogPosts} from '../src/blog-registry.js';
 import {articleShareImage} from '../src/seo.js';
 
 test('all nine delivered articles retain their original bilingual content and adapt only site presentation fields',()=>{
- assert.equal(posts.length,9);assert.deepEqual(blogPosts.slice(0,9).map(p=>p.slug),posts.map(p=>p.slug));
+ assert.equal(posts.length,9);const offset=blogPosts.findIndex(p=>p.slug===posts[0].slug);assert.ok(offset>=0);assert.deepEqual(blogPosts.slice(offset,offset+9).map(p=>p.slug),posts.map(p=>p.slug));
  for(const p of posts){const before=original.find(x=>x.slug===p.slug);
   for(const key of Object.keys(before).filter(k=>!['readingStyle','figures','table'].includes(k)))assert.deepEqual(p[key],before[key],`${p.slug}: ${key}`);
   assert.equal(p.readingStyle,'v1.1');assert.equal(blogPosts.filter(x=>x.slug===p.slug).length,1);
