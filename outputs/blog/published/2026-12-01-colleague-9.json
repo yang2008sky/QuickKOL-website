@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "sourceBranch": "seo-blog",
+  "sourceCommit": "7fef6da9dd8e5029d2d7f7eb072a46b344359021",
+  "mainCommit": "956d8ea473b814d7b36deea09ab3363fdde5543e",
+  "articleCount": 9,
+  "languageVersions": 18,
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "totalArticlesInMain": 730,
+  "testsPassed": 34,
+  "archivedPathInMain": "outputs/blog/seo-creator-marketing-2026-12-01",
+  "sourceTree": "04772ee0015f48f5ce07fefb39ac47da2da33699",
+  "branchRetained": true,
+  "removedBatchPath": "outputs/blog/seo-creator-marketing-2026-12-01",
+  "slugs": [
+    "tiktok-like-follower-bots-automation-literacy",
+    "favikon-discovery-scores-brand-work",
+    "afluencer-collab-marketplace-brand-creator-guide",
+    "seo-share-of-voice-creator-content-measurement",
+    "pinterest-analytics-creator-pin-review",
+    "instagram-content-strategy-chefs-restaurants-food-brands",
+    "sports-activewear-brands-creator-reference-examples",
+    "el-salvador-public-figures-brand-research",
+    "brand-reputation-creator-partnership-perception"
+  ]
+}
