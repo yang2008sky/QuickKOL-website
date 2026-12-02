@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "skill": "user quickkol-blog 1.5",
+  "status": "passed",
+  "designs": 9,
+  "photographic_covers": 6,
+  "typographic_cover_designs": 3,
+  "localized_cover_JPEG_files": 12,
+  "body_photos_unchanged": 3,
+  "raster_review_rows": 42,
+  "unique_public_images_visually_reviewed": 15,
+  "actual_order_including_previous_batch": 12,
+  "files": [
+    "qa/cover-diversity-1.5/covers-zh.png",
+    "qa/cover-diversity-1.5/covers-en.png",
+    "qa/cover-diversity-1.5/list-boundary-zh.png",
+    "qa/cover-diversity-1.5/list-boundary-en.png"
+  ],
+  "actual_resource_selection": "36 article views + 4 lists; correct zh/en covers and OG verified",
+  "result": "Replaced six repeating table-discussion scenes; new photos feature work-wall selection, coastal filming and theater observation; three distinct onsite photos retained; no in-batch repeated desk discussion. Both text and photo groups inspected separately and together. Previous three covers observed, unchanged."
+}

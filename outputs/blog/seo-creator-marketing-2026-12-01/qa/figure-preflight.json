@@ -1,0 +1,388 @@
+{
+  "counts": {
+    "pass": 0,
+    "fail": 0,
+    "review": 42
+  },
+  "results": [
+    {
+      "article_slug": "tiktok-like-follower-bots-automation-literacy",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/tiktok-like-follower-bots-automation-literacy.zh.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 2
+    },
+    {
+      "article_slug": "tiktok-like-follower-bots-automation-literacy",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/tiktok-like-follower-bots-automation-literacy.zh.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 3
+    },
+    {
+      "article_slug": "tiktok-like-follower-bots-automation-literacy",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/tiktok-like-follower-bots-automation-literacy.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 4
+    },
+    {
+      "article_slug": "tiktok-like-follower-bots-automation-literacy",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/tiktok-like-follower-bots-automation-literacy.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 5
+    },
+    {
+      "article_slug": "favikon-discovery-scores-brand-work",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/favikon-discovery-scores-brand-work.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 6
+    },
+    {
+      "article_slug": "favikon-discovery-scores-brand-work",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/favikon-discovery-scores-brand-work.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 7
+    },
+    {
+      "article_slug": "favikon-discovery-scores-brand-work",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/favikon-discovery-scores-brand-work.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 8
+    },
+    {
+      "article_slug": "favikon-discovery-scores-brand-work",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/favikon-discovery-scores-brand-work.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 9
+    },
+    {
+      "article_slug": "afluencer-collab-marketplace-brand-creator-guide",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/afluencer-collab-marketplace-brand-creator-guide.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 10
+    },
+    {
+      "article_slug": "afluencer-collab-marketplace-brand-creator-guide",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/afluencer-collab-marketplace-brand-creator-guide.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 11
+    },
+    {
+      "article_slug": "afluencer-collab-marketplace-brand-creator-guide",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/afluencer-collab-marketplace-brand-creator-guide.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 12
+    },
+    {
+      "article_slug": "afluencer-collab-marketplace-brand-creator-guide",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/afluencer-collab-marketplace-brand-creator-guide.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 13
+    },
+    {
+      "article_slug": "seo-share-of-voice-creator-content-measurement",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/seo-share-of-voice-creator-content-measurement.zh.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 14
+    },
+    {
+      "article_slug": "seo-share-of-voice-creator-content-measurement",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/seo-share-of-voice-creator-content-measurement.zh.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 15
+    },
+    {
+      "article_slug": "seo-share-of-voice-creator-content-measurement",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/seo-share-of-voice-creator-content-measurement.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 16
+    },
+    {
+      "article_slug": "seo-share-of-voice-creator-content-measurement",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/seo-share-of-voice-creator-content-measurement.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 17
+    },
+    {
+      "article_slug": "pinterest-analytics-creator-pin-review",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/pinterest-analytics-creator-pin-review.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 18
+    },
+    {
+      "article_slug": "pinterest-analytics-creator-pin-review",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/pinterest-analytics-creator-pin-review.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 19
+    },
+    {
+      "article_slug": "pinterest-analytics-creator-pin-review",
+      "page_locale": "zh-CN",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/pinterest-analytics-creator-pin-review-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 20
+    },
+    {
+      "article_slug": "pinterest-analytics-creator-pin-review",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/pinterest-analytics-creator-pin-review.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 21
+    },
+    {
+      "article_slug": "pinterest-analytics-creator-pin-review",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/pinterest-analytics-creator-pin-review.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 22
+    },
+    {
+      "article_slug": "pinterest-analytics-creator-pin-review",
+      "page_locale": "en",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/pinterest-analytics-creator-pin-review-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 23
+    },
+    {
+      "article_slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 24
+    },
+    {
+      "article_slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 25
+    },
+    {
+      "article_slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "page_locale": "zh-CN",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 26
+    },
+    {
+      "article_slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 27
+    },
+    {
+      "article_slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 28
+    },
+    {
+      "article_slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "page_locale": "en",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/instagram-content-strategy-chefs-restaurants-food-brands-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 29
+    },
+    {
+      "article_slug": "sports-activewear-brands-creator-reference-examples",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/sports-activewear-brands-creator-reference-examples.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 30
+    },
+    {
+      "article_slug": "sports-activewear-brands-creator-reference-examples",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/sports-activewear-brands-creator-reference-examples.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 31
+    },
+    {
+      "article_slug": "sports-activewear-brands-creator-reference-examples",
+      "page_locale": "zh-CN",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/sports-activewear-brands-creator-reference-examples-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 32
+    },
+    {
+      "article_slug": "sports-activewear-brands-creator-reference-examples",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/sports-activewear-brands-creator-reference-examples.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 33
+    },
+    {
+      "article_slug": "sports-activewear-brands-creator-reference-examples",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/sports-activewear-brands-creator-reference-examples.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 34
+    },
+    {
+      "article_slug": "sports-activewear-brands-creator-reference-examples",
+      "page_locale": "en",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/sports-activewear-brands-creator-reference-examples-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 35
+    },
+    {
+      "article_slug": "el-salvador-public-figures-brand-research",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/el-salvador-public-figures-brand-research.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 36
+    },
+    {
+      "article_slug": "el-salvador-public-figures-brand-research",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/el-salvador-public-figures-brand-research.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 37
+    },
+    {
+      "article_slug": "el-salvador-public-figures-brand-research",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/el-salvador-public-figures-brand-research.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 38
+    },
+    {
+      "article_slug": "el-salvador-public-figures-brand-research",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/el-salvador-public-figures-brand-research.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 39
+    },
+    {
+      "article_slug": "brand-reputation-creator-partnership-perception",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/brand-reputation-creator-partnership-perception.zh.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 40
+    },
+    {
+      "article_slug": "brand-reputation-creator-partnership-perception",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/brand-reputation-creator-partnership-perception.zh.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 41
+    },
+    {
+      "article_slug": "brand-reputation-creator-partnership-perception",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/brand-reputation-creator-partnership-perception.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 42
+    },
+    {
+      "article_slug": "brand-reputation-creator-partnership-perception",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/brand-reputation-creator-partnership-perception.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 43
+    }
+  ],
+  "visual_review_required": true
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "command": "node --test tests/generated-html.test.js tests/seo-localization.test.js",
+  "passed": 2,
+  "failed": 1,
+  "duration_ms": 14519.587209,
+  "results": [
+    {
+      "name": "every sitemap page ships readable, styled content and canonical metadata",
+      "status": "passed"
+    },
+    {
+      "name": "translated HTML, language pairs, author identity and share images agree across the sitemap",
+      "status": "failed",
+      "path": "/blog/definition-influencer-multilingual-brief-glossary/",
+      "location": "tests/seo-localization.test.js:30",
+      "reason": "Existing English glossary deliberately includes Chinese terms 达人 and 影响者; all-sitemap no-CJK assertion rejects it. This old article is outside current cover scope and was not modified."
+    },
+    {
+      "name": "legacy pagination and aliases redirect once while preserving filters and tracking",
+      "status": "passed"
+    }
+  ],
+  "currentBatchStaticPages": 18,
+  "currentBatchLocalizedCoverChecks": "passed",
+  "fullSuitePassed": false
+}
