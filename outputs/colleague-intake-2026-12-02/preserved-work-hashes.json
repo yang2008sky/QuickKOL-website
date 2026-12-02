@@ -1,0 +1,12 @@
+{
+  ".env.example": "87789bef2390ba0f5cb6f2172c97db2bc3bae0299f0d498831d2fadb7bc5836c",
+  "package.json": "650cb3a8edf08821b47f26d96717c2bb4fc41d070bc8fb3ad9c063840080874c",
+  "package-lock.json": "c7ea7bd6a996ef25c4a681f2a9cf0caea414d4f79a2974c6a3ef0c0760b85e4a",
+  "src/contact.js": "93f4a089290c4d03b9ae5c3846ab4e1a318933588e26f055d55fef0ec41317f0",
+  "src/contact.css": "840ef02754c1e646ad8a56f5feb104b6b45bfdb441ab5c7f72a0f3d1559c5fe3",
+  "vercel.json": "5ea5bf57d89396971f89520cc1e8c14f8baae91022dd8524fae2872afd28152b",
+  "vite.config.js": "790687aaf01ee8f97ebbf687ddf479bc74ab712ce17bb9335a3f5f5c68ace21c",
+  "skills/quickkol-blog/SKILL.md": "f224a381c317d9d3f6dd2ec81498c00dabc677123dbf1618e25d2fbc5dc0a4e8",
+  "skills/quickkol-blog/README.md": "3c0943bf97780466e5a273211b6398a9c2196f3895ce0dd3ce7eb31e9515e089",
+  "skills/quickkol-blog/references/delivery.md": "d1d03d467d0bc6a3d11812a21ecd02f9b704121523f563104f9e29956d1d269c"
+}

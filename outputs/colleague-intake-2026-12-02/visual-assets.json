@@ -1,0 +1,123 @@
+{
+  "covers": [
+    {
+      "slug": "tiktok-like-follower-bots-automation-literacy",
+      "cover": "tiktok-like-follower-bots-automation-literacy.jpg",
+      "coverFiles": {
+        "zh-CN": "tiktok-like-follower-bots-automation-literacy.zh.jpg"
+      }
+    },
+    {
+      "slug": "favikon-discovery-scores-brand-work",
+      "cover": "favikon-discovery-scores-brand-work.jpg"
+    },
+    {
+      "slug": "afluencer-collab-marketplace-brand-creator-guide",
+      "cover": "afluencer-collab-marketplace-brand-creator-guide.jpg"
+    },
+    {
+      "slug": "seo-share-of-voice-creator-content-measurement",
+      "cover": "seo-share-of-voice-creator-content-measurement.jpg",
+      "coverFiles": {
+        "zh-CN": "seo-share-of-voice-creator-content-measurement.zh.jpg"
+      }
+    },
+    {
+      "slug": "pinterest-analytics-creator-pin-review",
+      "cover": "pinterest-analytics-creator-pin-review.jpg"
+    },
+    {
+      "slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "cover": "instagram-content-strategy-chefs-restaurants-food-brands.jpg"
+    },
+    {
+      "slug": "sports-activewear-brands-creator-reference-examples",
+      "cover": "sports-activewear-brands-creator-reference-examples.jpg"
+    },
+    {
+      "slug": "el-salvador-public-figures-brand-research",
+      "cover": "el-salvador-public-figures-brand-research.jpg"
+    },
+    {
+      "slug": "brand-reputation-creator-partnership-perception",
+      "cover": "brand-reputation-creator-partnership-perception.jpg",
+      "coverFiles": {
+        "zh-CN": "brand-reputation-creator-partnership-perception.zh.jpg"
+      }
+    },
+    {
+      "slug": "gta-6-influencer-marketing-launch-research",
+      "cover": "gta-6-influencer-marketing-cover.jpg"
+    },
+    {
+      "slug": "post-on-youtube-creator-sponsored-upload",
+      "cover": "post-on-youtube-creator-sponsored-upload-cover-v2.jpg"
+    },
+    {
+      "slug": "twitch-subscriber-leaderboard-following-list",
+      "cover": "twitch-subscriber-leaderboard-following-list-cover-v2.en.jpg",
+      "coverFiles": {
+        "zh-CN": "twitch-subscriber-leaderboard-following-list-cover-v2.zh.jpg"
+      }
+    }
+  ],
+  "inline": [
+    {
+      "slug": "pinterest-analytics-creator-pin-review",
+      "afterSection": 6,
+      "file": "pinterest-analytics-creator-pin-review-photo.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": [
+        "创作者整理玄关篮筐，竖放手机对准实物与手部动作",
+        "A creator arranges entryway baskets while a portrait phone frames the objects and hand movement"
+      ],
+      "caption": [
+        "拍摄时让实物摆放与关键动作都进入画面，帮助观众理解收纳说明。",
+        "Frame the object arrangement and key action together so viewers can understand the organization explanation."
+      ],
+      "heights": {
+        "en": 800,
+        "zh-CN": 800
+      }
+    },
+    {
+      "slug": "instagram-content-strategy-chefs-restaurants-food-brands",
+      "afterSection": 5,
+      "file": "instagram-content-strategy-chefs-restaurants-food-brands-photo.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": [
+        "厨师用夹子摆放面食，创作者在近处调整相机角度",
+        "A chef plates pasta with tongs while a creator adjusts the nearby camera angle"
+      ],
+      "caption": [
+        "相机对准关键动作，并确认手和器具不会遮住需要解释的细节。",
+        "Aim at the key action and check that hands and utensils do not hide the detail being explained."
+      ],
+      "heights": {
+        "en": 800,
+        "zh-CN": 800
+      }
+    },
+    {
+      "slug": "sports-activewear-brands-creator-reference-examples",
+      "afterSection": 5,
+      "file": "sports-activewear-brands-creator-reference-examples-photo.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": [
+        "运动创作者迈步时从训练裤侧袋取手机，旁边人员拍摄手部动作",
+        "A fitness creator reaches for a phone in a trouser pocket during a step while an operator films the hand movement"
+      ],
+      "caption": [
+        "把口袋开口、手部动作和穿着状态拍清楚，让具体使用问题有可见的解释。",
+        "Show the pocket opening, hand movement and wearing context clearly to explain the specific use question."
+      ],
+      "heights": {
+        "en": 800,
+        "zh-CN": 800
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "status": "validated-for-main",
+  "articles": 9,
+  "languageVersions": 18,
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "totalArticles": 730,
+  "build": "passed",
+  "staticPages": 3019,
+  "testsPassed": 34,
+  "testsFailed": 0,
+  "existingArticlesPreserved": 721,
+  "imagePreflight": {
+    "fail": 0,
+    "manuallyReviewed": 42
+  },
+  "browser": {
+    "newPagesChecked": 18,
+    "whiteReadingStyle": true,
+    "narrowViewportFit": true,
+    "optimizedImages": true,
+    "comparisonTableKeyboardScrollPx": 80,
+    "visualSamples": [
+      "Chinese list",
+      "English sports comparison",
+      "Chinese Pinterest scene",
+      "Chinese public-figure mobile table"
+    ]
+  },
+  "runtimeCompatibility": [
+    "canonical white reading style",
+    "in-place overview tables",
+    "correct photo dimensions"
+  ],
+  "sourceChecks": {
+    "read": "Favikon, Afluencer, Pinterest, Semrush, artist sources, Adidas, Gymshark and Under Armour",
+    "atp": "Direct fetch returned 403; official indexed article was located and supports the 2024 reference"
+  },
+  "cleanup": "Only after main push; keep seo-blog branch and archive receipt."
+}

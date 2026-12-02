@@ -46,7 +46,7 @@ async function withPage(path, check) {
 }
 
 test('the browser dependency graph cannot include the full article registry', () => {
-  assert.ok(!Object.keys(bundle.metafile.inputs).some((path) => /blog-registry|blog-posts|blog-semrush|blog-november|blog-gta-six/.test(path)));
+  assert.ok(!Object.keys(bundle.metafile.inputs).some((path) => /blog-registry|blog-posts|blog-semrush|blog-november|blog-december|blog-gta-six/.test(path)));
 });
 
 test('every generated article preserves its original content and sources', async () => {

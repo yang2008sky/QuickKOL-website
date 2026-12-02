@@ -1,0 +1,46 @@
+{
+  "sourceBranch": "seo-blog",
+  "sourceCommit": "7fef6da9dd8e5029d2d7f7eb072a46b344359021",
+  "articles": 9,
+  "languageVersions": 18,
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "previousArticles": 721,
+  "newTotalArticles": 730,
+  "assets": [
+    "pinterest-analytics-creator-pin-review.jpg",
+    "sports-activewear-brands-creator-reference-examples-photo.jpg",
+    "afluencer-collab-marketplace-brand-creator-guide.jpg",
+    "el-salvador-public-figures-brand-research.jpg",
+    "instagram-content-strategy-chefs-restaurants-food-brands.jpg",
+    "brand-reputation-creator-partnership-perception.jpg",
+    "pinterest-analytics-creator-pin-review-photo.jpg",
+    "brand-reputation-creator-partnership-perception.zh.jpg",
+    "seo-share-of-voice-creator-content-measurement.zh.jpg",
+    "seo-share-of-voice-creator-content-measurement.jpg",
+    "instagram-content-strategy-chefs-restaurants-food-brands-photo.jpg",
+    "tiktok-like-follower-bots-automation-literacy.zh.jpg",
+    "tiktok-like-follower-bots-automation-literacy.jpg",
+    "sports-activewear-brands-creator-reference-examples.jpg",
+    "favikon-discovery-scores-brand-work.jpg"
+  ],
+  "slugs": [
+    "tiktok-like-follower-bots-automation-literacy",
+    "favikon-discovery-scores-brand-work",
+    "afluencer-collab-marketplace-brand-creator-guide",
+    "seo-share-of-voice-creator-content-measurement",
+    "pinterest-analytics-creator-pin-review",
+    "instagram-content-strategy-chefs-restaurants-food-brands",
+    "sports-activewear-brands-creator-reference-examples",
+    "el-salvador-public-figures-brand-research",
+    "brand-reputation-creator-partnership-perception"
+  ],
+  "adaptations": [
+    "readingStyle white-v1.1 to v1.1",
+    "table afterSection to existing detailed comparison figure",
+    "explicit image heights for both languages"
+  ],
+  "sourceTree": "04772ee0015f48f5ce07fefb39ac47da2da33699"
+}

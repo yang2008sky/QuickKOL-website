@@ -6,6 +6,7 @@ import { novemberThirtiethPosts as posts } from '../src/blog-november-thirtieth.
 import { novemberThirtiethPosts as original } from '../outputs/blog/seo-creator-marketing-2026-11-30/original-posts.js';
 import { blogPosts } from '../src/blog-registry.js';
 import { articleShareImage } from '../src/seo.js';
+import { BLOG_PAGE_SIZE, blogPagePath } from '../src/blog-pagination.js';
 
 test('all eight handed-off articles retain their bilingual content and sources', () => {
   assert.equal(posts.length, 8);
@@ -39,7 +40,8 @@ test('all sixteen new static pages have substantive localized figures, matching 
         assert.ok(cover.getAttribute('srcset').includes(coverFile.replace(/\.[^.]+$/, '')), path);
         assert.equal(document.querySelector('meta[property="og:image"]').content, new URL(articleShareImage(`/assets/blog/${coverFile}`), window.location.href).href, path);
         await access(`dist/assets/blog/${coverFile}`);
-        const list = await readFile(`dist${prefix}/blog/index.html`, 'utf8');
+        const page = Math.floor(blogPosts.findIndex(item => item.slug === post.slug) / BLOG_PAGE_SIZE) + 1;
+        const list = await readFile(`dist${prefix}${blogPagePath(page)}index.html`, 'utf8');
         assert.ok(list.includes(coverFile.replace(/\.[^.]+$/, '')), `${path}: localized list cover`);
         assert.equal(document.querySelector('.is-compact'), null, path);
         assert.equal(document.querySelectorAll('.blog-comparison-figure, .blog-inline-figure').length, post.figures.length, path);
