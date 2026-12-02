@@ -686,5 +686,155 @@ export const localizedBlogArticles = [
     "slug": "influenceur-fashion-french-market-brief",
     "date": "2026-10-22",
     "topic": "discovery"
+  },
+  {
+    "slug": "b2b-influencer-marketing-platform-sales-handoff",
+    "date": "2026-10-15",
+    "topic": "campaign"
+  },
+  {
+    "slug": "brand-ambassador-management-platform-renewal-controls",
+    "date": "2026-10-15",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-management-tools-system-handoffs",
+    "date": "2026-10-15",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-analytics-tool-report-audit",
+    "date": "2026-10-15",
+    "topic": "analytics"
+  },
+  {
+    "slug": "influencer-tracking-tools-campaign-evidence",
+    "date": "2026-10-15",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-vetting-tool-before-contract",
+    "date": "2026-10-15",
+    "topic": "commercial"
+  },
+  {
+    "slug": "engagement-rate-denominators",
+    "date": "2026-10-21",
+    "topic": "analytics"
+  },
+  {
+    "slug": "websites-like-tomoson-migration-checklist",
+    "date": "2026-10-21",
+    "topic": "campaign"
+  },
+  {
+    "slug": "collaborate-with-influencers-brand-workflow",
+    "date": "2026-10-21",
+    "topic": "outreach"
+  },
+  {
+    "slug": "influencers-types-for-brand-teams",
+    "date": "2026-10-21",
+    "topic": "discovery"
+  },
+  {
+    "slug": "instagram-crypto-authenticity-study-protocol",
+    "date": "2026-10-22",
+    "topic": "analytics"
+  },
+  {
+    "slug": "brand-ambassador-programs-first-90-days",
+    "date": "2026-10-22",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-marketing-tools-handoff-diagnostics",
+    "date": "2026-10-22",
+    "topic": "commercial"
+  },
+  {
+    "slug": "find-influencers-brand-customer-advocates",
+    "date": "2026-10-22",
+    "topic": "discovery"
+  },
+  {
+    "slug": "influencer-gifting-notes-after-delivery",
+    "date": "2026-10-22",
+    "topic": "outreach"
+  },
+  {
+    "slug": "popular-influencers-attention-context-and-durability",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "influencer-tools-under-50-plan-eligibility",
+    "date": "2026-10-23",
+    "topic": "commercial"
+  },
+  {
+    "slug": "nano-influencers-first-time-contributor-packet",
+    "date": "2026-10-23",
+    "topic": "outreach"
+  },
+  {
+    "slug": "instagram-fake-followers-checker-model-comparison",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "houston-fitness-instagram-coach-founder-partners",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "female-golf-influencers-player-teacher-host",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "san-diego-fitness-instagram-venue-ready-shortlist",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "la-influencer-los-angeles-brand-fit",
+    "date": "2026-10-28",
+    "topic": "discovery"
+  },
+  {
+    "slug": "gaming-youtubers-update-coverage",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "ugc-creator-editing-rights-version-matrix",
+    "date": "2026-10-30",
+    "topic": "commercial"
+  },
+  {
+    "slug": "influencer-expert-interview-brief",
+    "date": "2026-10-30",
+    "topic": "outreach"
+  },
+  {
+    "slug": "instagram-follower-tracker-campaign-observation",
+    "date": "2026-10-30",
+    "topic": "analytics"
+  },
+  {
+    "slug": "influencers-buyer-stage-roles",
+    "date": "2026-10-30",
+    "topic": "campaign"
+  },
+  {
+    "slug": "top-travel-influencers-itinerary-feasibility",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "kols-expertise-evidence-panel",
+    "date": "2026-10-30",
+    "topic": "discovery"
   }
 ];
