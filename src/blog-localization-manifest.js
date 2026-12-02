@@ -2,7 +2,11 @@ export const blogLanguages = ["vi","id","hi","bn","ja","ko","de","fr","es","pt"]
 
 // Completed publication coverage; original dates are preserved.
 export const localizedBlogArticles = [
-  { slug: "gta-6-influencer-marketing-launch-research", date: "2026-12-01", topic: "campaign" },
+  {
+    "slug": "gta-6-influencer-marketing-launch-research",
+    "date": "2026-12-01",
+    "topic": "campaign"
+  },
   {
     "slug": "creator-campaign-status-system",
     "date": "2026-07-31",
@@ -532,5 +536,155 @@ export const localizedBlogArticles = [
     "slug": "influencer-marketing-tools-team-rollout",
     "date": "2026-10-15",
     "topic": "campaign"
+  },
+  {
+    "slug": "instagram-engagement-comment-quality-coding",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "nano-influencer-pilot-coordinator-capacity",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "micro-influencers-brand-guide",
+    "date": "2026-10-21",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-marketing-campaigns-creative-launch-gates",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "denver-foodie-editorial-policies-before-outreach",
+    "date": "2026-10-23",
+    "topic": "outreach"
+  },
+  {
+    "slug": "influencer-outreach-qualify-the-reply",
+    "date": "2026-10-22",
+    "topic": "outreach"
+  },
+  {
+    "slug": "food-influencers-product-task-brief",
+    "date": "2026-10-22",
+    "topic": "campaign"
+  },
+  {
+    "slug": "new-york-influencers-resident-vs-visiting-production",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "food-bloggers-brand-partnerships",
+    "date": "2026-10-21",
+    "topic": "discovery"
+  },
+  {
+    "slug": "micro-fitness-instagram-gym-content-series",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "houston-foodie-restaurant-invitation-vs-recipe",
+    "date": "2026-10-23",
+    "topic": "outreach"
+  },
+  {
+    "slug": "fitness-influencer-pilot-brief",
+    "date": "2026-10-21",
+    "topic": "campaign"
+  },
+  {
+    "slug": "top-beauty-influencers-by-content-job",
+    "date": "2026-10-21",
+    "topic": "discovery"
+  },
+  {
+    "slug": "sponsored-content-rates-200k-250k-scope-scenarios",
+    "date": "2026-10-23",
+    "topic": "commercial"
+  },
+  {
+    "slug": "free-instagram-influencer-search-follower-filter",
+    "date": "2026-10-21",
+    "topic": "discovery"
+  },
+  {
+    "slug": "brand-ambassador-role-program",
+    "date": "2026-10-21",
+    "topic": "outreach"
+  },
+  {
+    "slug": "small-tiktok-creators-uk-topic-first-pilot",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "eco-friendly-influencers-claims-and-creator-fit",
+    "date": "2026-10-22",
+    "topic": "discovery"
+  },
+  {
+    "slug": "nyc-influencers-borough-aware-content-portfolio",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "top-fashion-influencers-styling-assignments",
+    "date": "2026-10-22",
+    "topic": "discovery"
+  },
+  {
+    "slug": "seattle-foodie-guide-vs-chef-media-partnership",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "how-to-find-influencers-search-yield-stop-rule",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "sites-like-tomoson-brand-alternatives",
+    "date": "2026-10-21",
+    "topic": "commercial"
+  },
+  {
+    "slug": "nyc-foodie-bookable-dining-experience",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "golf-influencers-format-shortlist",
+    "date": "2026-10-21",
+    "topic": "discovery"
+  },
+  {
+    "slug": "fashion-influencers-repeat-wear-brief",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "influencer-management-tool-single-campaign-test",
+    "date": "2026-10-15",
+    "topic": "campaign"
+  },
+  {
+    "slug": "track-influencer-conversions-ga4",
+    "date": "2026-10-21",
+    "topic": "analytics"
+  },
+  {
+    "slug": "top-food-influencers-format-reference-list",
+    "date": "2026-10-22",
+    "topic": "discovery"
+  },
+  {
+    "slug": "influenceur-fashion-french-market-brief",
+    "date": "2026-10-22",
+    "topic": "discovery"
   }
 ];
