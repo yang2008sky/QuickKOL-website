@@ -1,0 +1,92 @@
+{
+  "integrationDate": "2026-12-03",
+  "articleCount": 16,
+  "totalArticleCount": 755,
+  "sourceBranch": "seo-blog",
+  "sourceCommit": "41fdebbe021fc61142afc5e24859b3844e929158",
+  "articles": [
+    {
+      "slug": "instagram-grid-creator-campaign-layout",
+      "en": "https://www.quickkol.com/blog/instagram-grid-creator-campaign-layout/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-grid-creator-campaign-layout/"
+    },
+    {
+      "slug": "meta-business-suite-creator-campaign-workspace",
+      "en": "https://www.quickkol.com/blog/meta-business-suite-creator-campaign-workspace/",
+      "zh": "https://www.quickkol.com/zh/blog/meta-business-suite-creator-campaign-workspace/"
+    },
+    {
+      "slug": "youtube-studio-analytics-creator-report-walkthrough",
+      "en": "https://www.quickkol.com/blog/youtube-studio-analytics-creator-report-walkthrough/",
+      "zh": "https://www.quickkol.com/zh/blog/youtube-studio-analytics-creator-report-walkthrough/"
+    },
+    {
+      "slug": "twitter-dm-creator-business-enquiry",
+      "en": "https://www.quickkol.com/blog/twitter-dm-creator-business-enquiry/",
+      "zh": "https://www.quickkol.com/zh/blog/twitter-dm-creator-business-enquiry/"
+    },
+    {
+      "slug": "youtube-strategy-creator-series-plan",
+      "en": "https://www.quickkol.com/blog/youtube-strategy-creator-series-plan/",
+      "zh": "https://www.quickkol.com/zh/blog/youtube-strategy-creator-series-plan/"
+    },
+    {
+      "slug": "link-instagram-facebook-page-campaign-access",
+      "en": "https://www.quickkol.com/blog/link-instagram-facebook-page-campaign-access/",
+      "zh": "https://www.quickkol.com/zh/blog/link-instagram-facebook-page-campaign-access/"
+    },
+    {
+      "slug": "creator-ai-youtube-production-scope",
+      "en": "https://www.quickkol.com/blog/creator-ai-youtube-production-scope/",
+      "zh": "https://www.quickkol.com/zh/blog/creator-ai-youtube-production-scope/"
+    },
+    {
+      "slug": "visual-effects-artist-creator-product-demonstrations",
+      "en": "https://www.quickkol.com/blog/visual-effects-artist-creator-product-demonstrations/",
+      "zh": "https://www.quickkol.com/zh/blog/visual-effects-artist-creator-product-demonstrations/"
+    },
+    {
+      "slug": "gospel-musician-creator-partnership-examples",
+      "en": "https://www.quickkol.com/blog/gospel-musician-creator-partnership-examples/",
+      "zh": "https://www.quickkol.com/zh/blog/gospel-musician-creator-partnership-examples/"
+    },
+    {
+      "slug": "magiclinks-services-affiliate-brand-campaigns",
+      "en": "https://www.quickkol.com/blog/magiclinks-services-affiliate-brand-campaigns/",
+      "zh": "https://www.quickkol.com/zh/blog/magiclinks-services-affiliate-brand-campaigns/"
+    },
+    {
+      "slug": "instagram-marketing-agency-creator-service-comparison",
+      "en": "https://www.quickkol.com/blog/instagram-marketing-agency-creator-service-comparison/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-marketing-agency-creator-service-comparison/"
+    },
+    {
+      "slug": "pinterest-ads-news-creator-asset-implications",
+      "en": "https://www.quickkol.com/blog/pinterest-ads-news-creator-asset-implications/",
+      "zh": "https://www.quickkol.com/zh/blog/pinterest-ads-news-creator-asset-implications/"
+    },
+    {
+      "slug": "instagram-reels-trends-june-2026-formats",
+      "en": "https://www.quickkol.com/blog/instagram-reels-trends-june-2026-formats/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-reels-trends-june-2026-formats/"
+    },
+    {
+      "slug": "instagram-trends-late-2026-creator-formats",
+      "en": "https://www.quickkol.com/blog/instagram-trends-late-2026-creator-formats/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-trends-late-2026-creator-formats/"
+    },
+    {
+      "slug": "instagram-bio-examples-creator-partnerships",
+      "en": "https://www.quickkol.com/blog/instagram-bio-examples-creator-partnerships/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-bio-examples-creator-partnerships/"
+    },
+    {
+      "slug": "free-link-in-bio-creator-plan-comparison",
+      "en": "https://www.quickkol.com/blog/free-link-in-bio-creator-plan-comparison/",
+      "zh": "https://www.quickkol.com/zh/blog/free-link-in-bio-creator-plan-comparison/"
+    }
+  ],
+  "mainCommit": "63282fd0fcf8ad07e8816ad956ca7694e14019dd",
+  "status": "integrated-and-pushed-to-main",
+  "removedFiles": 70
+}
