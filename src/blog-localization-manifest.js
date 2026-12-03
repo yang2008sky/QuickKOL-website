@@ -986,5 +986,155 @@ export const localizedBlogArticles = [
     "slug": "what-is-an-influencer-stakeholder-explainer",
     "date": "2026-10-30",
     "topic": "discovery"
+  },
+  {
+    "slug": "influencer-relationship-management-platform-records",
+    "date": "2026-10-15",
+    "topic": "outreach"
+  },
+  {
+    "slug": "free-influencer-search-tool-brand-pilot",
+    "date": "2026-10-15",
+    "topic": "discovery"
+  },
+  {
+    "slug": "influencer-discovery-tool-brief-to-candidates",
+    "date": "2026-10-15",
+    "topic": "discovery"
+  },
+  {
+    "slug": "best-influencer-marketing-tools-buying-scorecard",
+    "date": "2026-10-15",
+    "topic": "commercial"
+  },
+  {
+    "slug": "instagram-influencer-search-filters-followers-niche-age",
+    "date": "2026-10-21",
+    "topic": "discovery"
+  },
+  {
+    "slug": "car-youtubers-automotive-campaigns",
+    "date": "2026-10-21",
+    "topic": "discovery"
+  },
+  {
+    "slug": "gaming-youtubers-brand-partnerships",
+    "date": "2026-10-21",
+    "topic": "discovery"
+  },
+  {
+    "slug": "fitness-influencers-brand-fit",
+    "date": "2026-10-21",
+    "topic": "discovery"
+  },
+  {
+    "slug": "instagram-follower-check-brand-audit",
+    "date": "2026-10-21",
+    "topic": "analytics"
+  },
+  {
+    "slug": "instagram-engagement-rate-sponsored-baseline",
+    "date": "2026-10-22",
+    "topic": "analytics"
+  },
+  {
+    "slug": "find-influencers-from-customer-questions",
+    "date": "2026-10-22",
+    "topic": "discovery"
+  },
+  {
+    "slug": "find-youtube-channel-owner-business-email",
+    "date": "2026-10-22",
+    "topic": "outreach"
+  },
+  {
+    "slug": "whats-affiliate-outreach-partner-invitation",
+    "date": "2026-10-22",
+    "topic": "outreach"
+  },
+  {
+    "slug": "tiktok-finder-topic-to-creator",
+    "date": "2026-10-22",
+    "topic": "discovery"
+  },
+  {
+    "slug": "fake-instagram-followers-review-memo",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "best-influencer-marketing-tools-disqualifiers-sensitivity",
+    "date": "2026-10-23",
+    "topic": "commercial"
+  },
+  {
+    "slug": "instagram-follower-count-two-source-reconciliation",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "follower-checker-account-output-contract",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "us-surfing-instagram-influencers-partnership-roles",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "cozy-home-micro-influencers-instagram-australia",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "planet-fitness-creator-partnership-2026-verification",
+    "date": "2026-10-23",
+    "topic": "outreach"
+  },
+  {
+    "slug": "influencer-campaign-analytics-acceptance-tests",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "tiktok-musicians-large-fan-base-2026-dated-evidence",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "female-fitness-influencers-representation-product-story",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "golf-youtubers-long-form-integration-scope",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "instagram-engagement-calculator-interaction-goal",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "influencer-marketing-practical-brand-planning",
+    "date": "2026-10-30",
+    "topic": "campaign"
+  },
+  {
+    "slug": "definition-influencer-multilingual-brief-glossary",
+    "date": "2026-10-30",
+    "topic": "outreach"
+  },
+  {
+    "slug": "ugc-content-creator-on-camera-production-role",
+    "date": "2026-10-30",
+    "topic": "commercial"
+  },
+  {
+    "slug": "what-does-influencer-mean-trust-context",
+    "date": "2026-11-03",
+    "topic": "discovery"
   }
 ];
