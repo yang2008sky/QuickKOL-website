@@ -1,0 +1,45 @@
+{
+  "baseCommit": "e5d14507fcb291a72612849db4c69ae3803fa9ef",
+  "files": [
+    {
+      "path": "src/blog-semrush-b4-discovery.js",
+      "sha256": "8ffce29c2a085e09af5e5c9f962ceaf32325230740ebab21b0a30e6cccce9d1b",
+      "bytes": 24347
+    },
+    {
+      "path": "src/blog.js",
+      "sha256": "60fc95e947bb5bd906b2c412df9e5385d7743e6d9897c8e18dfd1cf2516c5218",
+      "bytes": 89309
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "dfd79a13afc82a8673337af13254ac0c026f3001a29bdda53d8187c621457195",
+      "bytes": 351697
+    },
+    {
+      "path": "src/blog-instagram-identity-content.js",
+      "sha256": "394ce24c568c97200f60c28277c05d56e78d9e9961516f5a2044b4771b32d908",
+      "bytes": 28994
+    },
+    {
+      "path": "src/blog-instagram-identity-checker.js",
+      "sha256": "53387562b5edf1b50cf3f96163b01fc3dc9bec00e31b34fc580853df264f63b8",
+      "bytes": 21695
+    },
+    {
+      "path": "src/blog-instagram-identity.css",
+      "sha256": "d4414f2ba5ba202586932e54c0b050eab5aef1d089c6bd1d1f2db6caf3be7ba3",
+      "bytes": 10262
+    },
+    {
+      "path": "tests/blog-instagram-identity.test.js",
+      "sha256": "788e4f5b918f251f5680f9d06987dd06869893f36ab7237565b284cfa2a7a6fe",
+      "bytes": 9769
+    }
+  ],
+  "patchReverseCheck": "passed",
+  "scope": "only target bilingual article and necessary shared UI; two sitemap lastmods; no dependencies/configuration changes",
+  "dateLocalization": "explicit page-controlled text inputs;en YYYY-MM-DD,zh 年-月-日;ISO and eight-digit validation",
+  "uploadAuthorized": true,
+  "githubUploaded": false
+}

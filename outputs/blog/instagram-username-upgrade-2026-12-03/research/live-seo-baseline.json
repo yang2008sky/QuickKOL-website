@@ -1,0 +1,296 @@
+{
+  "en": {
+    "title": "Lookup an Instagram user after a handle change | QuickKOL Blog",
+    "description": "Look up an Instagram user after a rename using official cross-links, identity history and clear unresolved states, without guessing private details.",
+    "canonical": "https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/",
+    "hreflang": [
+      [
+        "zh-CN",
+        "https://www.quickkol.com/zh/blog/lookup-instagram-user-renamed-account/"
+      ],
+      [
+        "en",
+        "https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/"
+      ],
+      [
+        "x-default",
+        "https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/"
+      ]
+    ],
+    "h1": "Lookup an Instagram user after a handle change",
+    "published": "2026-10-23",
+    "author": "Daniel Craig",
+    "cover": "/assets/blog/optimized/semrush-b4-08-e7a8e63be6c5-1280.webp",
+    "links": [
+      {
+        "text": "account-identity guide",
+        "url": "/blog/influencer-finder-tool-account-identity/#answer"
+      },
+      {
+        "text": "outreach",
+        "url": "/blog/personalized-creator-outreach/#interactive-tool"
+      },
+      {
+        "text": "Meta Safety Center",
+        "url": "https://www.meta.com/safety/topics/safety-basics/tools/security/"
+      },
+      {
+        "text": "minimum-evidence guide",
+        "url": "/blog/instagram-follower-check-minimum-evidence-request/#answer"
+      },
+      {
+        "text": "shortlist",
+        "url": "/blog/creator-shortlist-workflow/#evidence-table"
+      },
+      {
+        "text": "follower-checker guide",
+        "url": "/blog/follower-checker-account-output-contract/#answer"
+      },
+      {
+        "text": "QuickKOL",
+        "url": "/#capabilities"
+      },
+      {
+        "text": "quote",
+        "url": "/blog/evaluate-creator-rate-cards/#interactive-tool"
+      },
+      {
+        "text": "Start with QuickKOL ",
+        "url": "https://app.quickkol.com/en/login"
+      },
+      {
+        "text": "Meta Safety Center ",
+        "url": "https://www.meta.com/safety/topics/safety-basics/tools/security/"
+      },
+      {
+        "text": "01Houston fitness influencers on Instagram: research coach and founder partners ",
+        "url": "/blog/houston-fitness-instagram-coach-founder-partners/"
+      },
+      {
+        "text": "02NYC influencers: build a borough-aware content portfolio ",
+        "url": "/blog/nyc-influencers-borough-aware-content-portfolio/"
+      },
+      {
+        "text": "Explore topic: Creator Discovery",
+        "url": "/blog/topic/discovery/"
+      }
+    ],
+    "structured": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Lookup an Instagram user after a handle change",
+        "description": "Look up an Instagram user after a rename using official cross-links, identity history and clear unresolved states, without guessing private details.",
+        "datePublished": "2026-10-23",
+        "dateModified": "2026-10-23",
+        "mainEntityOfPage": "https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/",
+        "image": "https://www.quickkol.com/assets/blog/semrush-b4-08.jpg",
+        "inLanguage": "en",
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.quickkol.com/#daniel-craig",
+          "name": "Daniel Craig",
+          "url": "https://www.quickkol.com/about/#daniel-craig"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.quickkol.com/#organization",
+          "name": "QuickKOL",
+          "url": "https://www.quickkol.com"
+        },
+        "citation": [
+          "https://www.meta.com/safety/topics/safety-basics/tools/security/"
+        ],
+        "keywords": "lookup instagram user"
+      },
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.quickkol.com/#organization",
+            "name": "QuickKOL",
+            "url": "https://www.quickkol.com",
+            "logo": "https://www.quickkol.com/assets/quickkol-logo.svg",
+            "email": "support@quickkol.com",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "email": "support@quickkol.com",
+              "contactType": "customer support",
+              "url": "https://www.quickkol.com/contact/"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.quickkol.com/#website",
+            "name": "QuickKOL",
+            "url": "https://www.quickkol.com",
+            "publisher": {
+              "@id": "https://www.quickkol.com/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/#webpage",
+            "url": "https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/",
+            "name": "Lookup an Instagram user after a handle change | QuickKOL Blog",
+            "description": "Look up an Instagram user after a rename using official cross-links, identity history and clear unresolved states, without guessing private details.",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://www.quickkol.com/#website"
+            },
+            "author": {
+              "@id": "https://www.quickkol.com/#organization"
+            },
+            "publisher": {
+              "@id": "https://www.quickkol.com/#organization"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "zh-CN": {
+    "title": "Lookup Instagram user：核对改名账号与公开身份历史 | QuickKOL Blog",
+    "description": "Instagram 用户查找指南：旧用户名、改名、相似账号、官方关联与历史修订，不猜测私人身份或联系方式。",
+    "canonical": "https://www.quickkol.com/zh/blog/lookup-instagram-user-renamed-account/",
+    "hreflang": [
+      [
+        "zh-CN",
+        "https://www.quickkol.com/zh/blog/lookup-instagram-user-renamed-account/"
+      ],
+      [
+        "en",
+        "https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/"
+      ],
+      [
+        "x-default",
+        "https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/"
+      ]
+    ],
+    "h1": "Lookup Instagram user：核对改名账号与公开身份历史",
+    "published": "2026-10-23",
+    "author": "Daniel Craig",
+    "cover": "/assets/blog/optimized/semrush-b4-08-e7a8e63be6c5-1280.webp",
+    "links": [
+      {
+        "text": "账号身份指南",
+        "url": "/zh/blog/influencer-finder-tool-account-identity/#answer"
+      },
+      {
+        "text": "Meta Safety Center",
+        "url": "https://www.meta.com/safety/topics/safety-basics/tools/security/"
+      },
+      {
+        "text": "粉丝查询指南",
+        "url": "/zh/blog/follower-checker-account-output-contract/#answer"
+      },
+      {
+        "text": "QuickKOL",
+        "url": "/zh/#capabilities"
+      },
+      {
+        "text": "最少证据指南",
+        "url": "/zh/blog/instagram-follower-check-minimum-evidence-request/#answer"
+      },
+      {
+        "text": "报价",
+        "url": "/zh/blog/evaluate-creator-rate-cards/#interactive-tool"
+      },
+      {
+        "text": "注册 QuickKOL ",
+        "url": "https://app.quickkol.com/en/login"
+      },
+      {
+        "text": "Meta Safety Center ",
+        "url": "https://www.meta.com/safety/topics/safety-basics/tools/security/"
+      },
+      {
+        "text": "01Houston Texas 健身达人：研究教练、创始人与场馆伙伴 ",
+        "url": "/zh/blog/houston-fitness-instagram-coach-founder-partners/"
+      },
+      {
+        "text": "02NYC influencers：建立覆盖不同场景的内容组合 ",
+        "url": "/zh/blog/nyc-influencers-borough-aware-content-portfolio/"
+      },
+      {
+        "text": "浏览主题：达人发现",
+        "url": "/zh/blog/topic/discovery/"
+      }
+    ],
+    "structured": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Lookup Instagram user：核对改名账号与公开身份历史",
+        "description": "Instagram 用户查找指南：旧用户名、改名、相似账号、官方关联与历史修订，不猜测私人身份或联系方式。",
+        "datePublished": "2026-10-23",
+        "dateModified": "2026-10-23",
+        "mainEntityOfPage": "https://www.quickkol.com/zh/blog/lookup-instagram-user-renamed-account/",
+        "image": "https://www.quickkol.com/assets/blog/semrush-b4-08.jpg",
+        "inLanguage": "zh-CN",
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.quickkol.com/#daniel-craig",
+          "name": "Daniel Craig",
+          "url": "https://www.quickkol.com/zh/about/#daniel-craig"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.quickkol.com/#organization",
+          "name": "QuickKOL",
+          "url": "https://www.quickkol.com"
+        },
+        "citation": [
+          "https://www.meta.com/safety/topics/safety-basics/tools/security/"
+        ],
+        "keywords": "lookup instagram user"
+      },
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.quickkol.com/#organization",
+            "name": "QuickKOL",
+            "url": "https://www.quickkol.com",
+            "logo": "https://www.quickkol.com/assets/quickkol-logo.svg",
+            "email": "support@quickkol.com",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "email": "support@quickkol.com",
+              "contactType": "customer support",
+              "url": "https://www.quickkol.com/contact/"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.quickkol.com/#website",
+            "name": "QuickKOL",
+            "url": "https://www.quickkol.com",
+            "publisher": {
+              "@id": "https://www.quickkol.com/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.quickkol.com/zh/blog/lookup-instagram-user-renamed-account/#webpage",
+            "url": "https://www.quickkol.com/zh/blog/lookup-instagram-user-renamed-account/",
+            "name": "Lookup Instagram user：核对改名账号与公开身份历史 | QuickKOL Blog",
+            "description": "Instagram 用户查找指南：旧用户名、改名、相似账号、官方关联与历史修订，不猜测私人身份或联系方式。",
+            "inLanguage": "zh-CN",
+            "isPartOf": {
+              "@id": "https://www.quickkol.com/#website"
+            },
+            "author": {
+              "@id": "https://www.quickkol.com/#organization"
+            },
+            "publisher": {
+              "@id": "https://www.quickkol.com/#organization"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

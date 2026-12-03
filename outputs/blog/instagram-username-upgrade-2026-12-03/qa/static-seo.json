@@ -1,0 +1,32 @@
+[
+  {
+    "locale": "en",
+    "path": "/blog/lookup-instagram-user-renamed-account/",
+    "canonical": "https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/",
+    "originalDateAndAuthor": true,
+    "originalResponsiveCover": true,
+    "originalBodyLinks": true,
+    "methods": 6,
+    "faq": 6,
+    "articleSchema": true,
+    "breadcrumbSchema": true,
+    "noFAQSchemaAdded": true,
+    "ctaCount": 1,
+    "internalTargetsChecked": 15
+  },
+  {
+    "locale": "zh-CN",
+    "path": "/zh/blog/lookup-instagram-user-renamed-account/",
+    "canonical": "https://www.quickkol.com/zh/blog/lookup-instagram-user-renamed-account/",
+    "originalDateAndAuthor": true,
+    "originalResponsiveCover": true,
+    "originalBodyLinks": true,
+    "methods": 6,
+    "faq": 6,
+    "articleSchema": true,
+    "breadcrumbSchema": true,
+    "noFAQSchemaAdded": true,
+    "ctaCount": 1,
+    "internalTargetsChecked": 12
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "e5d14507fcb291a72612849db4c69ae3803fa9ef",
+  "intent": "update existing bilingual username-change identity verification article; no new slug",
+  "verifiedSources": [
+    {
+      "url": "https://about.fb.com/news/2020/04/page-and-account-transparency/",
+      "supports": "Purpose of About This Account transparency; not a guarantee of today’s exact visible fields"
+    },
+    {
+      "url": "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site",
+      "supports": "site search scope and incompleteness"
+    },
+    {
+      "url": "https://www.meta.com/safety/topics/safety-basics/tools/security/",
+      "supports": "Do not share login details"
+    },
+    {
+      "url": "https://www.quickkol.com/",
+      "saved": "live-3.html",
+      "supports": "Search, similar creator discovery, available audience/content analysis, shortlisting and personalized outreach; no username-history or identity-continuity verification promise"
+    }
+  ],
+  "restrictedSource": {
+    "url": "https://help.instagram.com/697961817256175",
+    "saved": "live-0.html",
+    "result": "HTTP 200 dynamic shell only; no claim that current UI fields were read or tested"
+  },
+  "searchObservation": "General web search approximate; no GSC or ranking measurements; secondary search results used as leads only",
+  "preservation": "Keep slug,date,author,core evidence/corrections advice,all original effective body internal links,original cover and responsive image mechanism",
+  "state": "latest source integrated; final build and browser checks pending; not uploaded"
+}

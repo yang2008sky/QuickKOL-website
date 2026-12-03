@@ -1,0 +1,615 @@
+diff --git a/public/sitemap.xml b/public/sitemap.xml
+index d4a73b1..1accdfd 100644
+--- a/public/sitemap.xml
++++ b/public/sitemap.xml
+@@ -1717,8 +1717,8 @@
+   <url><loc>https://www.quickkol.com/fr/blog/houston-fitness-instagram-coach-founder-partners/</loc></url>
+   <url><loc>https://www.quickkol.com/es/blog/houston-fitness-instagram-coach-founder-partners/</loc></url>
+   <url><loc>https://www.quickkol.com/pt/blog/houston-fitness-instagram-coach-founder-partners/</loc></url>
+-  <url><loc>https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/</loc></url>
+-  <url><loc>https://www.quickkol.com/zh/blog/lookup-instagram-user-renamed-account/</loc></url>
++  <url><loc>https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/</loc><lastmod>2026-12-03</lastmod></url>
++  <url><loc>https://www.quickkol.com/zh/blog/lookup-instagram-user-renamed-account/</loc><lastmod>2026-12-03</lastmod></url>
+   <url><loc>https://www.quickkol.com/blog/nyc-influencers-borough-aware-content-portfolio/</loc></url>
+   <url><loc>https://www.quickkol.com/zh/blog/nyc-influencers-borough-aware-content-portfolio/</loc></url>
+   <url><loc>https://www.quickkol.com/vi/blog/nyc-influencers-borough-aware-content-portfolio/</loc></url>
+diff --git a/src/blog-semrush-b4-discovery.js b/src/blog-semrush-b4-discovery.js
+index 6c84106..0b9a14c 100644
+--- a/src/blog-semrush-b4-discovery.js
++++ b/src/blog-semrush-b4-discovery.js
+@@ -1,3 +1,4 @@
++import { upgradeInstagramUsernameArticle } from './blog-instagram-identity-content.js';
+ import { b,p,s,link } from './semrush-b4-editorial.js';
+ export const batchFourDiscovery=[
+ b({number:5,primaryKeyword:'find aspiring fitness influencers instagram guide instagram fitness influencers',slug:'find-aspiring-fitness-influencers-early-portfolio',topic:'discovery',title:p('寻找成长中的健身达人：用早期作品评估合作潜力','Find aspiring fitness influencers on Instagram through early work'),summary:p('把潜力拆成解释能力、连续创作与执行条件，用小型付费任务验证。','Evaluate explanation, recurring work and readiness through a focused paid development assignment.'),metaDescription:p('寻找成长中 Instagram 健身达人：早期作品、连续内容、身份核验、专业边界与付费试点，避免只按粉丝排名。','Find aspiring fitness influencers on Instagram using early work, recurring content, identity checks and a fair paid pilot rather than follower size alone.'),answer:p('成长中的健身达人，应从已经展示的内容能力与可学习条件来研究。找出能清楚解释一个问题、持续完成相关作品并愿意讨论具体任务的人，再用小型付费试点核验。粉丝少不能证明潜力，也不能成为要求免费制作或保证增长的理由。','Find aspiring fitness influencers by examining demonstrated capability and conditions for development. Look for someone who explains a specific question clearly, produces related work consistently and can discuss a concrete assignment. Then use a small paid pilot to assess the contribution. A low follower count does not prove potential, justify unpaid production or establish that the brand can predict the person’s future growth.'),sections:[
+@@ -10,7 +11,7 @@ s('反馈帮助完成任务，而非免费培训交换','Give task-specific feed
+ s('把潜力名单变成下一步证据','Keep the next evidence step visible','记录身份、相关作品、已展示能力、发展假设、支持条件与下次任务。QuickKOL 可帮助理解 Brief、发现作品和准备联系，后续成长不能由工具替你确认。\n\n结合健身细分指南、达人选择指南与 Brief 指南，选择一个可交付的试点。研究的成果是能解释为何继续，而不是用“未来之星”给未知结果预先背书。','Keep identity, relevant work, demonstrated capability, development hypothesis, support conditions and next assignment together. QuickKOL can assist with brief understanding, work discovery and contact preparation; future growth remains an outcome to observe. A useful shortlist makes the next evidence step clear.\n\nUse the fitness-subniche guide, creator-selection guide and useful-brief guide to choose a deliverable pilot. The research result is a reasoned decision about continuing, not a future-star badge attached to an unknown outcome. Preserve what the creator did successfully and which conditions were necessary. This lets the next brief build on actual learning instead of repeatedly asking the person to start from zero or treating one improvement as proof that every larger responsibility is now ready to purchase.'),
+ s('是否要优先选择粉丝最少的人？','Should you prioritize the smallest account?','不必。规模只是条件之一，真正相关的是任务能力、可用性和合理范围。小账号也可能有成熟商业经验，不能把规模当成需要培训或愿意低价的证明。','Not necessarily. Size is one condition among capability, availability and workable scope. A small account can have mature commercial experience. Do not treat size as proof that the person needs training or will accept a low fee. Use current work and an actual conversation to understand the contribution you can purchase.'),
+ ],sources:['filters'],internalLinks:[link('健身细分指南','fitness-subniche guide','find-fitness-influencers-instagram-subniche-queries'),link('达人选择指南','creator-selection guide','creator-selection-beyond-followers'),link('Brief 指南','useful-brief guide','write-a-useful-campaign-brief')],rows:[[p('已展示','Demonstrated'),p('具体作品中的行为','Behavior in a work sample'),p('写明可采购贡献','Name the contribution')],[p('待发展','Development'),p('一个明确制作缺口','One defined production gap'),p('付费试点并提供支持','Use a supported paid pilot')],[p('结果','Result'),p('任务与交付记录','Task and delivery record'),p('据此讨论下一轮','Discuss the next round')]],checklist:[p('潜力有可观察依据','Ground potential in observations'),p('专业范围单独核对','Check expertise separately'),p('试点有费用和边界','Define paid pilot scope'),p('成长不预先保证','Do not promise growth')]}),
+-b({number:8,primaryKeyword:'lookup instagram user',slug:'lookup-instagram-user-renamed-account',topic:'discovery',title:p('Lookup Instagram user：核对改名账号与公开身份历史','Lookup an Instagram user after a handle change'),summary:p('用官方关联、账号历史与明确状态处理旧用户名，避免把同名新账号合并。','Resolve old handles through official relationships and preserve an inspectable identity history.'),metaDescription:p('Instagram 用户查找指南：旧用户名、改名、相似账号、官方关联与历史修订，不猜测私人身份或联系方式。','Look up an Instagram user after a rename using official cross-links, identity history and clear unresolved states, without guessing private details.'),answer:p('查找改名后的 Instagram 用户，先保留旧链接与其来源，再从作者自己控制的公开渠道确认新账号。相同头像、显示名或旧用户名被重新使用，都不足以证明身份连续。把确认、可能关联与无法确认分开，粉丝和联系方式也应等身份确定后再合并。','To look up an Instagram user after a rename, retain the old link and its source, then verify the current account through public channels controlled by the person. Matching avatars, display names or a reused old handle do not establish continuity. Separate confirmed, possible and unresolved relationships. Merge follower data and contact information only after the identity relationship is supported.'),sections:[
++upgradeInstagramUsernameArticle(b({number:8,primaryKeyword:'lookup instagram user',slug:'lookup-instagram-user-renamed-account',topic:'discovery',title:p('Lookup Instagram user：核对改名账号与公开身份历史','Lookup an Instagram user after a handle change'),summary:p('用官方关联、账号历史与明确状态处理旧用户名，避免把同名新账号合并。','Resolve old handles through official relationships and preserve an inspectable identity history.'),metaDescription:p('Instagram 用户查找指南：旧用户名、改名、相似账号、官方关联与历史修订，不猜测私人身份或联系方式。','Look up an Instagram user after a rename using official cross-links, identity history and clear unresolved states, without guessing private details.'),answer:p('查找改名后的 Instagram 用户，先保留旧链接与其来源，再从作者自己控制的公开渠道确认新账号。相同头像、显示名或旧用户名被重新使用，都不足以证明身份连续。把确认、可能关联与无法确认分开，粉丝和联系方式也应等身份确定后再合并。','To look up an Instagram user after a rename, retain the old link and its source, then verify the current account through public channels controlled by the person. Matching avatars, display names or a reused old handle do not establish continuity. Separate confirmed, possible and unresolved relationships. Merge follower data and contact information only after the identity relationship is supported.'),sections:[
+ s('先保存旧记录的证据','Preserve the old record','记录旧 URL、观察日期、当时关联作品与是谁提供。一个复制来的用户名没有上下文，很难判断是拼写错误、改名还是另一个人。\n\n账号身份指南提供基础核对字段。不要先删掉旧值再填新值；原始来源可能是解释后续差异的唯一依据，尤其在交接发生很久之后。','Record the old URL, observation date, associated work and who supplied the record. A copied username without context is difficult to distinguish from a typo, a rename or a different person. Preserve the evidence before trying to repair the link.\n\nThe account-identity guide provides useful fields. Do not delete the old value before adding a new one. The original source may be the only way to explain a later discrepancy, especially when the handoff happens long after discovery. Separate what the previous researcher observed from what you infer now. This keeps an ordinary lookup task from becoming an undocumented merge that attaches one person’s work, audience data or commercial history to another account.'),
+ s('从作者控制的渠道找当前链接','Use owner-controlled cross-links','优先检查作者官网、其他已核验社交渠道或此前可信的商业联系。它们是否指向当前 Instagram？保存链接与读取日期，而不只说“看起来像本人”。\n\n如果渠道长期未更新，标注这个限制。多个陈旧页面互相引用不一定构成独立确认，不要用数量制造确定感。','Check the person’s website, another verified social channel or an established business route for the current Instagram link. Preserve the actual cross-link and observation date rather than write looks like the same person. A source controlled by the person is more useful than an unattributed search snippet.\n\nIf the channel appears unmaintained, record that limitation. Several stale pages linking to one another are not necessarily independent confirmations. Do not manufacture confidence by counting repetitions of the same old record. The aim is a supported identity relationship for the task, not an exhaustive investigation of someone’s life. A focused lookup can end unresolved when the available public evidence does not establish continuity.'),
+ s('改名与旧用户名重用分开','Separate renaming from handle reuse','新账号使用旧用户名，不代表拥有原作者的历史。不要把搜索到的同名页面直接接到过去的合同或粉丝记录。先查看真实关联，再决定是否更新。\n\n历史表可包含旧标识、新标识、关系状态、依据与生效观察日。没有稳定平台标识时，关系需要人工复核，不能因头像相同自动合并。','An account using an old handle does not necessarily inherit the original creator’s history. Do not attach a same-named search result to past agreements or audience records. Inspect the supported relationship before updating the current view. A lookup result is a candidate match, not proof of continuity.\n\nThe history record can include old identifier, current identifier, relationship status, supporting source and effective observation date. Without a stable platform identifier, a merge may need human review. Matching avatars are insufficient for automatic consolidation. Keep a reversible change record so an error can be repaired downstream. This is especially important when several researchers copy the same contact list and an unsupported replacement would otherwise spread into outreach, reporting and renewal files.'),
+@@ -19,5 +20,5 @@ s('算例：三个相似结果怎样处理','Worked example: three similar resul
+ s('修正下游资料，而不只修主页链接','Update downstream records','身份确认后，检查名单、邮件草稿、素材记录和历史数据关联。不要把新账号的粉丝值直接写成旧账号自然增长，改名和数据更新是两个事件。\n\n粉丝查询指南可以帮助重新读取观察。原有合同主体也不一定因账号改名而改变，需要按项目实际确认，不从用户名推断法律关系。','After confirming identity, inspect the shortlist, outreach drafts, asset records and historical data relationships. Do not treat a new account observation as organic growth from the old record without checking continuity. A handle change and a data refresh are separate events.\n\nThe follower-checker guide helps structure a new observation. The contracting entity may also remain different from the public handle and needs project-specific confirmation. Do not infer a legal relationship from a username. Preserve the correction owner and affected files so another teammate can complete the repair. A lookup is finished when the working records refer to the supported identity, not merely when one link in the master sheet begins opening again.'),
+ s('用状态和下一步完成查找','Close with a status and next action','结果写成已确认、可能关联、未找到或需对方确认，并注明来源、日期与下一步。QuickKOL 可辅助发现线索与理解作品，身份连续性仍需来源支持。\n\n结合账号身份指南、最少证据指南与粉丝查询指南，把新旧记录连接得清楚。不要把一次用户查找扩成没有必要的私人信息调查，也不要隐藏仍存在的不确定。','Use statuses such as confirmed, possible relationship, not found or awaiting confirmation. Include source, date and next action. QuickKOL can help discover leads and understand work, while identity continuity remains a source-supported judgment. Keep that limitation visible when results are shared.\n\nUse the account-identity guide, minimum-evidence guide and follower-checker guide to connect old and new records clearly. Do not turn a routine lookup into an unnecessary private-information investigation or conceal uncertainty because the current view expects one link. A concise supported history is enough for most commercial work. It helps the team contact the right creator, preserve the correct portfolio and avoid treating an unrelated account as the continuation of a previous relationship.'),
+ s('旧名字找不到时要继续猜吗？','Should you keep guessing when the old name fails?','先换到可信公开来源或已有联系路径，而不是反复尝试近似拼写。若仍没有证据，记录未找到与复查条件；一个诚实状态比误联系更有用。','Move to a trusted public source or an existing contact route rather than repeatedly guessing similar spellings. If no evidence resolves the identity, record not found and the condition for another check. An honest status is more useful than contacting the wrong account and carrying its data into the campaign file.'),
+-],sources:['metaSafety'],internalLinks:[link('账号身份指南','account-identity guide','influencer-finder-tool-account-identity'),link('最少证据指南','minimum-evidence guide','instagram-follower-check-minimum-evidence-request'),link('粉丝查询指南','follower-checker guide','follower-checker-account-output-contract')],rows:[[p('旧记录','Old record'),p('URL、日期、相关作品','URL, date and work'),p('保留原始证据','Retain the original evidence')],[p('新线索','New lead'),p('作者控制的关联','Owner-controlled relationship'),p('确认而非自动合并','Verify before merging')],[p('修订','Correction'),p('关系状态与影响文件','Relationship status and affected files'),p('更新下游记录','Update downstream records')]],checklist:[p('旧值不覆盖掉','Do not erase the old observation'),p('重用名字不等于同一人','Handle reuse is not continuity'),p('公开商业路径联系','Use a public business route'),p('未确认状态保留','Keep unresolved status')]}),
++],sources:['metaSafety'],internalLinks:[link('账号身份指南','account-identity guide','influencer-finder-tool-account-identity'),link('最少证据指南','minimum-evidence guide','instagram-follower-check-minimum-evidence-request'),link('粉丝查询指南','follower-checker guide','follower-checker-account-output-contract')],rows:[[p('旧记录','Old record'),p('URL、日期、相关作品','URL, date and work'),p('保留原始证据','Retain the original evidence')],[p('新线索','New lead'),p('作者控制的关联','Owner-controlled relationship'),p('确认而非自动合并','Verify before merging')],[p('修订','Correction'),p('关系状态与影响文件','Relationship status and affected files'),p('更新下游记录','Update downstream records')]],checklist:[p('旧值不覆盖掉','Do not erase the old observation'),p('重用名字不等于同一人','Handle reuse is not continuity'),p('公开商业路径联系','Use a public business route'),p('未确认状态保留','Keep unresolved status')] })),
+ ];
+diff --git a/src/blog.js b/src/blog.js
+index b369fa6..0dff2fc 100644
+--- a/src/blog.js
++++ b/src/blog.js
+@@ -1,3 +1,5 @@
++import { renderIdentityChecker, initIdentityChecker, trackIdentityEvent } from './blog-instagram-identity-checker.js';
++import './blog-instagram-identity.css';
+ import { renderResearchChart, selectResearchMetric } from './blog-research-chart.js';
+ import { renderGtaNicheExplorer, selectGtaNicheMode } from './blog-niche-explorer.js';
+ import { localizedBlogArticles } from './blog-localization-manifest.js';
+@@ -46,6 +48,7 @@ export async function mountBlog(initialLocale, prepared, preserveContent = false
+   let page = Math.max(1, Number.parseInt(pageRoute?.[2] || params.get('page'), 10) || 1);
+   const slug = pageRoute && (!pageRoute[1] || archive) ? '' : pathname.replace(/^\/blog\/?/, '').replace(/\/$/, '');
+   const post = prepared.post;
++  document.body.toggleAttribute('data-identity-article', Boolean(post?.identityUpgrade));
+   const allTags = [...new Set(availablePosts.flatMap((item) => item.tags))];
+   const tagCounts = new Map(allTags.map((item) => [item, availablePosts.filter((post) => post.tags.includes(item)).length]));
+   const tags = [...allTags].sort((a, b) => tagCounts.get(b) - tagCounts.get(a) || a.localeCompare(b)).slice(0, 10);
+@@ -244,6 +247,7 @@ export async function mountBlog(initialLocale, prepared, preserveContent = false
+   };
+   const renderTool = (tool) => {
+     if (!tool) return '';
++    if (tool.kind === 'instagram-identity-checker') return renderIdentityChecker(locale);
+     if (tool.kind === 'reference-list') {
+       return `<section class="blog-tool blog-tool-reference" id="interactive-tool"><div class="blog-tool-heading"><p class="blog-kicker">${copy('检查清单', 'CHECKLIST')}</p><h2>${escapeHtml(text(tool.title))}</h2><p>${escapeHtml(text(tool.intro))}</p></div><ol class="blog-tool-reference-list">${tool.items.map((item) => `<li>${escapeHtml(text(item))}</li>`).join('')}</ol>${(tool.downloads || []).map(item => `<p><a href="${escapeHtml(item.url)}" download>${escapeHtml(text(item.label))} ↓</a></p>`).join('')}</section>`;
+     }
+@@ -251,6 +255,16 @@ export async function mountBlog(initialLocale, prepared, preserveContent = false
+     return `<section class="blog-tool" id="interactive-tool" data-blog-tool data-tool-kind="${tool.kind}"><div class="blog-tool-heading"><p class="blog-kicker">${copy('实用工具', 'PRACTICAL TOOL')}</p><h2>${escapeHtml(text(tool.title))}</h2><p>${escapeHtml(text(tool.intro))}</p></div>${fields}<div class="blog-tool-result" data-blog-tool-result aria-live="polite"></div></section>`;
+   };
+ 
++  const renderIdentityMethods = () => `<section id="verification-methods"><h2>${copy('Instagram 改名后的六种账号核验方法', '6 Ways to Verify an Instagram Account After a Username Change')}</h2>${post.deepDive.filter(part=>part.identityPart==='method').map(method => `<section id="${method.identityKey}"><h3>${escapeHtml(text(method.heading))}</h3>${linkedParagraphs(post, method.body, method.citations || [])}</section>`).join('')}</section>`;
++  const renderIdentityFaq = () => `<section id="identity-faq"><h2>${copy('Instagram 旧用户名与账号核验常见问题', 'Instagram Old Username and Identity Verification FAQ')}</h2>${post.deepDive.filter(part=>part.identityPart==='faq').map((item,index)=>`<section id="identity-faq-${index+1}"><h3>${escapeHtml(text(item.heading))}</h3>${linkedParagraphs(post,item.body,item.citations || [])}</section>`).join('')}</section>`;
++  const renderIdentityCta = () => `<section class="blog-product-note identity-next-step" id="creator-next-step"><p class="blog-kicker">${copy('接下来的达人合作', 'YOUR NEXT CREATOR COLLABORATION')}</p><h2>${escapeHtml(text(post.cta.title))}</h2><p>${escapeHtml(text(post.cta.body))}</p><ul>${post.cta.points.map(point=>`<li>${escapeHtml(text(point))}</li>`).join('')}</ul><p>${escapeHtml(text(post.cta.limitation))}</p><p><a href="${sitePath('/')}#capabilities">${copy('了解达人发现、数据分析与智能外联功能', 'See creator discovery, profile analytics and smart outreach')}</a></p><a class="button button-primary" data-identity-cta href="${escapeHtml(post.cta.href)}">${escapeHtml(text(post.cta.label))} ${arrow}</a></section>`;
++  const renderIdentitySupplement = index => post.identityUpgrade ? (index===1 ? renderIdentityMethods()+renderTable(post) : index===3 ? renderTool(post.tool) : '') : '';
++
++  const bindIdentityArticle = () => {
++    initIdentityChecker(main, locale);
++    main.querySelector('[data-identity-cta]')?.addEventListener('click', () => trackIdentityEvent(window, 'quickkol_cta_clicked', {locale}));
++  };
++
+   document.body.classList.add('blog-page');
+   document.querySelectorAll('header a[href^="#"], footer a[href^="#"]').forEach((link) => {
+     link.setAttribute('href', `/${link.getAttribute('href')}`);
+@@ -261,6 +275,15 @@ export async function mountBlog(initialLocale, prepared, preserveContent = false
+   document.querySelector('.site-footer').classList.add('is-visible');
+ 
+   function metadata() {
++    if (post?.identityUpgrade) {
++      let breadcrumb = document.querySelector('script[data-identity-breadcrumb]');
++      if (!breadcrumb) { breadcrumb = document.createElement('script'); breadcrumb.type = 'application/ld+json'; breadcrumb.dataset.identityBreadcrumb = ''; document.head.append(breadcrumb); }
++      breadcrumb.textContent = JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
++        {'@type':'ListItem',position:1,name:'QuickKOL',item:canonicalUrl(sitePath('/'))},
++        {'@type':'ListItem',position:2,name:copy('博客','Blog'),item:canonicalUrl(sitePath('/blog/'))},
++        {'@type':'ListItem',position:3,name:text(post.title),item:canonicalUrl(sitePath('/blog/'+post.slug+'/'))},
++      ]});
++    }
+     document.title = post ? `${text(post.title)} | QuickKOL Blog`
+       : archive ? `${text(archive.label)}${page > 1 ? copy(` · 第 ${page} 页`, ` · Page ${page}`) : ''} | QuickKOL Blog`
+       : 'QuickKOL Blog — ' + copy('达人营销洞察与实战指南', 'Creator marketing insights & guides');
+@@ -692,11 +715,13 @@ export async function mountBlog(initialLocale, prepared, preserveContent = false
+       const topicIndex = topicPosts.findIndex((item) => item.slug === post.slug);
+       const relatedStart = Math.max(0, Math.min(topicIndex - 1, topicPosts.length - 3));
+       const relatedPosts = topicPosts.slice(relatedStart, relatedStart + 3).filter((item) => item.slug !== post.slug);
+-      const renderDeepDive = () => post.deepDive.map((section, index) => `<section id="deep-dive-${index + 1}"><h2>${escapeHtml(text(section.heading))}</h2>${linkedParagraphs(post, section.body, section.citations)}</section>`).join('');
++      const renderDeepDive = () => post.deepDive.filter(section => !section.identityPart).map((section, index) => `<section id="deep-dive-${index + 1}"><h2>${escapeHtml(text(section.heading))}</h2>${linkedParagraphs(post, section.body, section.citations)}</section>`).join('');
+       const sourceList = `<section class="blog-sources" id="sources"><h2>${copy('资料来源与延伸阅读', 'Sources and further reading')}</h2><ul>${post.sources.map((source, index) => `<li><span class="blog-list-index">${String(index + 1).padStart(2, '0')}</span><a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(text(source.label))} ${arrow}</a></li>`).join('')}</ul><p>${copy('外部页面可能更新；平台规则、合同与当地法规应在 Campaign 启动前再次确认。', 'External pages can change. Recheck platform rules, contracts and local law before launch.')}</p></section>`;
+-      const toc = `<nav class="blog-toc" aria-label="${copy('文章目录', 'Article contents')}"><p>${copy('本文目录', 'IN THIS ARTICLE')}</p><a href="#answer">${copy('先给结论', 'The short answer')}</a>${post.sections.map(([heading], index) => `<a href="#section-${index + 1}">${escapeHtml(text(heading))}</a>`).join('')}${post.deepDive.map((section, index) => `<a href="#deep-dive-${index + 1}">${escapeHtml(text(section.heading))}</a>`).join('')}${post.table ? `<a href="#evidence-table">${escapeHtml(text(post.table.title))}</a>` : ''}${post.tool ? `<a href="#interactive-tool">${escapeHtml(text(post.tool.title))}</a>` : ''}<a href="#sources">${copy('资料来源与延伸阅读', 'Sources')}</a></nav>`;
+-      main.innerHTML = `<article class="${post.readingStyle === 'v1.1' ? 'blog-reading-v11' : ''}"><div class="blog-article-hero"><a class="blog-back" href="${escapeHtml(listUrl())}">← ${copy('所有文章', 'All articles')}</a><p class="blog-kicker">QUICKKOL BLOG / ${topicName(post.topic)}</p><h1>${escapeHtml(text(post.title))}</h1><p class="blog-intro">${escapeHtml(text(post.summary))}</p><div class="blog-article-meta"><span><a href="${sitePath('/about/')}#daniel-craig" rel="author">Daniel Craig</a></span><time datetime="${post.date}">${date(post.date)}</time><span>${readTime(post)} ${copy('分钟阅读', 'min read')}</span></div></div><div class="blog-article-layout"><div class="blog-article-inner">${toc}<div class="blog-article-content"><img class="blog-article-cover" data-share-image="${escapeHtml(coverUrl(post))}" ${imageAttributes(coverFile(post), coverVariants(post), "(max-width: 900px) calc(100vw - 40px), 860px", 1280)} alt="${escapeHtml(text(post.coverAlt))}" width="640" height="360" />${post.coverCredit ? `<p class="blog-cover-credit">${escapeHtml(text(post.coverCredit))}</p>` : ''}<section class="blog-answer" id="answer"><p class="blog-answer-label">${copy('总结', 'THE SHORT ANSWER')}</p>${renderAnswer(post)}</section>${post.sections.map(([heading, body, citations = []], index) => `<section id="section-${index + 1}"><h2>${escapeHtml(text(heading))}</h2>${linkedParagraphs(post, body, citations)}${(post.figures || []).filter(figure => figure.afterSection === index + 1).map(figure => figure.kind === 'research-chart' ? renderResearchChart(figure, locale) : figure.kind === 'niche-denominator' ? renderGtaNicheExplorer(locale) : figure.kind === 'comparison-table' ? renderComparisonFigure(figure) : figure.kind === 'process-flow' ? renderProcessFigure(figure) : `<figure class="blog-inline-figure"><img ${imageAttributes(figure.files?.[locale] || figure.file, figure.variants?.[figure.files?.[locale] || figure.file], "(max-width: 900px) calc(100vw - 40px), 860px", 1280)} alt="${escapeHtml(text(figure.alt))}" loading="lazy" width="${figure.width || 1200}" height="${figure.heights?.[locale] || 540}" /><figcaption>${escapeHtml(text(figure.caption))}</figcaption></figure>`).join('')}</section>`).join('')}${renderDeepDive()}${renderTable(post)}${renderTool(post.tool)}<aside class="blog-product-note"><p class="blog-kicker">IN QUICKKOL</p><h2>${post.cta ? escapeHtml(text(post.cta.title)) : copy('把方法变成可执行的 Campaign', 'Turn the method into an executable campaign')}</h2><p>${post.cta ? escapeHtml(text(post.cta.body)) : copy('用 QuickKOL Agent 整理需求、发现达人、准备个性化外联，并把关键状态留在同一条工作流里。', 'Use QuickKOL Agent to structure requirements, discover creators, prepare personalized outreach and keep campaign decisions in one workflow.')}</p><a href="${escapeHtml(post.cta?.href || '/#agent-team')}">${post.cta ? escapeHtml(text(post.cta.label)) : copy('体验 QuickKOL Agent', 'Try QuickKOL Agent')} ${arrow}</a></aside>${sourceList}<div class="blog-related"><p class="blog-kicker">${copy('继续阅读', 'KEEP READING')}</p>${relatedPosts.map((item, index) => `<a href="${escapeHtml(postUrl(item))}"><span class="blog-list-index">${String(index + 1).padStart(2, '0')}</span><span>${escapeHtml(text(item.title))} ${arrow}</span></a>`).join('')}<a href="${sitePath(blogPagePath(1, post.topic))}"><span class="blog-list-index">${arrow}</span><span>${copy('浏览主题：', 'Explore topic: ')}${escapeHtml(topicName(post.topic))}</span></a></div></div></div></div></article>${cta()}`;
++      const identityToc = () => `<nav class="blog-toc" aria-label="${copy('文章目录','Article contents')}"><p>${copy('本文目录','IN THIS ARTICLE')}</p><a href="#answer">${copy('先给结论','The short answer')}</a>${post.sections.map(([heading],index)=>`<a href="#section-${index+1}">${escapeHtml(text(heading))}</a>${index===1 ? `<a href="#verification-methods">${copy('六种查找方法','Six lookup methods')}</a><a href="#evidence-table">${escapeHtml(text(post.table.title))}</a>` : index===3 ? `<a href="#interactive-tool">${escapeHtml(text(post.tool.title))}</a>` : ''}`).join('')}<a href="#identity-faq">${copy('常见问题','FAQ')}</a><a href="#deep-dive-1">${copy('研究依据与边界','Research and limitations')}</a><a href="#creator-next-step">${copy('确认账号之后','After verification')}</a><a href="#sources">${copy('资料来源','Sources')}</a></nav>`;
++      const toc = post.identityUpgrade ? identityToc() : `<nav class="blog-toc" aria-label="${copy('文章目录', 'Article contents')}"><p>${copy('本文目录', 'IN THIS ARTICLE')}</p><a href="#answer">${copy('先给结论', 'The short answer')}</a>${post.sections.map(([heading], index) => `<a href="#section-${index + 1}">${escapeHtml(text(heading))}</a>`).join('')}${post.deepDive.map((section, index) => `<a href="#deep-dive-${index + 1}">${escapeHtml(text(section.heading))}</a>`).join('')}${post.table ? `<a href="#evidence-table">${escapeHtml(text(post.table.title))}</a>` : ''}${post.tool ? `<a href="#interactive-tool">${escapeHtml(text(post.tool.title))}</a>` : ''}<a href="#sources">${copy('资料来源与延伸阅读', 'Sources')}</a></nav>`;
++      main.innerHTML = `<article class="${post.readingStyle === 'v1.1' ? 'blog-reading-v11' : ''}"><div class="blog-article-hero"><a class="blog-back" href="${escapeHtml(listUrl())}">← ${copy('所有文章', 'All articles')}</a><p class="blog-kicker">QUICKKOL BLOG / ${topicName(post.topic)}</p><h1>${escapeHtml(text(post.title))}</h1><p class="blog-intro">${escapeHtml(text(post.summary))}</p><div class="blog-article-meta"><span><a href="${sitePath('/about/')}#daniel-craig" rel="author">Daniel Craig</a></span><time datetime="${post.date}">${date(post.date)}</time><span>${readTime(post)} ${copy('分钟阅读', 'min read')}</span></div></div><div class="blog-article-layout"><div class="blog-article-inner">${toc}<div class="blog-article-content"><img class="blog-article-cover" data-share-image="${escapeHtml(coverUrl(post))}" ${imageAttributes(coverFile(post), coverVariants(post), "(max-width: 900px) calc(100vw - 40px), 860px", 1280)} alt="${escapeHtml(text(post.coverAlt))}" width="640" height="360" />${post.coverCredit ? `<p class="blog-cover-credit">${escapeHtml(text(post.coverCredit))}</p>` : ''}<section class="blog-answer" id="answer"><p class="blog-answer-label">${copy('总结', 'THE SHORT ANSWER')}</p>${renderAnswer(post)}</section>${post.sections.map(([heading, body, citations = []], index) => `<section id="section-${index + 1}"><h2>${escapeHtml(text(heading))}</h2>${linkedParagraphs(post, body, citations)}${(post.figures || []).filter(figure => figure.afterSection === index + 1).map(figure => figure.kind === 'research-chart' ? renderResearchChart(figure, locale) : figure.kind === 'niche-denominator' ? renderGtaNicheExplorer(locale) : figure.kind === 'comparison-table' ? renderComparisonFigure(figure) : figure.kind === 'process-flow' ? renderProcessFigure(figure) : `<figure class="blog-inline-figure"><img ${imageAttributes(figure.files?.[locale] || figure.file, figure.variants?.[figure.files?.[locale] || figure.file], "(max-width: 900px) calc(100vw - 40px), 860px", 1280)} alt="${escapeHtml(text(figure.alt))}" loading="lazy" width="${figure.width || 1200}" height="${figure.heights?.[locale] || 540}" /><figcaption>${escapeHtml(text(figure.caption))}</figcaption></figure>`).join('')}</section>${renderIdentitySupplement(index)}`).join('')}${post.identityUpgrade ? renderIdentityFaq() : ''}${renderDeepDive()}${post.identityUpgrade ? '' : renderTable(post)}${post.identityUpgrade ? '' : renderTool(post.tool)}${post.identityUpgrade ? renderIdentityCta() : `<aside class="blog-product-note"><p class="blog-kicker">IN QUICKKOL</p><h2>${post.cta ? escapeHtml(text(post.cta.title)) : copy('把方法变成可执行的 Campaign', 'Turn the method into an executable campaign')}</h2><p>${post.cta ? escapeHtml(text(post.cta.body)) : copy('用 QuickKOL Agent 整理需求、发现达人、准备个性化外联，并把关键状态留在同一条工作流里。', 'Use QuickKOL Agent to structure requirements, discover creators, prepare personalized outreach and keep campaign decisions in one workflow.')}</p><a href="${escapeHtml(post.cta?.href || '/#agent-team')}">${post.cta ? escapeHtml(text(post.cta.label)) : copy('体验 QuickKOL Agent', 'Try QuickKOL Agent')} ${arrow}</a></aside>`}${sourceList}<div class="blog-related"><p class="blog-kicker">${copy('继续阅读', 'KEEP READING')}</p>${relatedPosts.map((item, index) => `<a href="${escapeHtml(postUrl(item))}"><span class="blog-list-index">${String(index + 1).padStart(2, '0')}</span><span>${escapeHtml(text(item.title))} ${arrow}</span></a>`).join('')}<a href="${sitePath(blogPagePath(1, post.topic))}"><span class="blog-list-index">${arrow}</span><span>${copy('浏览主题：', 'Explore topic: ')}${escapeHtml(topicName(post.topic))}</span></a></div></div></div></div></article>${post.identityUpgrade ? '' : cta()}`;
+       document.querySelectorAll('[data-blog-tool]').forEach(updateBlogTool);
++      if (post.identityUpgrade) bindIdentityArticle();
+     } else {
+       const guide = archive && availablePosts.find((item) => item.slug === archive.guide);
+       const heroTitle = archive ? escapeHtml(text(archive.label)) : 'THE QUICKKOL <span>BLOG.</span>';
+@@ -808,6 +833,7 @@ export async function mountBlog(initialLocale, prepared, preserveContent = false
+       if (activeFilters().length) renderResults();
+     }
+     metadata();
++    if (post?.identityUpgrade) bindIdentityArticle();
+   } else render();
+   applyTranslations();
+ }
+diff --git a/src/blog-instagram-identity-content.js b/src/blog-instagram-identity-content.js
+new file mode 100644
+index 0000000..7648deb
+--- /dev/null
++++ b/src/blog-instagram-identity-content.js
+@@ -0,0 +1,97 @@
++// A focused enhancement of the existing article, preserving its original anchors.
++const p = (zh, en) => [zh, en];
++const methods = [
++  {
++    id: 'previous-conversations',
++    title: p('检查之前的 Instagram 私信和对话记录', 'Check Previous Instagram Conversations'),
++    body: p('适用场景：你或品牌团队以前与创作者交流过，仍能访问自己的原有对话。打开 Instagram 收件箱，按已知姓名或对话内容寻找旧会话，打开会话中的当前主页，再与原合作项目、时间及已知作品交叉核对。只查看你有权访问的沟通，不要求对方交出私信记录。\n\n可获得的证据：原会话、合作内容与当前公开主页之间的线索。记录观察日期及必要的项目依据，不把整段私人聊天复制进核验表。局限性：对话可能已删除或不可访问，显示信息也可能变化；会话里的一张相似头像不能单独证明账号属于同一人。需要时通过原来可信的商务渠道再确认一次。', 'When to use it: your team has communicated with the creator before and still has access to its own conversation. Open the Instagram inbox, locate the original thread using a known name or conversation context, and inspect the profile currently reachable from it. Compare it with the earlier assignment, dates and known work. Review only communications you are entitled to access; do not request the creator’s private inbox.\n\nEvidence available: a traceable connection between an established conversation, a previous collaboration and a current profile. Record the observation date and the relevant business context rather than copying a private conversation into the worksheet. Limitations: threads may be deleted or unavailable, and displayed information can change. An avatar in a conversation is not independent identity evidence. Confirm through the established business route when the relationship remains uncertain.'),
++  },
++  {
++    id: 'tags-and-mentions',
++    title: p('查看历史照片标签和公开提及', 'Review Tagged Photos and Mentions'),
++    body: p('适用场景：品牌、摄影师或合作方曾公开发布与该创作者有关的内容。从自己保留的合作帖和可信合作方账号开始，打开原帖的可点击标签、公开提及及相关作品，查看它们目前指向哪个主页。记录原帖链接、发布日期与本次读取日期。\n\n可获得的证据：公开作品与候选账号之间可复查的关联。局限性：标签可能删除、修改或指向不同对象；文案中的纯文字旧用户名未必更新。粉丝页转载和未经作者控制的提及只能提供线索，不能单独确认身份。', 'When to use it: the brand, a photographer or a collaborator previously published work involving the creator. Begin with saved campaign posts and established collaborators. Open the original post, inspect clickable tags and mentions, and see which profile they currently lead to. Retain the post URL, publication date and your observation date.\n\nEvidence available: an inspectable relationship between public work and a candidate profile. Limitations: tags may be removed, edited or associated with a different person. Plain-text mentions of an old username may remain unchanged. Fan reposts and third-party mentions are discovery clues, not independent confirmation of ownership.'),
++  },
++  {
++    id: 'google-old-username',
++    title: p('在 Google 搜索旧用户名', 'Search the Old Username on Google'),
++    body: p('适用场景：已知旧用户名，但旧 Instagram 链接打不开。先搜索带引号的旧用户名，再尝试“旧用户名 + 已知创作者姓名”或 site:instagram.com "旧用户名"。优先打开创作者自己的官网、已知作品与可信合作页，记录页面真正链接到的当前账号，而非只抄搜索摘要。这里的查询是方法示例，不是本次实际找到了某位达人。\n\n可获得的证据：被搜索引擎收录的历史提及或跨站关联。Google 的 site: 搜索说明指出，结果不一定完整。旧摘要、陈旧链接及同名对象都可能误导；没有搜索结果不等于账号被删除，也不能证明对方没有改名。', 'When to use it: you know the old username but its Instagram URL no longer opens. Search the old handle in quotation marks, then combine it with the creator’s known name or try site:instagram.com "old_username". Open the creator’s own site, known work or an established collaboration page. Record the current profile actually linked by the page instead of copying a search snippet. These are example queries, not a claim that this article located a real creator.\n\nEvidence available: indexed historical mentions and cross-site relationships. Google’s site-search guidance explains that results are not necessarily exhaustive. Old snippets, stale links and namesakes can mislead. No result does not establish that the account was deleted or that a rename did not happen.'),
++    citations: ['identityGoogleSearch'],
++  },
++  {
++    id: 'history-and-saved-links',
++    title: p('检查浏览器历史记录和收藏链接', 'Check Browser History and Saved Links'),
++    body: p('适用场景：之前访问过对方主页或保存过作品。仅在自己的浏览器历史、书签、品牌已有研究表或获准使用的项目资料中搜索旧用户名。查看是否同时保存了创作者官网、视频作品或商务联系入口，再从这些来源重新走到当前 Instagram 账号。\n\n可获得的证据：你当时保存过的 URL、上下文和可能的时间线。局限性：浏览器记录不是 Instagram 官方改名档案，访问过某个 URL 也不能证明今天这个地址仍属于原作者。不要安装陌生“历史用户名恢复”扩展来读取整份浏览记录。', 'When to use it: you previously visited the profile or saved its work. Search your own browser history, bookmarks, existing brand research sheet or authorized project records for the old handle. Look for a creator website, a work sample or a business contact route saved alongside it, then follow those sources to a current Instagram profile.\n\nEvidence available: the original URL, research context and a possible timeline. Limitations: browser history is not Instagram’s official account-change archive. Visiting a URL earlier does not prove that the same address belongs to the same creator today. Do not install an unfamiliar username-recovery extension to read your entire browsing history.'),
++  },
++  {
++    id: 'mutuals-and-business-contacts',
++    title: p('通过共同关注者或已有商务联系人确认', 'Ask Mutual Followers or Existing Business Contacts'),
++    body: p('适用场景：品牌保留了以前验证过的邮箱、经纪人联系路线，或认识确实与创作者合作过的人。通过已有渠道发一条简短询问：“我们曾就某项目联系，能否确认目前公开使用的 Instagram 主页链接？”只索取完成本次身份关联所需的信息。\n\n可获得的证据：通过已建立渠道获得的明确确认及其范围。局限性：共同关注或朋友推荐本身不是证明；新出现的“经纪人”也需要核对。记录确认日期和渠道即可，不把邮箱、电话号码或私人通信正文填进本文工具。', 'When to use it: the brand retains a previously verified email route, an established representative or a contact who actually worked with the creator. Ask through that route: “We previously discussed this project; can you confirm your current public Instagram profile URL?” Request only the information needed for the identity relationship.\n\nEvidence available: explicit confirmation through an established channel, with a date and a defined scope. Limitations: shared followers or a recommendation alone are not proof, and a newly appearing representative also needs checking. Record the channel and confirmation date without putting email addresses, phone numbers or private correspondence into this tool.'),
++  },
++  {
++    id: 'display-name-public-clues',
++    title: p('根据显示名称及其他公开线索搜索', 'Search by Display Name and Other Public Clues'),
++    body: p('适用场景：旧用户名没有结果，但你记得对方的公开姓名、作品系列、语言或官网。把显示名称与一个已知作品主题组合搜索；逐一打开候选主页，检查其官网关联、近期公开作品与其他已建立的社交账号。把候选分开记录，不以粉丝数或排名决定谁是原作者。\n\n可获得的证据：可进一步核对的候选与内容线索。局限性：显示名称、昵称与头像都可重复，作品也可能被转载。相似内容只补充背景，必须继续寻找可追溯的公开关联或可信确认。若你没有旧账号记录、只是想从名字或内容找达人，应转到账号身份指南处理达人发现任务，而不是假定发生了改名。', 'When to use it: the old username returns nothing, but you remember a public name, content series, language or website. Combine the display name with a known work topic. Inspect candidates individually for website relationships, recent public work and links from other established social accounts. Keep separate candidate records; follower size and search position do not decide which one is the original creator.\n\nEvidence available: candidate profiles and content clues for further checking. Limitations: display names, nicknames and avatars can be duplicated, and work can be reposted. Similar content is supporting context; continue looking for a traceable public relationship or established confirmation. If you have no old-account record and simply want to find a creator from a name or content clue, use the account-identity guide for discovery instead of assuming a rename occurred.'),
++  },
++];
++
++export function upgradeInstagramUsernameArticle(original) {
++  const sections = original.sections.map(section => [...section]);
++  sections[5] = [sections[5][0], p(sections[5][1][0] + '\n\n账号关联确认后，报价评估仍是另一项工作：核对新的合作范围与实际提案，不让旧用户名或过去的费用代替本次商业条件。', sections[5][1][1] + '\n\nAfter confirming the account relationship, evaluate any new quote as a separate commercial question. Check the proposed scope and current offer rather than allowing the old handle or a previous fee to stand in for today’s terms.'), sections[5][2]];
++  sections[4] = [p('教学案例：Instagram 改名后怎样核验账号', 'Case Study: How to Verify an Instagram Account After a Username Change'), p('以下为完全虚构的教学案例（hypothetical example），不是 QuickKOL 客户案例或实际账号调查。一家品牌想重新联系曾合作的创作者，但原 Instagram Profile URL 已失效。研究员保留旧链接、合作项目及观察日期，找到三个候选，并分别建立记录。\n\n账号 A：创作者此前已知的官方网站链接到这个新主页，近期公开作品也与已知创作相符。研究员记录官网页面、当前链接和读取日期，并核对网站是否仍由创作者维护。状态可记为“已确认／有较强支持证据”，结论仅限于这些来源支持的新旧账号关系，不表示已经访问平台后台；存在链接过期或来源疑问时仍要确认。\n\n账号 B：头像和显示名称相似，但没有独立的身份关联证据。状态为“可能关联”，保留为单独候选，不合并历史作品、粉丝观察或联系记录。下一步是寻找作者控制的公开关联，或通过已有商务路线询问。\n\n账号 C：重新使用了旧用户名，却没有证据证明它属于原作者。状态为“未确认”；在核验助手中选“等待确认”，并注明“旧用户名重用、关系未证实”。若根本没有找到可信候选，也可将查找结果记为“未找到”。不要把复用地址当成原合同或合作历史的继承者。\n\n结论：不要仅凭用户名、头像或显示名称相同，就合并创作者历史。官网也可能陈旧；保留各候选的证据范围，必要时通过已有商务对话确认。', 'This is a hypothetical example, not a QuickKOL customer case or an investigation of real accounts. A brand wants to reconnect with a creator it previously commissioned, but the original Instagram profile URL no longer works. The researcher preserves the old URL, assignment context and observation date, then records three candidates separately.\n\nAccount A: the creator’s previously established official website links to the new profile, and recent public work matches the known portfolio. The researcher saves the website page, linked profile and observation date, and checks whether the site is still maintained by the creator. The relationship can be recorded as “Confirmed / Strong Supporting Evidence,” limited to what those sources support. This does not mean Instagram’s private records were accessed. A stale link or uncertain source still requires clarification.\n\nAccount B: the avatar and display name look similar, but no independent identity relationship is available. Record “Possible Relationship” and keep the candidate separate from previous work, follower observations and contact records. The next step is an owner-controlled cross-link or a question through an established business route.\n\nAccount C: the old username has been reused, with no evidence connecting its current user to the original creator. It is “Unconfirmed”; in the checker, choose “Awaiting Confirmation” and note that handle reuse has not established continuity. If no credible candidate has been located at all, record “Not Found” for the search. Do not attach past agreements or collaboration history to whoever now uses the address.\n\nDo not merge creator histories based only on matching usernames, avatars or display names. A website can also be stale. Keep the scope of each candidate’s evidence visible and seek confirmation through the existing business conversation where necessary.'), []];
++  // Preserve the useful original advice, but remove its repeated product pitch.
++  sections[6] = [sections[6][0], p('结果写成已确认、可能关联、未找到或等待确认，并注明来源、日期与下一步。身份连续性是由来源支持的人工判断，不是搜索结果自动给出的结论。\n\n结合账号身份指南、最少证据指南与粉丝查询指南，把新旧记录连接得清楚。不要把一次用户查找扩成没有必要的私人信息调查，也不要隐藏仍存在的不确定。', 'Use statuses such as confirmed, possible relationship, not found or awaiting confirmation. Include the source, date and next action. Identity continuity is a source-supported human judgment, not an automatic conclusion from a search result.\n\nUse the account-identity guide, minimum-evidence guide and follower-checker guide to connect old and new records clearly. Do not turn a routine lookup into an unnecessary private-information investigation or conceal uncertainty. A concise supported history helps the team contact the right creator and preserve the correct portfolio without assigning someone else’s history to an unrelated account.'), []];
++  const upgraded = {
++    ...original,
++    readingStyle: 'v1.1',
++    identityUpgrade: true,
++    updatedDate: '2026-12-03',
++    title: p('Instagram 改名后如何找回账号？旧用户名核验方法', 'How to Find an Instagram Account After a Username Change'),
++    summary: p('保留旧账号线索，用六种查找方法交叉核对公开证据，并在本地核验助手中记录候选与下一步。', 'Follow six practical lookup methods, compare public evidence and keep a structured verification record before updating creator files.'),
++    metaDescription: p('Instagram 用户改名后如何找到原账号？了解旧用户名查找方法、公开证据核验、身份记录管理，并使用互动工具整理核验结果。', 'Learn how to verify an Instagram account after a username change. Explore practical lookup methods, identity evidence and a free verification checklist.'),
++    answer: p('Instagram 用户可以更改用户名。查找改名后的账号，应先保留旧用户名、旧链接和来源，再通过创作者自己控制的公开渠道或已有可信商务联系核验当前主页。旧用户名未必仍指向原账号，也可能被其他账号重新使用；相同头像、显示名称或昵称都不能独立证明身份。先区分已确认、可能关联与未确认关系，等证据支持后再修订粉丝和联系记录。', 'Instagram users can change their username. To identify an account after a username change, preserve the old Instagram username, profile URL and source, then verify the current profile through public channels controlled by the creator or an established business contact. The old URL may stop pointing to the original account, and another account may reuse the old handle. Matching avatars, display names or nicknames alone do not prove identity. Separate confirmed, possible and unresolved relationships before correcting follower or contact records.'),
++    sections,
++    verificationMethods: methods,
++    table: {
++      accessible: true,
++      title: p('六种查找方法对比', 'Compare the Six Lookup Methods'),
++      note: p('这些方法用于寻找和复核线索，不提供成功率保证；身份确认取决于可追溯的关联证据。', 'These methods locate and review clues; they do not guarantee a match. Confirmation depends on traceable identity evidence.'),
++      headers: [p('查找方式', 'Method'), p('适用场景', 'When to Use It'), p('可获得的证据', 'Evidence Available'), p('局限性', 'Limitations')],
++      rows: [
++        [p('原有对话', 'Previous conversations'),p('保留了以前的交流', 'An earlier conversation remains available'),p('合作背景与当前主页的关联', 'Conversation context and a current profile'),p('记录可缺失；头像不是独立证据', 'Threads may be unavailable; an avatar is insufficient')],
++        [p('照片标签与提及', 'Tags and mentions'),p('有历史公开合作内容', 'Earlier public collaboration posts exist'),p('原帖、标签与候选主页', 'Original work, tags and candidate links'),p('标签可变；纯文字提及可能过期', 'Tags can change; text mentions may be stale')],
++        [p('Google 搜索', 'Google search'),p('记得旧用户名', 'The old handle is known'),p('收录的提及与跨站链接', 'Indexed mentions and cross-site links'),p('结果不完整；摘要不能确认身份', 'Incomplete results; snippets do not confirm identity')],
++        [p('历史记录与书签', 'History and bookmarks'),p('曾访问或收藏相关页面', 'Relevant pages were previously saved'),p('旧 URL、上下文与时间线', 'Saved URLs, context and a timeline'),p('不是平台历史；当前归属可能变化', 'Not platform history; current ownership can differ')],
++        [p('已有商务联系人', 'Established contacts'),p('有可信联系路线', 'A trusted contact route exists'),p('带日期的明确确认', 'Dated, explicit confirmation'),p('共同关注不等于证明', 'Shared followers alone are not proof')],
++        [p('显示名称与公开线索', 'Display name and public clues'),p('知道姓名、作品或官网', 'A name, work sample or website is known'),p('供进一步复核的候选', 'Candidates for further verification'),p('同名、头像与转载都可能误导', 'Namesakes, avatars and reposts can mislead')],
++      ],
++    },
++    tool: {kind: 'instagram-identity-checker', afterSection: 4, title: p('Instagram 账号身份核验助手', 'Instagram Account Identity Checker')},
++    faq: [
++      {question:p('可以通过 Instagram 旧用户名找到对方吗？','Can you find someone on Instagram using their old username?'),answer:p('有时可以。旧用户名可帮助查找已有对话、公开提及、收藏记录或搜索结果，但链接可能失效或被其他账号使用。找到候选后，仍要用创作者官网、已建立社交渠道或可信商务确认交叉核对。','Sometimes. An old username can lead to earlier conversations, public mentions, saved records or search results. The URL may be unavailable or reused by another account. Verify any candidate through the creator’s own website, an established social account or a trusted business confirmation.')},
++      {question:p('Instagram 是否公开提供历史用户名记录？','Does Instagram provide a public history of previous usernames?'),answer:p('不要把“关于此账号”当成任何人的完整旧用户名搜索库。Meta 的账号透明度说明介绍了这项功能的背景；可见字段及入口可能因账号和版本而不同，即使显示改名次数，也不等于提供旧名称清单。账号本人查看自己的历史与第三方查询是不同权限。确认关系仍应依靠可追溯来源。','Do not treat “About this account” as a public lookup database of everyone’s previous usernames. Meta’s account-transparency announcement explains the feature’s purpose; available fields and entry points can differ. A change count, where shown, is not a list of old handles. An owner reviewing their own history has different access from an outside researcher. Use traceable sources to establish continuity.'),citations:['identityTransparency']},
++      {question:p('可以通过 Google 搜索 Instagram 旧用户名吗？','Can Google find an Instagram account by its old username?'),answer:p('可以用旧用户名搜索被收录的公开页面，但不能保证找到。打开结果核对真实链接、内容与日期，不把摘要当成当前身份事实。Google 也说明 site: 结果不一定完整，因此没有结果不证明账号不存在。','You can search for indexed public pages mentioning the old handle, but a result is not guaranteed. Open the source and inspect the actual link, context and date instead of treating the snippet as current identity evidence. Google also notes that site: results are not exhaustive, so an empty result does not prove an account does not exist.'),citations:['identityGoogleSearch']},
++      {question:p('如果原来的 Instagram 主页链接失效怎么办？','What if the old Instagram profile URL no longer works?'),answer:p('保留原 URL 及来源，按本文六种方法寻找候选。链接失效本身不能区分改名、停用、删除或访问限制。证据不足时记为“未找到”或“等待确认”，不要随意用一个相似账号替换旧记录。','Preserve the old URL and its source, then follow the six methods to locate candidates. A failed link alone does not distinguish a rename from deactivation, deletion or an access restriction. Record “Not Found” or “Awaiting Confirmation” when evidence is insufficient rather than replacing the old record with a lookalike.')},
++      {question:p('品牌如何确认创作者是否更改了用户名？','How can brands verify whether a creator has changed their username?'),answer:p('将原合作记录与创作者控制的当前公开关联、近期作品及已有商务确认交叉核对，记录来源和观察日期。内容相似是辅助线索，头像与显示名称属于弱证据；确认后保留可逆的新旧标识关系，再修正相关名单、草稿和历史数据关联。','Cross-check the original collaboration record against current owner-controlled links, recent work and an established business confirmation. Save the sources and observation date. Similar content is supporting context; avatars and display names are weak evidence. Preserve a reversible old-to-new relationship before correcting shortlists, drafts and data associations.')},
++      {question:p('如果品牌联系错了 Instagram 账号应该怎么办？','What should a brand do if it contacts the wrong Instagram account?'),answer:p('停止继续发送或分享项目资料，简短说明误联系并撤回不必要的后续请求。将该候选与原作者分开，修正受影响的名单和邮件草稿；通过原有可信联系路线重新核对。误联系不代表对方冒充，不要根据一次查找错误公开指控。','Stop sending or sharing project material, explain the mistaken contact briefly and withdraw unnecessary follow-up requests. Separate the candidate from the original creator and correct affected lists and drafts. Recheck through the established contact route. A mistaken lookup does not establish impersonation and should not become a public accusation.')},
++    ],
++    deepDive: [{heading:p('研究依据、日期与边界','Research date, evidence and limitations'),body:p('原文发表于2026年10月23日，本次于2026年12月3日补充查找方法、人工核验工具与教学案例。Meta 关于账号透明度的说明用于解释功能目的；Google 搜索说明支持搜索结果不完整的限制。Instagram 界面及可见字段以你能访问的当前版本为准；不要把历史截图当成完整历史用户名查询或固定重用等待期的保证。所有案例均为虚构示例；工具只整理人工输入，不查询 Instagram。QuickKOL 功能按当日公开官网说明核对，不承诺每个账号都有同样数据。','Originally published October 23, 2026; methods, a manual verification tool and the teaching example were added December 3, 2026. Meta’s account-transparency announcement explains the feature’s purpose; Google’s search documentation supports the limitations of search results. Instagram menus and visible fields depend on the version and account you can access. Historical screenshots are not guarantees of a complete username-history lookup or a fixed reuse waiting period. All scenarios are hypothetical. The tool organizes manual input without querying Instagram. QuickKOL capabilities were checked against its public site; data availability can vary by account and platform.'),citations:[]}],
++    sources: [...original.sources,
++      {id:'identityTransparency',terms:p('账号透明度说明','account-transparency announcement'),label:p('Meta：账号透明度功能说明','Meta: Making Pages and Accounts More Transparent'),url:'https://about.fb.com/news/2020/04/page-and-account-transparency/'},
++      {id:'identityGoogleSearch',terms:p('Google 的 site: 搜索说明','Google’s site-search guidance'),label:p('Google：site: 搜索运算符及其限制','Google: Site search operator and limitations'),url:'https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site'},
++    ],
++    cta: {
++      title:p('确认账号之后，如何进一步寻找和评估创作者？', "You've Verified the Account. What's Next?"),
++      body:p('找到正确的 Instagram 账号只是第一步。如果你正在为品牌 Campaign 寻找合作达人，还需要发现相似创作者、了解内容表现、评估可用受众信息，并整理潜在合作名单。QuickKOL 帮助品牌和营销团队衔接达人发现、数据分析与个性化外联。', 'Finding the correct Instagram account is only the first step. If you are researching creators for a campaign, you may also need to discover similar influencers, understand their content, evaluate available audience insights and organize potential collaborators. QuickKOL helps brands and marketing teams connect creator discovery, analytics and personalized outreach.'),
++      points:[p('根据相关条件发现创作者','Discover creators using relevant search criteria'),p('寻找相似达人','Explore similar creators'),p('查看可用的达人内容与受众信息','Review available content and audience information'),p('整理潜在合作对象','Organize potential collaborators'),p('准备个性化商务外联','Prepare personalized outreach')],
++      limitation:p('可用数据因平台与账号而异。QuickKOL 不会替本文工具自动查询历史用户名或确认改名前后的身份连续性。', 'Available data varies by platform and account. QuickKOL does not turn this worksheet into an automatic username-history lookup or verification of identity continuity.'),
++      label:p('立即体验 QuickKOL','Explore QuickKOL'),href:'https://app.quickkol.com/',
++    },
++  };
++  // Reuse the existing long-form content fields so automatic reading time and
++  // full-text search include every added method and answer without build changes.
++  upgraded.deepDive.push(...upgraded.verificationMethods.map(method => ({heading:method.title,body:method.body,citations:method.citations || [],identityPart:'method',identityKey:method.id})));
++  upgraded.deepDive.push(...upgraded.faq.map((item,index) => ({heading:item.question,body:item.answer,citations:item.citations || [],identityPart:'faq',identityKey:'identity-faq-'+(index+1)})));
++  delete upgraded.verificationMethods;
++  delete upgraded.faq;
++  return upgraded;
++}
+diff --git a/src/blog-instagram-identity-checker.js b/src/blog-instagram-identity-checker.js
+new file mode 100644
+index 0000000..ad8ea7e
+--- /dev/null
++++ b/src/blog-instagram-identity-checker.js
+@@ -0,0 +1,178 @@
++// Local evidence worksheet. No network, API, account access or persistence.
++export const identityEvidence = [
++  {key:'website',label:['创作者的官方网站链接到新主页。', "The creator's official website links to the new profile."],direct:true},
++  {key:'social',label:['另一个已建立身份的社交账号链接到新主页。','Another established social account links to the new profile.'],direct:true},
++  {key:'confirmation',label:['创作者或已核实的代表确认了账号。','The creator or representative confirmed the account.'],direct:true},
++  {key:'content',label:['近期公开内容与已知创作者的作品相符。', "Recent public content matches the known creator's work."],direct:false},
++  {key:'business',label:['已有商务沟通支持这项身份关联。','Existing business communication supports the relationship.'],direct:true},
++  {key:'similarity',label:['仅头像或显示名称看起来相似（弱证据）。','Only the profile image or display name appears similar (weak evidence).'],direct:false},
++];
++export const identityStatuses = [
++  {key:'confirmed',label:['已确认','Confirmed'],next:['复核并更新相关创作者记录，保留证据来源和修订历史。','Review and update related creator records, retaining the evidence source and correction history.']},
++  {key:'possible',label:['可能关联','Possible Relationship'],next:['保持新旧记录分离，取得更强证据后再决定是否关联。','Keep the old and new records separate until stronger evidence is available.']},
++  {key:'not-found',label:['未找到','Not Found'],next:['保留旧记录，注明下一次搜索条件或需要补充的公开线索。','Preserve the old record and document the next search condition or missing public clue.']},
++  {key:'awaiting-confirmation',label:['等待确认','Awaiting Confirmation'],next:['通过已经建立的公开商务联系路线，请求确认当前账号。','Use an established public business contact route to request confirmation.']},
++];
++const escape = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
++const pick = locale => pair => pair[locale === 'zh-CN' ? 0 : 1];
++const clean = value => String(value ?? '').trim();
++const validUsername = value => /^(?!\.)(?!.*\.\.)(?!.*\.$)[a-z0-9._]{1,30}$/i.test(value);
++export function normalizeIdentityUsername(value) {
++  return clean(value).replace(/^@/, '').toLowerCase();
++}
++export function normalizeIdentityProfile(value) {
++  const url = new URL(clean(value));
++  const parts = url.pathname.split('/').filter(Boolean);
++  const reserved = ['p','reel','reels','tv','stories','explore','accounts','direct','about','legal','privacy','terms','web'];
++  if (url.protocol !== 'https:' || !['instagram.com','www.instagram.com'].includes(url.hostname) || url.port || url.username || url.password || url.search || url.hash || parts.length !== 1 || !validUsername(parts[0]) || reserved.includes(parts[0].toLowerCase())) throw new Error('profile');
++  return 'https://www.instagram.com/' + parts[0].toLowerCase() + '/';
++}
++function validDate(value) {
++  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
++  const date = new Date(value + 'T00:00:00Z');
++  return Number.isFinite(date.getTime()) && date.toISOString().slice(0,10) === value;
++}
++function normalizeDate(value) {
++  return /^\d{8}$/.test(value) ? value.slice(0,4)+'-'+value.slice(4,6)+'-'+value.slice(6,8) : value;
++}
++export function validateIdentityInput(input) {
++  const data = Object.fromEntries(['oldUsername','oldUrl','observationDate','newUsername','newUrl','discoveryDate','evidenceSources','notes'].map(key => [key,clean(input[key])]));
++  data.oldUsername = normalizeIdentityUsername(data.oldUsername);
++  data.newUsername = normalizeIdentityUsername(data.newUsername);
++  data.status = clean(input.status);
++  data.evidence = identityEvidence.filter(item => Array.isArray(input.evidence) && input.evidence.includes(item.key)).map(item => item.key);
++  const errors = {};
++  if (!validUsername(data.oldUsername)) errors.oldUsername = 'username';
++  if (data.newUsername && !validUsername(data.newUsername)) errors.newUsername = 'username';
++  if (!identityStatuses.some(item => item.key === data.status)) errors.status = 'status';
++  if (['confirmed','possible'].includes(data.status)) {
++    if (!data.newUsername) errors.newUsername = 'candidate';
++    if (!data.newUrl) errors.newUrl = 'candidate';
++  }
++  for (const [urlKey,userKey] of [['oldUrl','oldUsername'],['newUrl','newUsername']]) {
++    if (!data[urlKey]) continue;
++    try {
++      data[urlKey] = normalizeIdentityProfile(data[urlKey]);
++      if (!data[userKey]) errors[userKey] = 'username';
++      else if (new URL(data[urlKey]).pathname.split('/')[1] !== data[userKey]) errors[urlKey] = 'mismatch';
++    } catch { errors[urlKey] = 'profile'; }
++  }
++  for (const key of ['observationDate','discoveryDate']) {
++    data[key]=normalizeDate(data[key]);
++    if (data[key] && !validDate(data[key])) errors[key] = 'date';
++  }
++  for (const key of ['evidenceSources','notes']) if (data[key].length > 2000) errors[key] = 'length';
++  if (data.status === 'confirmed') {
++    if (!identityEvidence.some(item => item.direct && data.evidence.includes(item.key))) errors.evidence = 'strong';
++    if (!data.evidenceSources) errors.evidenceSources = 'source';
++  }
++  return {data,errors};
++}
++export function createIdentityRecord(input) {
++  const {data,errors} = validateIdentityInput(input);
++  return {record:Object.keys(errors).length ? null : data, errors};
++}
++const recordFields = [
++  ['oldUsername',['旧用户名','Old Username']],['oldUrl',['旧主页链接','Old Profile URL']],
++  ['newUsername',['新用户名','New Username']],['newUrl',['新主页链接','New Profile URL']],
++  ['observationDate',['原始观察日期','Observation Date']],['discoveryDate',['发现日期','Discovery Date']],
++  ['evidence',['支持证据','Supporting Evidence']],['evidenceSources',['证据来源与观察日期','Evidence Sources and Dates']],
++  ['status',['核验状态（由你选择）','Verification Status (selected by you)']],['notes',['补充备注','Additional Notes']],
++  ['next',['建议的下一步','Recommended Next Action']],
++];
++function recordValues(record,locale) {
++  const t=pick(locale), missing=t(['未记录','Not recorded']);
++  return recordFields.map(([key,label]) => {
++    let value=record[key];
++    if (key==='status') value=t(identityStatuses.find(item=>item.key===record.status).label);
++    if (key==='next') value=t(identityStatuses.find(item=>item.key===record.status).next);
++    if (key==='evidence') value=identityEvidence.filter(item=>record.evidence.includes(item.key)).map(item=>t(item.label)).join('\n');
++    if ((key==='oldUsername'||key==='newUsername')&&value) value='@'+value;
++    return [t(label),value||missing];
++  });
++}
++export function identityRecordText(record,locale) {
++  const t=pick(locale);
++  return t(['Instagram 账号身份核验记录','Instagram Account Identity Verification Record'])+'\n\n'+recordValues(record,locale).map(([key,value])=>key+': '+value).join('\n\n')+'\n\n'+t(['这是人工整理的证据记录，不是 Instagram 或 QuickKOL 的自动核验结果。','This is a manually prepared evidence record, not an automatic verification by Instagram or QuickKOL.']);
++}
++const eventNames=new Set(['identity_checker_started','identity_checker_completed','identity_record_copied','quickkol_cta_clicked']);
++export function trackIdentityEvent(target,name,context={}) {
++  if (!eventNames.has(name)||typeof target.gtag!=='function') return;
++  const parameters={article_language:context.locale==='zh-CN'?'zh-CN':'en',tool_name:'instagram_account_identity_checker'};
++  if (identityStatuses.some(item=>item.key===context.status)) parameters.verification_status=context.status;
++  if (name==='quickkol_cta_clicked') parameters.cta_location='verified_account_next_step';
++  // Construct an allowlist; never spread form data or free text into analytics.
++  try {target.gtag('event',name,parameters);} catch { /* Analytics must not block the worksheet. */ }
++}
++export function renderIdentityChecker(locale) {
++  const t=pick(locale),c=(zh,en)=>t([zh,en]);
++  const field=(key,label,type='text',optional=false)=>{
++    const date=type==='date';
++    const attributes=date?'maxlength="10" inputmode="numeric" placeholder="'+c('年-月-日','YYYY-MM-DD')+'"':type==='text'?'maxlength="31" spellcheck="false"':'';
++    const help=date?'<small id="identity-'+key+'-format">'+c('例如：2026-12-03；也可输入8位数字。','Example: 2026-12-03. Eight digits (20261203) also work.')+'</small>':'';
++    return '<label class="identity-field" for="identity-'+key+'"><span>'+escape(t(label))+(optional?' <small>'+c('选填','optional')+'</small>':'')+'</span><input id="identity-'+key+'" name="'+key+'" type="'+(date?'text':type)+'" autocomplete="off" '+attributes+' aria-describedby="'+(date?'identity-'+key+'-format ':'')+'identity-'+key+'-error" />'+help+'<small id="identity-'+key+'-error" data-identity-error="'+key+'"></small></label>';
++  };
++  const textarea=(key,label,help)=>'<label class="identity-field" for="identity-'+key+'"><span>'+escape(t(label))+'</span><textarea id="identity-'+key+'" name="'+key+'" rows="3" maxlength="2000" aria-describedby="identity-'+key+'-help identity-'+key+'-error"></textarea><small id="identity-'+key+'-help">'+escape(t(help))+'</small><small id="identity-'+key+'-error" data-identity-error="'+key+'"></small></label>';
++  return '<section class="blog-tool identity-checker" id="interactive-tool" data-identity-checker aria-labelledby="identity-checker-title"><div class="blog-tool-heading"><p class="blog-kicker">'+c('本地证据记录','LOCAL EVIDENCE WORKSHEET')+'</p><h2 id="identity-checker-title">'+c('Instagram 账号身份核验助手','Instagram Account Identity Checker')+'</h2><p>'+c('本工具仅用于整理公开证据，不会访问 Instagram 账号历史记录，也不会自动验证账号归属。','This tool helps organize publicly available evidence. It does not access Instagram account history or automatically verify account ownership.')+'</p></div><p class="identity-privacy">'+c('无需 Instagram 登录或密码。输入只在本页内存处理，刷新即清除；不自动保存，不上传。请勿填写私人通信、密码或联系方式。','No Instagram login or password is needed. Inputs stay in this page’s memory, are not uploaded or automatically saved, and clear on refresh. Do not enter passwords, private correspondence or contact details.')+'</p><div role="form" aria-label="'+c('账号身份核验表','Account identity verification form')+'"><fieldset><legend>'+c('1 · 原账号信息','1 · Original Account Information')+'</legend><div class="identity-fields">'+field('oldUsername',['旧 Instagram 用户名','Previous Instagram Username'])+field('oldUrl',['旧主页链接','Previous Profile URL'],'url',true)+field('observationDate',['原始观察日期','Original Observation Date'],'date',true)+'</div></fieldset><fieldset><legend>'+c('2 · 新账号线索','2 · New Account Information')+'</legend><div class="identity-fields">'+field('newUsername',['新 Instagram 用户名','New Instagram Username'],'text',true)+field('newUrl',['新主页链接','New Profile URL'],'url',true)+field('discoveryDate',['发现日期','Discovery Date'],'date',true)+'</div><p class="identity-help">'+c('记录“已确认”或“可能关联”时，必须填写新用户名和对应主页 HTTPS 链接。未找到或等待确认时可留空。链接仅接受 instagram.com 或 www.instagram.com 的单个账号主页，不含查询参数。','A new username and its matching HTTPS profile URL are required for Confirmed or Possible Relationship. Leave them blank for Not Found or Awaiting Confirmation when no candidate is available. Use a single-profile URL on instagram.com or www.instagram.com without query parameters.')+'</p></fieldset><fieldset><legend>'+c('3 · 支持证据（可多选）','3 · Evidence Checklist (select all that apply)')+'</legend><div class="identity-evidence">'+identityEvidence.map(item=>'<label><input type="checkbox" name="evidence" value="'+item.key+'" /><span>'+escape(t(item.label))+'</span></label>').join('')+'</div><p class="identity-help">'+c('头像、显示名称相似属于弱证据，不能单独确认；内容相似也只是补充线索。“已确认”需要至少一项直接关联或可信确认，并记录来源。选择证据不代表工具验证了它。','Avatar or display-name similarity is weak evidence and cannot confirm identity on its own. Similar content is supplementary. Confirmed requires a direct relationship or established confirmation plus a source record. Selecting evidence does not mean the tool has verified it.')+'</p><p data-identity-error="evidence" id="identity-evidence-error"></p>'+textarea('evidenceSources',['证据来源与观察日期','Evidence Sources and Observation Dates'],['填写公开来源链接及日期，或仅写已有商务确认的渠道与日期；不填写私人通信原文。','Record public source URLs and observation dates, or only the channel and date of an established confirmation; do not paste private correspondence.'])+'</fieldset><fieldset><legend>'+c('4 · 人工核验状态','4 · Verification Status')+'</legend><label class="identity-field" for="identity-status"><span>'+c('根据你实际核对的证据选择','Choose based on the evidence you reviewed')+'</span><select id="identity-status" name="status" aria-describedby="identity-status-error">'+identityStatuses.map(item=>'<option value="'+item.key+'"'+(item.key==='awaiting-confirmation'?' selected':'')+'>'+escape(t(item.label))+'</option>').join('')+'</select><small id="identity-status-error" data-identity-error="status"></small></label>'+textarea('notes',['补充备注（选填）','Additional Notes (optional)'],['记录疑点、来源限制或下一次复查条件。','Record open questions, source limitations or the condition for a later review.'])+'</fieldset><p class="identity-error-summary" data-identity-errors role="alert" tabindex="-1" hidden></p><div class="identity-actions"><button type="button" class="button button-primary" data-identity-action="generate">'+c('生成核验记录','Generate Verification Record')+'</button><button type="button" class="identity-secondary" data-identity-action="reset">'+c('重置表单','Reset Form')+'</button></div></div><p data-identity-message role="status" aria-live="polite"></p><section id="identity-record" class="identity-record" aria-labelledby="identity-record-title" hidden><h3 id="identity-record-title" tabindex="-1">'+c('本次人工核验记录','Your Manual Verification Record')+'</h3><p>'+c('状态由你选择，工具未查询平台或验证这些证据。分享、复制、下载和打印由你主动执行。','You selected this status; the tool has not queried Instagram or validated the evidence. Copying, downloading, printing or sharing a record is your choice.')+'</p><dl data-identity-record></dl><div class="identity-actions identity-export"><button type="button" class="identity-secondary" data-identity-action="copy">'+c('复制记录','Copy Record')+'</button><button type="button" class="identity-secondary" data-identity-action="download">'+c('下载文本','Download .txt')+'</button><button type="button" class="identity-secondary" data-identity-action="print">'+c('打印记录','Print Record')+'</button></div><label class="identity-field" data-identity-copy-fallback hidden><span>'+c('复制受限，请选中以下文字手动复制','Clipboard unavailable: select this text and copy manually')+'</span><textarea readonly aria-label="'+c('待复制的核验记录','Verification record for manual copying')+'" rows="8"></textarea></label></section></section>';
++}
++const errorCopy={
++  username:['请填写1–30位有效用户名，可用英文字母、数字、下划线和句点；不要粘贴整段链接。','Enter a valid 1–30 character handle using letters, numbers, underscores or periods; do not paste a full URL.'],
++  candidate:['此状态需要新用户名和对应主页链接。','This status requires a new username and matching profile URL.'],
++  profile:['请填写不含参数的 HTTPS Instagram 账号主页，不能是帖子、短链或其他网站。','Use a single-profile HTTPS Instagram URL without parameters, not a post, short link or another website.'],
++  mismatch:['主页链接中的用户名必须与对应用户名字段一致。','The username in the profile URL must match its username field.'],
++  date:['请填写有效日期，如2026-12-03或20261203。','Enter a valid date, such as 2026-12-03 or 20261203.'],length:['请控制在2000个字符以内。','Use no more than 2,000 characters.'],
++  status:['请选择有效核验状态。','Choose a valid verification status.'],
++  strong:['仅相似头像、名称或内容不足以记为已确认。请补充直接关联证据，或改选可能关联／等待确认。','Similarity in an avatar, name or content is insufficient for Confirmed. Add a direct identity relationship, or choose Possible Relationship / Awaiting Confirmation.'],
++  source:['记录已确认状态前，请填写可追溯的来源及观察日期。','Before recording Confirmed, document the traceable source and observation date.'],
++};
++export function initIdentityChecker(container,locale='en') {
++  const root=container.querySelector('[data-identity-checker]');
++  if (!root) return;
++  const t=pick(locale),c=(zh,en)=>t([zh,en]),win=root.ownerDocument.defaultView;
++  const message=root.querySelector('[data-identity-message]'),summary=root.querySelector('[data-identity-errors]'),output=root.querySelector('#identity-record'),fallback=root.querySelector('[data-identity-copy-fallback]');
++  let record=null, started=false;
++  const read=()=>Object.fromEntries([...root.querySelectorAll('input:not([type="checkbox"]),textarea:not([readonly]),select')].map(input=>[input.name,input.value]).concat([['evidence',[...root.querySelectorAll('input[name="evidence"]:checked')].map(input=>input.value)]]));
++  function clearErrors() {
++    root.querySelectorAll('[data-identity-error]').forEach(el=>el.textContent='');
++    root.querySelectorAll('[aria-invalid]').forEach(el=>el.removeAttribute('aria-invalid'));
++    summary.hidden=true;summary.textContent='';
++  }
++  root.addEventListener('input',event=>{
++    if (!event.target.matches('input,textarea:not([readonly]),select')) return;
++    if (!started) {started=true;trackIdentityEvent(win,'identity_checker_started',{locale});}
++    if (record) {record=null;output.hidden=true;message.textContent=c('输入已改变，请重新生成记录。','Inputs changed. Generate a new record.');}
++    clearErrors();
++  });
++  root.addEventListener('click',async event=>{
++    const action=event.target.closest('[data-identity-action]')?.dataset.identityAction;
++    if (!action) return;
++    if (action==='reset') {
++      root.querySelectorAll('input,textarea').forEach(el=>{if(el.type==='checkbox')el.checked=false;else el.value='';});
++      root.querySelector('select').value='awaiting-confirmation';record=null;output.hidden=true;root.querySelector('[data-identity-record]').replaceChildren();fallback.hidden=true;clearErrors();message.textContent=c('表单和核验记录已清空。','Form and verification record cleared.');root.querySelector('[name="oldUsername"]').focus();return;
++    }
++    if (action==='generate') {
++      clearErrors();const result=createIdentityRecord(read());
++      if (!result.record) {
++        record=null;output.hidden=true;
++        for (const [field,code] of Object.entries(result.errors)) {
++          root.querySelector('[data-identity-error="'+field+'"]').textContent=t(errorCopy[code]);
++          root.querySelector('[name="'+field+'"]')?.setAttribute('aria-invalid','true');
++        }
++        summary.hidden=false;summary.textContent=c('请先修正标出的字段。相似性不能替代身份关联证据。','Correct the highlighted fields. Similarity does not replace identity evidence.');summary.focus();return;
++      }
++      record=result.record;fallback.hidden=true;
++      root.querySelector('[data-identity-record]').innerHTML=recordValues(record,locale).map(([key,value])=>'<div><dt>'+escape(key)+'</dt><dd>'+escape(value)+'</dd></div>').join('');
++      output.hidden=false;output.querySelector('h3').focus();message.textContent=c('人工核验记录已生成，未查询或验证平台数据。','Manual record generated; no platform data was queried or verified.');trackIdentityEvent(win,'identity_checker_completed',{locale,status:record.status});return;
++    }
++    if (!record) return;
++    if (action==='copy') {
++      try {await win.navigator.clipboard.writeText(identityRecordText(record,locale));message.textContent=c('记录已复制。','Record copied.');trackIdentityEvent(win,'identity_record_copied',{locale,status:record.status});}
++      catch {fallback.hidden=false;const textarea=fallback.querySelector('textarea');textarea.value=identityRecordText(record,locale);textarea.focus();textarea.select();message.textContent=c('浏览器限制自动复制，请手动复制选中的文字。','Clipboard access is restricted. Copy the selected text manually.');}
++    }
++    if (action==='download') {
++      const url=win.URL.createObjectURL(new win.Blob([identityRecordText(record,locale)],{type:'text/plain;charset=utf-8'}));
++      const link=root.ownerDocument.createElement('a');link.href=url;link.download='instagram-identity-record-'+(locale==='zh-CN'?'zh':'en')+'.txt';link.click();win.setTimeout(()=>win.URL.revokeObjectURL(url),1000);
++    }
++    if (action==='print') win.print();
++  });
++}
+diff --git a/src/blog-instagram-identity.css b/src/blog-instagram-identity.css
+new file mode 100644
+index 0000000..e3c6a8b
+--- /dev/null
++++ b/src/blog-instagram-identity.css
+@@ -0,0 +1,103 @@
++/* Only the two localized username-lookup routes opt into these additions. */
++body[data-identity-article] #main,
++body[data-identity-article] .blog-article-hero,
++body[data-identity-article] .blog-article-layout { background:#fff; color:#20211f; }
++body[data-identity-article] .blog-article-content,
++body[data-identity-article] .blog-article-hero { font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
++body[data-identity-article] .blog-article-hero h1 { color:#20211f; font-size:clamp(35px,4.2vw,54px); line-height:1.15; text-wrap:balance; }
++body[data-identity-article] .blog-intro { color:#666963; font-size:20px; line-height:1.55; }
++body[data-identity-article] .blog-article-content h2 { color:#20211f; font-size:29px; line-height:1.35; margin:48px 0 19px; }
++body[data-identity-article] .blog-article-content h3 { color:#20211f; font-size:24px; line-height:1.4; margin:27px 0 10px; }
++body[data-identity-article] .blog-article-content section:not(.identity-next-step) p { color:#20211f; font-size:18px; line-height:1.78; }
++body[data-identity-article] .blog-article-content #answer p { font-size:21px; line-height:1.6; }
++body[data-identity-article] .blog-toc { align-self:start; }
++body[data-identity-article] .blog-toc a { margin-top:0; padding:6px 0 6px 12px; font-size:12px; line-height:1.45; color:#666963; }
++body[data-identity-article] .blog-toc a:hover { color:#2359dc; }
++body[data-identity-article] .blog-toc > p { margin-bottom:12px; }
++body[data-identity-article] .blog-table-scroll { max-width:100%; overflow:auto; border:1px solid #d8dce3; border-radius:10px; }
++body[data-identity-article] .blog-table-scroll:focus-visible { outline:3px solid #2359dc; outline-offset:3px; }
++body[data-identity-article] .blog-table-scroll table { min-width:740px; }
++body[data-identity-article] .blog-table-scroll caption { text-align:left; padding:14px 16px; color:#666963; font-size:13px; line-height:1.6; }
++body[data-identity-article] .blog-table-scroll th,
++body[data-identity-article] .blog-table-scroll td { font-size:14px; line-height:1.65; color:#20211f; background:#fff; }
++body[data-identity-article] .blog-table-scroll thead th { background:#f3f5f8; }
++body[data-identity-article] .identity-checker { padding:28px; border-color:#c8d3e5; box-shadow:none; background:#f8fafc; color:#20211f; }
++body[data-identity-article] .identity-checker .blog-tool-heading h2 { margin-top:8px; text-wrap:balance; }
++body[data-identity-article] .identity-checker .blog-tool-heading > p:last-child { font-size:15px!important; line-height:1.7!important; color:#454e5e!important; }
++body[data-identity-article] .identity-checker .identity-privacy { border-left:3px solid #2359dc; padding:10px 14px; background:#eef3fc; font-size:14px; line-height:1.7; }
++body[data-identity-article] .identity-checker fieldset { min-width:0; margin:26px 0 0; padding:22px 0 0; border:0; border-top:1px solid #d6dde8; }
++body[data-identity-article] .identity-checker legend { max-width:100%; padding:0 10px 0 0; color:#20211f; font-size:17px; font-weight:700; line-height:1.6; }
++body[data-identity-article] .identity-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
++body[data-identity-article] .identity-field { min-width:0; display:grid; gap:8px; color:#20211f; font-size:14px; font-weight:600; }
++body[data-identity-article] .identity-field > span small { color:#697281; font-weight:400; }
++body[data-identity-article] .identity-field input,
++body[data-identity-article] .identity-field textarea,
++body[data-identity-article] .identity-field select { box-sizing:border-box; min-width:0; width:100%; min-height:46px; border:1px solid #9eaaba; border-radius:8px; background:#fff; padding:10px 12px; font:inherit; font-weight:400; color:#20211f; }
++body[data-identity-article] .identity-field textarea { resize:vertical; line-height:1.65; }
++body[data-identity-article] .identity-field input:focus-visible,
++body[data-identity-article] .identity-field textarea:focus-visible,
++body[data-identity-article] .identity-field select:focus-visible,
++body[data-identity-article] .identity-actions button:focus-visible,
++body[data-identity-article] .identity-evidence input:focus-visible { outline:3px solid #2359dc; outline-offset:3px; }
++body[data-identity-article] .identity-evidence { display:grid; gap:12px; margin-bottom:14px; }
++body[data-identity-article] .identity-evidence label { display:flex; align-items:flex-start; gap:10px; font-size:15px; line-height:1.6; cursor:pointer; }
++body[data-identity-article] .identity-evidence input { flex:0 0 18px; width:18px; height:18px; margin:4px 0 0; accent-color:#2359dc; }
++body[data-identity-article] .identity-checker .identity-help,
++body[data-identity-article] .identity-field small { font-size:13px; font-weight:400; line-height:1.6; color:#566174; }
++body[data-identity-article] .identity-checker .identity-help { margin-top:12px; }
++body[data-identity-article] .identity-checker [data-identity-error]:not(:empty),
++body[data-identity-article] .identity-checker [data-identity-errors] { color:#a01f30; font-size:14px; line-height:1.65; }
++body[data-identity-article] .identity-checker [aria-invalid=true] { border-color:#a01f30; }
++body[data-identity-article] .identity-error-summary { padding:12px; border:1px solid #bf5260; border-radius:8px; }
++body[data-identity-article] .identity-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
++body[data-identity-article] .identity-actions button { display:inline-flex; align-items:center; justify-content:center; min-height:46px; height:auto; padding:11px 16px; font-size:14px; white-space:normal; cursor:pointer; }
++body[data-identity-article] .identity-actions .button-primary { background:#2359dc; color:#fff; }
++body[data-identity-article] .identity-secondary { border:1px solid #a9b5c7; border-radius:8px; background:#fff; color:#20211f; font:inherit; }
++body[data-identity-article] .identity-checker [data-identity-message] { margin:12px 0 0; font-size:14px; color:#345878; }
++body[data-identity-article] .identity-record { padding:22px 0 0; border-top:2px solid #2359dc; margin-top:26px; }
++body[data-identity-article] .identity-record h3 { margin-top:0; }
++body[data-identity-article] .identity-record > p { font-size:14px!important; color:#566174!important; }
++body[data-identity-article] .identity-record dl { margin:0; }
++body[data-identity-article] .identity-record dl > div { padding:12px 0; border-bottom:1px solid #d6dde8; }
++body[data-identity-article] .identity-record dt { font-size:13px; font-weight:700; color:#566174; }
++body[data-identity-article] .identity-record dd { margin:6px 0 0; white-space:pre-wrap; overflow-wrap:anywhere; font-size:16px; line-height:1.7; }
++body[data-identity-article] .identity-checker [hidden] { display:none!important; }
++body[data-identity-article] .identity-next-step { background:#0d1729; color:#fff; }
++body[data-identity-article] .identity-next-step h2 { margin-top:10px; color:#fff; }
++body[data-identity-article] .blog-reading-v11 .blog-article-content .identity-next-step p,
++body[data-identity-article] .blog-reading-v11 .blog-article-content .identity-next-step li { color:#e0e6f0; font-size:16px; line-height:1.8; }
++body[data-identity-article] .blog-reading-v11 .blog-article-content .identity-next-step .blog-kicker { color:#a8c4ff; font-size:12px; }
++body[data-identity-article] .identity-next-step ul { padding-left:20px; }
++body[data-identity-article] .identity-next-step .button { background:#2359dc; color:#fff; }
++html[lang=zh-CN] body[data-identity-article] .blog-article-content section:not(.identity-next-step) p { line-height:1.9; }
++@media(max-width:760px) {
++  body[data-identity-article] .blog-article-hero h1 { font-size:36px; }
++  html[lang=zh-CN] body[data-identity-article] .blog-article-hero h1 { font-size:33px; line-height:1.3; }
++  body[data-identity-article] .blog-intro { font-size:17px; line-height:1.65; }
++  body[data-identity-article] .blog-article-content h2 { font-size:26px; margin-top:38px; }
++  body[data-identity-article] .blog-article-content h3 { font-size:22px; }
++  body[data-identity-article] .blog-article-content section:not(.identity-next-step) p { font-size:17px; line-height:1.8; }
++  body[data-identity-article] .blog-article-content #answer p { font-size:19px; }
++  body[data-identity-article] .identity-checker { padding:20px 16px; }
++  body[data-identity-article] .identity-fields { grid-template-columns:minmax(0,1fr); }
++  body[data-identity-article] .identity-actions { flex-direction:column; }
++  body[data-identity-article] .identity-actions button { width:100%; }
++  body[data-identity-article] .blog-table-scroll th,
++  body[data-identity-article] .blog-table-scroll td { font-size:13px; }
++}
++@media print {
++  body[data-identity-article]:has(#identity-record:not([hidden])) #app > :not(#main),
++  body[data-identity-article]:has(#identity-record:not([hidden])) article > :not(.blog-article-layout),
++  body[data-identity-article]:has(#identity-record:not([hidden])) .blog-article-inner > :not(.blog-article-content),
++  body[data-identity-article]:has(#identity-record:not([hidden])) .blog-article-content > :not(#interactive-tool),
++  body[data-identity-article]:has(#identity-record:not([hidden])) #interactive-tool > :not(#identity-record) { display:none!important; }
++  body[data-identity-article]:has(#identity-record:not([hidden])) #main,
++  body[data-identity-article]:has(#identity-record:not([hidden])) article,
++  body[data-identity-article]:has(#identity-record:not([hidden])) .blog-article-layout,
++  body[data-identity-article]:has(#identity-record:not([hidden])) .blog-article-inner,
++  body[data-identity-article]:has(#identity-record:not([hidden])) .blog-article-content,
++  body[data-identity-article]:has(#identity-record:not([hidden])) #interactive-tool,
++  body[data-identity-article]:has(#identity-record:not([hidden])) #identity-record { display:block; position:static; width:100%; max-width:none; min-height:0; border:0; box-shadow:none; margin:0; padding:0; color:#000; background:#fff; }
++  body[data-identity-article]:has(#identity-record:not([hidden])) #identity-record .identity-export,
++  body[data-identity-article]:has(#identity-record:not([hidden])) #identity-record [data-identity-copy-fallback] { display:none!important; }
++}
+diff --git a/tests/blog-instagram-identity.test.js b/tests/blog-instagram-identity.test.js
+new file mode 100644
+index 0000000..0d35550
+--- /dev/null
++++ b/tests/blog-instagram-identity.test.js
+@@ -0,0 +1,89 @@
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import { Window } from 'happy-dom';
++import { createIdentityRecord, normalizeIdentityProfile, identityRecordText, renderIdentityChecker, initIdentityChecker, trackIdentityEvent } from '../src/blog-instagram-identity-checker.js';
++import { semrushBatchFourPosts } from '../src/blog-semrush-b4-posts.js';
++
++const candidate = overrides => ({oldUsername:'@old.creator',oldUrl:'https://instagram.com/old.creator/',newUsername:'new.creator',newUrl:'https://www.instagram.com/new.creator/',observationDate:'2026-10-23',discoveryDate:'2026-12-03',evidence:['website','content'],evidenceSources:'https://creator.example/links — observed 2026-12-03',notes:'Official public cross-link; human review required.',status:'confirmed',...overrides});
++test('profile validation rejects off-platform, deceptive and non-profile URLs',()=>{
++  assert.equal(normalizeIdentityProfile('https://instagram.com/New.Creator/'),'https://www.instagram.com/new.creator/');
++  for (const url of ['http://instagram.com/name','https://instagram.com.evil.test/name','https://instagram.com@evil.test/name','https://evil.test@instagram.com/name','javascript:alert(1)','https://www.instagram.com/p/abc/','https://www.instagram.com/reel/abc/','https://instagram.com/name?redirect=evil','https://instagram.com/name#test','https://instagram.com/name//other','https://instagram.com/%6eame','https://instagram.com/name:443','https://instagram.com/.name']) assert.throws(()=>normalizeIdentityProfile(url),url);
++});
++test('confirmed requires traceable direct evidence and a complete candidate; no inferred status',()=>{
++  const result=createIdentityRecord(candidate());assert.ok(result.record);assert.equal(result.record.status,'confirmed');assert.equal(result.record.oldUsername,'old.creator');
++  for (const evidence of [[],['similarity'],['content'],['similarity','content']]) assert.ok(createIdentityRecord(candidate({evidence})).errors.evidence);
++  assert.ok(createIdentityRecord(candidate({evidenceSources:''})).errors.evidenceSources);
++  assert.ok(createIdentityRecord(candidate({newUsername:'',newUrl:''})).errors.newUrl);
++  const possible=createIdentityRecord(candidate({status:'possible',evidence:['similarity'],evidenceSources:''}));assert.ok(possible.record);assert.equal(possible.record.status,'possible');
++});
++test('unresolved statuses allow no candidate and preserve missing values, never fabricate a match',()=>{
++  for(const status of ['not-found','awaiting-confirmation']) {
++    const {record}=createIdentityRecord(candidate({status,newUsername:'',newUrl:'',evidence:[],evidenceSources:''}));assert.ok(record);assert.equal(record.newUsername,'');assert.equal(record.newUrl,'');
++    assert.match(identityRecordText(record,'en'),/Not recorded/);
++  }
++  assert.ok(createIdentityRecord(candidate({status:'safe'})).errors.status);
++});
++test('invalid usernames, mismatched URLs, impossible dates and excessive notes are rejected',()=>{
++  for(const oldUsername of ['', 'full name', 'x'.repeat(31),'https://instagram.com/name','a..b','a.','<script>']) assert.ok(createIdentityRecord(candidate({oldUsername})).errors.oldUsername);
++  assert.ok(createIdentityRecord(candidate({newUrl:'https://instagram.com/different/'})).errors.newUrl);
++  assert.ok(createIdentityRecord(candidate({oldUrl:'https://instagram.com/other/'})).errors.oldUrl);
++  assert.ok(createIdentityRecord(candidate({discoveryDate:'2026-02-30'})).errors.discoveryDate);
++  assert.ok(createIdentityRecord(candidate({notes:'x'.repeat(2001)})).errors.notes);
++});
++test('date controls follow article language instead of the browser-native date UI',async()=>{
++  for(const locale of ['en','zh-CN']){
++    const w=new Window();try{
++      w.document.body.innerHTML=renderIdentityChecker(locale);
++      for(const name of ['observationDate','discoveryDate']){
++        const input=w.document.querySelector('[name="'+name+'"]');
++        assert.equal(input.type,'text');assert.equal(input.placeholder,locale==='en'?'YYYY-MM-DD':'年-月-日');
++      }
++    }finally{await w.happyDOM.close();}
++  }
++  const {record}=createIdentityRecord(candidate({observationDate:'20240229',discoveryDate:'20261203'}));
++  assert.equal(record.observationDate,'2024-02-29');assert.equal(record.discoveryDate,'2026-12-03');
++  for(const date of ['20260229','2026-02-30','20261301','2026/12/03','abc'])assert.ok(createIdentityRecord(candidate({discoveryDate:date})).errors.discoveryDate);
++});
++test('analytics constructs a fixed allowlist and discards all free-text inputs',()=>{
++  const events=[];const target={gtag:(...args)=>events.push(args)};
++  trackIdentityEvent(target,'identity_checker_completed',{locale:'zh-CN',status:'confirmed',oldUsername:'secret',notes:'secret',url:'secret',cta_location:'secret'});
++  assert.deepEqual(events,[['event','identity_checker_completed',{article_language:'zh-CN',tool_name:'instagram_account_identity_checker',verification_status:'confirmed'}]]);
++  trackIdentityEvent(target,'quickkol_cta_clicked',{locale:'en',status:'secret'});
++  assert.deepEqual(events[1][2],{article_language:'en',tool_name:'instagram_account_identity_checker',cta_location:'verified_account_next_step'});
++  trackIdentityEvent(target,'unknown_event',{notes:'secret'});assert.equal(events.length,2);
++  assert.doesNotThrow(()=>trackIdentityEvent({},'identity_checker_started'));
++});
++for(const locale of ['en','zh-CN']) test('local worksheet generates, copies, invalidates and resets in '+locale,async()=>{
++  const w=new Window({url:'https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/'});
++  try {
++    w.document.body.innerHTML=renderIdentityChecker(locale);const copied=[],events=[];
++    Object.defineProperty(w.navigator,'clipboard',{value:{writeText:async value=>copied.push(value)},configurable:true});
++    w.gtag=(...args)=>events.push(args);w.fetch=()=>{throw new Error('Unexpected network request');};w.navigator.sendBeacon=()=>{throw new Error('Unexpected beacon');};
++    initIdentityChecker(w.document.body,locale);const root=w.document.querySelector('[data-identity-checker]');
++    const fill=(name,value)=>{const el=root.querySelector('[name="'+name+'"]');el.value=value;el.dispatchEvent(new w.Event('input',{bubbles:true}));};
++    const click=action=>root.querySelector('[data-identity-action="'+action+'"]').click();
++    for(const [name,value]of Object.entries(candidate())) if(name!=='evidence')fill(name,value);
++    root.querySelector('[value="website"]').checked=true;root.querySelector('[value="content"]').checked=true;
++    fill('notes','<img src=x onerror=alert(1)>');click('generate');
++    assert.equal(root.querySelector('#identity-record').hidden,false);assert.equal(root.querySelector('[data-identity-record] img'),null);assert.ok(root.querySelector('[data-identity-record]').textContent.includes('<img src=x onerror=alert(1)>'));
++    click('copy');await new Promise(resolve=>setTimeout(resolve,0));assert.equal(copied.length,1);assert.ok(copied[0].includes('@old.creator'));assert.ok(copied[0].includes('@new.creator'));
++    assert.equal(events.filter(e=>e[1]==='identity_checker_started').length,1);assert.equal(events.filter(e=>e[1]==='identity_record_copied').length,1);
++    assert.ok(events.every(e=>!JSON.stringify(e).includes('old.creator')&&!JSON.stringify(e).includes('<img')));
++    fill('newUsername','changed.creator');assert.equal(root.querySelector('#identity-record').hidden,true);
++    click('reset');assert.equal(root.querySelector('[name="oldUsername"]').value,'');assert.equal(root.querySelector('[name="status"]').value,'awaiting-confirmation');assert.equal(root.querySelectorAll('input:checked').length,0);assert.equal(root.querySelector('#identity-record').hidden,true);assert.equal(root.querySelector('[data-identity-record]').textContent,'');
++  } finally {await w.happyDOM.close();}
++});
++test('clipboard denial provides a manual-copy fallback without falsely reporting success',async()=>{
++  const w=new Window();try {
++    w.document.body.innerHTML=renderIdentityChecker('en');Object.defineProperty(w.navigator,'clipboard',{value:{writeText:async()=>{throw new Error('Denied');}}});const events=[];w.gtag=(...args)=>events.push(args);initIdentityChecker(w.document.body,'en');
++    for(const [key,value]of Object.entries(candidate())) {const el=w.document.querySelector('[name="'+key+'"]');if(el&&key!=='evidence')el.value=value;}
++    w.document.querySelector('[value="website"]').checked=true;w.document.querySelector('[data-identity-action="generate"]').click();w.document.querySelector('[data-identity-action="copy"]').click();await new Promise(resolve=>setTimeout(resolve,0));
++    assert.equal(w.document.querySelector('[data-identity-copy-fallback]').hidden,false);assert.match(w.document.querySelector('[data-identity-copy-fallback] textarea').value,/@old.creator/);assert.equal(events.filter(e=>e[1]==='identity_record_copied').length,0);
++  } finally {await w.happyDOM.close();}
++});
++test('the existing article retains identity, publication date and existing links',()=>{
++  const post=semrushBatchFourPosts.find(p=>p.slug==='lookup-instagram-user-renamed-account');
++  assert.equal(post.date,'2026-10-23');assert.equal(post.primaryKeyword,'lookup instagram user');assert.equal(post.cover,'semrush-b4-08.jpg');assert.equal(post.updatedDate,'2026-12-03');assert.equal(post.deepDive.filter(p=>p.identityPart==='method').length,6);assert.equal(post.deepDive.filter(p=>p.identityPart==='faq').length,6);
++  for(const slug of ['influencer-finder-tool-account-identity','instagram-follower-check-minimum-evidence-request','follower-checker-account-output-contract'])assert.ok(post.internalLinks.some(link=>link.url.includes(slug)));
++  assert.equal(post.cta.href,'https://app.quickkol.com/');assert.equal(post.tool.kind,'instagram-identity-checker');
++});

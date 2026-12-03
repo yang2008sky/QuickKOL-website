@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-03",
+  "status": "passed",
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "devices": [
+    "desktop 1440x1000",
+    "mobile 390x844"
+  ],
+  "screenshots": 28,
+  "checked": [
+    "article hero and original cover",
+    "localized six-method comparison",
+    "usable inputs and evidence checklist",
+    "human status record",
+    "balanced Chinese mobile tool title",
+    "CTA white text on dark background,all text and buttons contrast >=4.5",
+    "print record excludes form/actions;reset restores normal article printing"
+  ],
+  "actualBrowserPageErrors": 0,
+  "nonTargetRoutesChecked": 3,
+  "recordFixtures": "hypothetical QA data only",
+  "githubUploaded": false,
+  "dateLocalization": {
+    "browserLocale": "zh-CN",
+    "englishPlaceholder": "YYYY-MM-DD",
+    "chinesePlaceholder": "年-月-日",
+    "nativeDateInputs": 0,
+    "bothDateFieldsChecked": true,
+    "allFourCasesPassed": true
+  }
+}

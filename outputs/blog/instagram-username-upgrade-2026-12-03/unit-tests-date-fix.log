@@ -1,0 +1,25 @@
+✔ pooling weights denominators rather than averaging post rates (1.439083ms)
+✔ reference comparison separates percentage points and rate ratios (0.128875ms)
+✔ TikTok actions are divided by views, including confirmed zero actions (0.132625ms)
+✔ snapshot differences preserve increases, decreases and a zero base (2.553792ms)
+✔ missing, negative and non-count observations cannot become arithmetic inputs (0.402292ms)
+✔ interaction target arithmetic, upward rounding and zero actions (1.657833ms)
+✔ invalid counts and goals remain unavailable (0.356917ms)
+✔ profile validation rejects off-platform, deceptive and non-profile URLs (0.864ms)
+✔ confirmed requires traceable direct evidence and a complete candidate; no inferred status (5.882583ms)
+✔ unresolved statuses allow no candidate and preserve missing values, never fabricate a match (0.291208ms)
+✔ invalid usernames, mismatched URLs, impossible dates and excessive notes are rejected (0.2015ms)
+✔ date controls follow article language instead of the browser-native date UI (19.242334ms)
+✔ analytics constructs a fixed allowlist and discards all free-text inputs (0.768542ms)
+✔ local worksheet generates, copies, invalidates and resets in en (13.187083ms)
+✔ local worksheet generates, copies, invalidates and resets in zh-CN (9.212292ms)
+✔ clipboard denial provides a manual-copy fallback without falsely reporting success (7.2665ms)
+✔ the existing article retains identity, publication date and existing links (0.213583ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 467.981209
