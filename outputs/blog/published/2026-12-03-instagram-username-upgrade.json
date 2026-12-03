@@ -1,0 +1,21 @@
+{
+  "integrationDate": "2026-12-03",
+  "sourceBranch": "seo-blog",
+  "sourceCommit": "8b6adda0782c01693f4c56ceb390ccb1be309f44",
+  "newArticleCount": 0,
+  "updatedArticleCount": 1,
+  "totalArticleCount": 739,
+  "articles": [
+    {
+      "slug": "lookup-instagram-user-renamed-account",
+      "action": "update-existing",
+      "en": "https://www.quickkol.com/blog/lookup-instagram-user-renamed-account/",
+      "zh": "https://www.quickkol.com/zh/blog/lookup-instagram-user-renamed-account/",
+      "published": "2026-10-23",
+      "updated": "2026-12-03"
+    }
+  ],
+  "mainCommit": "664ca3c36a293006cd94193756f070c1c84648e0",
+  "status": "integrated-and-pushed-to-main",
+  "removedFiles": 27
+}
