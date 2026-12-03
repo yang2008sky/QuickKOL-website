@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03",
+  "input_keywords": 30,
+  "new_bilingual_articles": 16,
+  "existing_keyword_mappings": 14,
+  "educational_keywords": [
+    "tiktok follow bot",
+    "get followers free instagram",
+    "get followers for free instagram"
+  ],
+  "editorial_confirmation": "User confirmed retaining the existing uniform QuickKOL website CTA. Article copy and Skill were not changed for this upload.",
+  "scope": "outputs/blog/seo-creator-marketing-2026-12-03/",
+  "branch": "seo-blog",
+  "remote_base": "d4636c05380852c2c8ab4abf659a9b1cc747f69c",
+  "status": "Prepared for authorized GitHub handoff; not production publication",
+  "files_expected": {
+    "markdown": 32,
+    "covers": 16,
+    "inline_photos": 3
+  },
+  "registry_integration": "Owner registers decemberThirdPosts in the current src/blog-registry.js and copies finalJPEG resources; do not copy the legacy local preview integration."
+}

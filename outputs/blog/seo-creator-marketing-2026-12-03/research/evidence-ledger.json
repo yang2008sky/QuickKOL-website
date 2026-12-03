@@ -1,0 +1,1473 @@
+{
+  "checked_at": "2026-12-03",
+  "market": "Global English-language discovery; not a location-controlled Google ranking study",
+  "claims": [
+    {
+      "article_slug": "instagram-grid-creator-campaign-layout",
+      "source_id": "best",
+      "url": "https://about.fb.com/news/2024/10/best-practices-education-hub-creators-instagram/",
+      "source_label": [
+        "Meta：创作者最佳实践",
+        "Meta: creator Best Practices"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "把主页当作作品入口，而不是广告海报",
+            "Give the profile a useful editorial job"
+          ],
+          "matched_terms": [
+            "Meta 的创作者最佳实践说明",
+            "Meta’s creator Best Practices introduction"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "instagram-grid-creator-campaign-layout",
+      "source_id": "suite",
+      "url": "https://business-auth.facebook.com/business/learn/lessons/introduction-meta-business-suite",
+      "source_label": [
+        "Meta：Business Suite 课程",
+        "Meta: Business Suite course"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 6,
+          "heading": [
+            "发布顺序为内容服务",
+            "Let the publication order follow the content"
+          ],
+          "matched_terms": [
+            "官方工作区课程",
+            "official workspace course"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "meta-business-suite-creator-campaign-workspace",
+      "source_id": "start",
+      "url": "https://secure.facebook.com/business/tools/meta-business-suite/get-started",
+      "source_label": [
+        "Meta：Business Suite 入门",
+        "Meta: Business Suite getting started"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "先区分品牌工作区与达人合作关系",
+            "Separate the workspace from the partnership"
+          ],
+          "matched_terms": [
+            "Meta 官方入门页",
+            "Meta’s official getting-started page"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "meta-business-suite-creator-campaign-workspace",
+      "source_id": "course",
+      "url": "https://business-auth.facebook.com/business/learn/lessons/introduction-meta-business-suite",
+      "source_label": [
+        "Meta：Business Suite 课程",
+        "Meta: Business Suite course"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 2,
+          "heading": [
+            "把账号身份与责任人写清楚",
+            "Make the account and its owner unambiguous"
+          ],
+          "matched_terms": [
+            "官方工作区课程",
+            "official workspace course"
+          ]
+        },
+        {
+          "section": 3,
+          "heading": [
+            "按任务授予访问，而不是共享密码",
+            "Assign access for a task instead of sharing credentials"
+          ],
+          "matched_terms": [
+            "官方工作区课程",
+            "official workspace course"
+          ]
+        },
+        {
+          "section": 5,
+          "heading": [
+            "用日历检查发布依赖",
+            "Use the calendar to expose release dependencies"
+          ],
+          "matched_terms": [
+            "官方工作区课程",
+            "official workspace course"
+          ]
+        },
+        {
+          "section": 6,
+          "heading": [
+            "评论回应需要信息分工",
+            "Give responses an information owner"
+          ],
+          "matched_terms": [
+            "官方工作区课程",
+            "official workspace course"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "youtube-studio-analytics-creator-report-walkthrough",
+      "source_id": "intro",
+      "url": "https://support.google.com/youtube/answer/9002587?hl=en",
+      "source_label": [
+        "YouTube：Insights 入门",
+        "YouTube: getting started with Insights"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "先写下报告要回答的问题",
+            "Define the report before opening Studio"
+          ],
+          "matched_terms": [
+            "YouTube 数据入门说明",
+            "YouTube reporting introduction"
+          ]
+        },
+        {
+          "section": 2,
+          "heading": [
+            "在当前界面找到正确的作品",
+            "Locate the right video in the current interface"
+          ],
+          "matched_terms": [
+            "YouTube 数据入门说明",
+            "YouTube reporting introduction"
+          ]
+        },
+        {
+          "section": 4,
+          "heading": [
+            "分别解释发现与观看",
+            "Read discovery and viewing as different questions"
+          ],
+          "matched_terms": [
+            "YouTube 数据入门说明",
+            "YouTube reporting introduction"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "youtube-studio-analytics-creator-report-walkthrough",
+      "source_id": "advanced",
+      "url": "https://support.google.com/youtube/answer/9717005?hl=en",
+      "source_label": [
+        "YouTube：高级模式",
+        "YouTube: Advanced Mode"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 3,
+          "heading": [
+            "固定时间与筛选条件再读数",
+            "Fix dates and filters before interpreting numbers"
+          ],
+          "matched_terms": [
+            "高级报告说明",
+            "Advanced Mode documentation"
+          ]
+        },
+        {
+          "section": 5,
+          "heading": [
+            "用高级模式保留可复核视图",
+            "Use Advanced Mode for a reproducible view"
+          ],
+          "matched_terms": [
+            "高级报告说明",
+            "Advanced Mode documentation"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "youtube-studio-analytics-creator-report-walkthrough",
+      "source_id": "performance",
+      "url": "https://support.google.com/youtube/answer/141805?hl=en",
+      "source_label": [
+        "YouTube：观看表现常见问题",
+        "YouTube: performance FAQ"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 8,
+          "heading": [
+            "把报告结束在下一次拍摄决定",
+            "End with a specific production decision"
+          ],
+          "matched_terms": [
+            "YouTube 的观看表现说明",
+            "YouTube’s performance guidance"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "twitter-dm-creator-business-enquiry",
+      "source_id": "dm",
+      "url": "https://help.x.com/en/using-x/direct-messages",
+      "source_label": [
+        "X：发送私信",
+        "X: sending Direct Messages"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 2,
+          "heading": [
+            "按网页版步骤新建消息",
+            "Start a message through the web interface"
+          ],
+          "matched_terms": [
+            "X 官方私信操作说明",
+            "official X DM instructions"
+          ]
+        },
+        {
+          "section": 3,
+          "heading": [
+            "理解为什么消息可能发不出去",
+            "Understand why a message may be unavailable"
+          ],
+          "matched_terms": [
+            "X 官方私信操作说明",
+            "official X DM instructions"
+          ]
+        },
+        {
+          "section": 6,
+          "heading": [
+            "没有回复时保留正确状态",
+            "Keep the right status when there is no reply"
+          ],
+          "matched_terms": [
+            "X 官方私信操作说明",
+            "official X DM instructions"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "twitter-dm-creator-business-enquiry",
+      "source_id": "faq",
+      "url": "https://help.x.com/en/using-x/direct-message-faqs",
+      "source_label": [
+        "X：私信常见问题",
+        "X: DM FAQ"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 3,
+          "heading": [
+            "理解为什么消息可能发不出去",
+            "Understand why a message may be unavailable"
+          ],
+          "matched_terms": [
+            "X 私信常见问题",
+            "X DM FAQ"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "twitter-dm-creator-business-enquiry",
+      "source_id": "auto",
+      "url": "https://help.x.com/en/rules-and-policies/x-automation",
+      "source_label": [
+        "X：自动化规则",
+        "X: automation rules"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 8,
+          "heading": [
+            "把人工研究与批量自动私信分开",
+            "Keep researched contact separate from automated bulk DMs"
+          ],
+          "matched_terms": [
+            "X 自动化规则",
+            "X’s automation rules"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "youtube-strategy-creator-series-plan",
+      "source_id": "performance",
+      "url": "https://support.google.com/youtube/answer/141805?hl=en",
+      "source_label": [
+        "YouTube：观看表现常见问题",
+        "YouTube: performance FAQ"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "从观众的实际决定开始",
+            "Start with the viewer’s decision"
+          ],
+          "matched_terms": [
+            "YouTube 官方观看表现说明",
+            "YouTube’s official performance guidance"
+          ]
+        },
+        {
+          "section": 5,
+          "heading": [
+            "让包装兑现视频承诺",
+            "Make the packaging fulfill its promise"
+          ],
+          "matched_terms": [
+            "YouTube 官方观看表现说明",
+            "YouTube’s official performance guidance"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "youtube-strategy-creator-series-plan",
+      "source_id": "disclosure",
+      "url": "https://support.google.com/youtube/answer/154235?hl=en",
+      "source_label": [
+        "YouTube：商业内容披露",
+        "YouTube: branded-content disclosure"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 5,
+          "heading": [
+            "让包装兑现视频承诺",
+            "Make the packaging fulfill its promise"
+          ],
+          "matched_terms": [
+            "YouTube 商业内容说明",
+            "YouTube’s branded-content guidance"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "link-instagram-facebook-page-campaign-access",
+      "source_id": "start",
+      "url": "https://secure.facebook.com/business/tools/meta-business-suite/get-started",
+      "source_label": [
+        "Meta：Business Suite 开始使用",
+        "Meta: Business Suite getting started"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "先明确要连接哪两个账号",
+            "Identify the two accounts before connecting them"
+          ],
+          "matched_terms": [
+            "Meta 官方连接入门页",
+            "Meta’s official connection introduction"
+          ]
+        },
+        {
+          "section": 3,
+          "heading": [
+            "从官方工作区进入连接流程",
+            "Enter through Meta’s official workspace"
+          ],
+          "matched_terms": [
+            "Meta 官方连接入门页",
+            "Meta’s official connection introduction"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "link-instagram-facebook-page-campaign-access",
+      "source_id": "course",
+      "url": "https://business-auth.facebook.com/business/learn/lessons/introduction-meta-business-suite",
+      "source_label": [
+        "Meta：资产与人员管理课程",
+        "Meta: asset and people management course"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 2,
+          "heading": [
+            "准备身份、访问权与恢复负责人",
+            "Prepare identity, access and the recovery owner"
+          ],
+          "matched_terms": [
+            "官方资产课程",
+            "official asset-management course"
+          ]
+        },
+        {
+          "section": 3,
+          "heading": [
+            "从官方工作区进入连接流程",
+            "Enter through Meta’s official workspace"
+          ],
+          "matched_terms": [
+            "官方资产课程",
+            "official asset-management course"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "creator-ai-youtube-production-scope",
+      "source_id": "product",
+      "url": "https://trycreatorai.com/",
+      "source_label": [
+        "Creator AI：产品功能",
+        "Creator AI: product features"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "确认产品身份与本轮任务",
+            "Confirm the product and the task"
+          ],
+          "matched_terms": [
+            "官方产品首页",
+            "official product homepage"
+          ]
+        },
+        {
+          "section": 2,
+          "heading": [
+            "按制作阶段查看已披露功能",
+            "Read disclosed features by production stage"
+          ],
+          "matched_terms": [
+            "官方产品首页",
+            "official product homepage"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "creator-ai-youtube-production-scope",
+      "source_id": "about",
+      "url": "https://trycreatorai.com/about-us",
+      "source_label": [
+        "Creator AI：产品范围与路线图",
+        "Creator AI: scope and roadmap"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 2,
+          "heading": [
+            "按制作阶段查看已披露功能",
+            "Read disclosed features by production stage"
+          ],
+          "matched_terms": [
+            "官方关于页",
+            "official about page"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "creator-ai-youtube-production-scope",
+      "source_id": "privacy",
+      "url": "https://trycreatorai.com/privacy",
+      "source_label": [
+        "Creator AI：隐私说明",
+        "Creator AI: privacy policy"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 3,
+          "heading": [
+            "理解连接账号与处理素材的范围",
+            "Understand the connection and material processing"
+          ],
+          "matched_terms": [
+            "Creator AI 隐私说明",
+            "Creator AI’s privacy explanation"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "creator-ai-youtube-production-scope",
+      "source_id": "terms",
+      "url": "https://trycreatorai.com/terms",
+      "source_label": [
+        "Creator AI：服务条款",
+        "Creator AI: service terms"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 4,
+          "heading": [
+            "用一个小样核对事实与可拍摄性",
+            "Evaluate one sample for facts and filmability"
+          ],
+          "matched_terms": [
+            "Creator AI 服务条款",
+            "Creator AI’s service terms"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "creator-ai-youtube-production-scope",
+      "source_id": "youtube",
+      "url": "https://support.google.com/youtube/answer/14328491?hl=en",
+      "source_label": [
+        "YouTube：生成内容披露",
+        "YouTube: GenAI disclosure"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 6,
+          "heading": [
+            "发布规则与制作工具分别核对",
+            "Check publication rules separately from the tool"
+          ],
+          "matched_terms": [
+            "YouTube 对生成与修改内容的说明",
+            "YouTube’s generated and altered content guidance"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "visual-effects-artist-creator-product-demonstrations",
+      "source_id": "effects",
+      "url": "https://www.adobe.com/creativecloud/video/hub/guides/special-effects-lighting-techniques.html",
+      "source_label": [
+        "Adobe：实效与视觉特效",
+        "Adobe: practical and visual effects"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "先理解特效角色怎样参与合作",
+            "Identify the role the campaign needs"
+          ],
+          "matched_terms": [
+            "Adobe 的特效与实效介绍",
+            "Adobe’s effects introduction"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "visual-effects-artist-creator-product-demonstrations",
+      "source_id": "composite",
+      "url": "https://helpx.adobe.com/uk/premiere/desktop/add-video-effects/work-with-composites/compositing-overview.html",
+      "source_label": [
+        "Adobe：合成概述",
+        "Adobe: compositing overview"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "先理解特效角色怎样参与合作",
+            "Identify the role the campaign needs"
+          ],
+          "matched_terms": [
+            "Adobe 的合成概述",
+            "Adobe’s compositing overview"
+          ]
+        },
+        {
+          "section": 4,
+          "heading": [
+            "把实拍输入准备在后期之前",
+            "Prepare the filmed inputs before post-production"
+          ],
+          "matched_terms": [
+            "Adobe 的合成概述",
+            "Adobe’s compositing overview"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "visual-effects-artist-creator-product-demonstrations",
+      "source_id": "karen",
+      "url": "https://www.karenx.com/",
+      "source_label": [
+        "Karen X：作品与项目说明",
+        "Karen X: work and project descriptions"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 2,
+          "heading": [
+            "研究作品时看镜头解决了什么",
+            "Read the portfolio through the shot’s purpose"
+          ],
+          "matched_terms": [
+            "Karen X 的官方作品页",
+            "Karen X’s official work page"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "gospel-musician-creator-partnership-examples",
+      "source_id": "cece",
+      "url": "https://cecewinans.com/music/",
+      "source_label": [
+        "CeCe Winans：官方音乐与视频",
+        "CeCe Winans: official music and videos"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 2,
+          "heading": [
+            "CeCe Winans：先区分音乐作品与其他内容系列",
+            "CeCe Winans: distinguish performance from other series"
+          ],
+          "matched_terms": [
+            "CeCe Winans 官方音乐页",
+            "CeCe Winans’s official music page"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "gospel-musician-creator-partnership-examples",
+      "source_id": "kirk",
+      "url": "https://cdn-p.smehost.net/sites/8e1f40b762984a27a20f577d99b7ac97/wp-content/uploads/2023/08/KIRK-FRANKLIN-UNVEILS-BRAND-NEW-SINGLE-TRY-LOVE-.pdf",
+      "source_label": [
+        "RCA Inspiration：Try Love 发行说明",
+        "RCA Inspiration: Try Love release"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 3,
+          "heading": [
+            "Kirk Franklin：从 Try Love 的叙事主题研究",
+            "Kirk Franklin: research the narrative of Try Love"
+          ],
+          "matched_terms": [
+            "RCA Inspiration 的2023年发行说明",
+            "RCA Inspiration’s 2023 release"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "gospel-musician-creator-partnership-examples",
+      "source_id": "tasha",
+      "url": "https://www.tashacobbsleonard.com/",
+      "source_label": [
+        "Tasha Cobbs Leonard：音乐与视频",
+        "Tasha Cobbs Leonard: music and videos"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 4,
+          "heading": [
+            "Tasha Cobbs Leonard：分别看现场与合作作品",
+            "Tasha Cobbs Leonard: separate live and collaborative work"
+          ],
+          "matched_terms": [
+            "Tasha Cobbs Leonard 官网",
+            "Tasha Cobbs Leonard’s official site"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "gospel-musician-creator-partnership-examples",
+      "source_id": "rights",
+      "url": "https://www.copyright.gov/engage/musicians/",
+      "source_label": [
+        "美国版权局：音乐作品与录音",
+        "U.S. Copyright Office: musical works and recordings"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 5,
+          "heading": [
+            "把表演许可与音乐使用分别确认",
+            "Separate performer participation and music use"
+          ],
+          "matched_terms": [
+            "美国版权局音乐指南",
+            "U.S. Copyright Office’s musician guidance"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "magiclinks-services-affiliate-brand-campaigns",
+      "source_id": "creators",
+      "url": "https://www.magiclinks.com/creators",
+      "source_label": [
+        "MagicLinks：创作者服务",
+        "MagicLinks: creator services"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "先选创作者入口还是品牌入口",
+            "Choose the creator or brand route"
+          ],
+          "matched_terms": [
+            "MagicLinks 创作者页",
+            "MagicLinks creator page"
+          ]
+        },
+        {
+          "section": 3,
+          "heading": [
+            "ObsessedWith.it 组织推荐，不替代内容解释",
+            "Use ObsessedWith.it to organize the recommendations"
+          ],
+          "matched_terms": [
+            "MagicLinks 创作者页",
+            "MagicLinks creator page"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "magiclinks-services-affiliate-brand-campaigns",
+      "source_id": "brands",
+      "url": "https://www.magiclinks.com/brands/inquiry",
+      "source_label": [
+        "MagicLinks：品牌合作询问",
+        "MagicLinks: brand campaign enquiry"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "先选创作者入口还是品牌入口",
+            "Choose the creator or brand route"
+          ],
+          "matched_terms": [
+            "MagicLinks 品牌项目页",
+            "MagicLinks brand campaign page"
+          ]
+        },
+        {
+          "section": 4,
+          "heading": [
+            "品牌服务需要落实到执行责任",
+            "Translate brand services into responsibilities"
+          ],
+          "matched_terms": [
+            "MagicLinks 品牌项目页",
+            "MagicLinks brand campaign page"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "magiclinks-services-affiliate-brand-campaigns",
+      "source_id": "income",
+      "url": "https://help.magiclinks.com/en/articles/8568897-how-can-i-earn-income-as-a-creator-with-magiclinks",
+      "source_label": [
+        "MagicLinks：创作者收入说明",
+        "MagicLinks: creator income explanation"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 2,
+          "heading": [
+            "联盟链接把推荐连接到商家条件",
+            "Affiliate links connect recommendations to merchant terms"
+          ],
+          "matched_terms": [
+            "MagicLinks 收入帮助页",
+            "MagicLinks income help page"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "instagram-marketing-agency-creator-service-comparison",
+      "source_id": "viral",
+      "url": "https://www.viralnation.com/services",
+      "source_label": [
+        "Viral Nation：服务",
+        "Viral Nation: services"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 2,
+          "heading": [
+            "Viral Nation：先问跨团队工作是否需要统一",
+            "Viral Nation: examine the need for a broader social operation"
+          ],
+          "matched_terms": [
+            "Viral Nation 官方服务页",
+            "Viral Nation’s official services page"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "instagram-marketing-agency-creator-service-comparison",
+      "source_id": "factory",
+      "url": "https://theinfluencermarketingfactory.com/instagram-influencer-marketing-agency/",
+      "source_label": [
+        "The Influencer Marketing Factory：Instagram 服务",
+        "The Influencer Marketing Factory: Instagram services"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 3,
+          "heading": [
+            "The Influencer Marketing Factory：问清格式与执行范围",
+            "The Influencer Marketing Factory: specify formats and execution"
+          ],
+          "matched_terms": [
+            "The Influencer Marketing Factory 的 Instagram 官方服务页",
+            "The Influencer Marketing Factory’s official Instagram service page"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "instagram-marketing-agency-creator-service-comparison",
+      "source_id": "ubiquitous",
+      "url": "https://www.ubiquitousinfluence.com/services/instagram",
+      "source_label": [
+        "Ubiquitous：Instagram 服务",
+        "Ubiquitous: Instagram services"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 4,
+          "heading": [
+            "Ubiquitous：问清测试路线与长期项目怎样衔接",
+            "Ubiquitous: inspect the testing roadmap and program handoff"
+          ],
+          "matched_terms": [
+            "Ubiquitous 的 Instagram 官方服务页",
+            "Ubiquitous’s official Instagram service page"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "pinterest-ads-news-creator-asset-implications",
+      "source_id": "news",
+      "url": "https://newsroom.pinterest.com/en-gb/news/new-pinterest-visual-search-performance-ads/",
+      "source_label": [
+        "Pinterest：Visual Search Ads 与表现工具公告",
+        "Pinterest: Visual Search Ads and performance announcement"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "先读日期、状态与适用对象",
+            "Read the date, status and audience first"
+          ],
+          "matched_terms": [
+            "Pinterest 的9月17日公告",
+            "Pinterest’s September 17 announcement"
+          ]
+        },
+        {
+          "section": 3,
+          "heading": [
+            "表现工具更新不替代测试设计",
+            "Performance tools do not design the question"
+          ],
+          "matched_terms": [
+            "Pinterest 的9月17日公告",
+            "Pinterest’s September 17 announcement"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "pinterest-ads-news-creator-asset-implications",
+      "source_id": "partnership",
+      "url": "https://help.pinterest.com/en-gb/business/article/paid-partnerships-for-creators",
+      "source_label": [
+        "Pinterest：达人付费合作",
+        "Pinterest: paid partnerships for creators"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 4,
+          "heading": [
+            "达人合作标签仍有自己的流程",
+            "Creator partnership labels have a separate process"
+          ],
+          "matched_terms": [
+            "Pinterest 达人合作说明",
+            "Pinterest’s creator partnership guidance"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "pinterest-ads-news-creator-asset-implications",
+      "source_id": "eligible",
+      "url": "https://help.pinterest.com/en/business/article/pin-types-ineligible-for-ads",
+      "source_label": [
+        "Pinterest：不可投放的 Pin 类型",
+        "Pinterest: Pin types ineligible for ads"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 4,
+          "heading": [
+            "达人合作标签仍有自己的流程",
+            "Creator partnership labels have a separate process"
+          ],
+          "matched_terms": [
+            "Pinterest 可投放内容说明",
+            "Pinterest’s promotability guidance"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "instagram-reels-trends-june-2026-formats",
+      "source_id": "later",
+      "url": "https://later.com/blog/instagram-reels-trends/",
+      "source_label": [
+        "Later：2026年6月格式记录",
+        "Later: June 2026 format archive"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "这是一份六月格式回顾",
+            "Treat this as a June format review"
+          ],
+          "matched_terms": [
+            "Later 的 Reels 趋势归档",
+            "Later’s Reels archive"
+          ]
+        },
+        {
+          "section": 2,
+          "heading": [
+            "6月26日：用夏季日程组织真实动作",
+            "June 26: organize a summer routine around real actions"
+          ],
+          "matched_terms": [
+            "Later 的 Reels 趋势归档",
+            "Later’s Reels archive"
+          ]
+        },
+        {
+          "section": 3,
+          "heading": [
+            "6月19日：让绘画揭示具体穿搭细节",
+            "June 19: use an illustrated reveal for outfit detail"
+          ],
+          "matched_terms": [
+            "Later 的 Reels 趋势归档",
+            "Later’s Reels archive"
+          ]
+        },
+        {
+          "section": 4,
+          "heading": [
+            "6月5日：让擦镜转场揭示有意义的变化",
+            "June 5: give the lens wipe a meaningful reveal"
+          ],
+          "matched_terms": [
+            "Later 的 Reels 趋势归档",
+            "Later’s Reels archive"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "instagram-reels-trends-june-2026-formats",
+      "source_id": "rights",
+      "url": "https://www.copyright.gov/engage/musicians/",
+      "source_label": [
+        "美国版权局：音乐与录音",
+        "U.S. Copyright Office: music and recordings"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 5,
+          "heading": [
+            "格式与音频使用分别决定",
+            "Choose format and audio use separately"
+          ],
+          "matched_terms": [
+            "美国版权局音乐说明",
+            "U.S. Copyright Office’s music explanation"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "instagram-trends-late-2026-creator-formats",
+      "source_id": "later",
+      "url": "https://later.com/blog/instagram-reels-trends/",
+      "source_label": [
+        "Later：2026年11月格式记录",
+        "Later: November 2026 formats"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "把趋势当作内容形式来研究",
+            "Study a format rather than buy a trend label"
+          ],
+          "matched_terms": [
+            "Later 的十一月趋势记录",
+            "Later’s November trend record"
+          ]
+        },
+        {
+          "section": 2,
+          "heading": [
+            "11月20日：让年度回顾有真实材料",
+            "November 20: build a year review from actual work"
+          ],
+          "matched_terms": [
+            "Later 的十一月趋势记录",
+            "Later’s November trend record"
+          ]
+        },
+        {
+          "section": 3,
+          "heading": [
+            "11月13日：用预约时间线解释服务过程",
+            "November 13: use an appointment timeline to explain a service"
+          ],
+          "matched_terms": [
+            "Later 的十一月趋势记录",
+            "Later’s November trend record"
+          ]
+        },
+        {
+          "section": 4,
+          "heading": [
+            "11月13日：固定机位穿搭切换展示真实差异",
+            "November 13: show real outfit differences through a fixed view"
+          ],
+          "matched_terms": [
+            "Later 的十一月趋势记录",
+            "Later’s November trend record"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "instagram-trends-late-2026-creator-formats",
+      "source_id": "meta",
+      "url": "https://about.fb.com/news/2024/10/best-practices-education-hub-creators-instagram/",
+      "source_label": [
+        "Meta：创作者最佳实践",
+        "Meta: creator Best Practices"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "把趋势当作内容形式来研究",
+            "Study a format rather than buy a trend label"
+          ],
+          "matched_terms": [
+            "Meta 的创作者教育说明",
+            "Meta’s creator education introduction"
+          ]
+        },
+        {
+          "section": 5,
+          "heading": [
+            "选择声音与当前账号指导",
+            "Choose sound and account guidance for this use"
+          ],
+          "matched_terms": [
+            "Meta 的创作者教育说明",
+            "Meta’s creator education introduction"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "instagram-trends-late-2026-creator-formats",
+      "source_id": "rights",
+      "url": "https://www.copyright.gov/engage/musicians/",
+      "source_label": [
+        "美国版权局：音乐使用基础",
+        "U.S. Copyright Office: music-use basics"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 5,
+          "heading": [
+            "选择声音与当前账号指导",
+            "Choose sound and account guidance for this use"
+          ],
+          "matched_terms": [
+            "美国版权局说明",
+            "U.S. Copyright Office explains"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "instagram-bio-examples-creator-partnerships",
+      "source_id": "meta",
+      "url": "https://en-gb.facebook.com/business/learn/lessons/setting-up-instagram-business-account",
+      "source_label": [
+        "Meta：Instagram 简介与资料设置",
+        "Meta: Instagram bio and profile setup"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "怎样使用这十二个模板",
+            "How to use the twelve templates"
+          ],
+          "matched_terms": [
+            "Meta 的主页设置课程",
+            "Meta’s profile setup course"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Official course text read through the indexed search result; direct request requires login or was unavailable.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "instagram-bio-examples-creator-partnerships",
+      "source_id": "beacons",
+      "url": "https://beacons.ai/i/app-pages/link-in-bio",
+      "source_label": [
+        "Beacons：资料与联系入口",
+        "Beacons: content and contact routes"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 8,
+          "heading": [
+            "把简介连到真实资料，再检查手机效果",
+            "Connect the bio to real material and inspect it"
+          ],
+          "matched_terms": [
+            "Beacons 官方简介页",
+            "Beacons’ official bio-page guide"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "free-link-in-bio-creator-plan-comparison",
+      "source_id": "linktree",
+      "url": "https://linktr.ee/s/pricing",
+      "source_label": [
+        "Linktree：计划与功能",
+        "Linktree: plans and features"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 2,
+          "heading": [
+            "Linktree：先确认基本链接已经够用",
+            "Linktree: start with the basic-link requirement"
+          ],
+          "matched_terms": [
+            "Linktree 官方计划页",
+            "Linktree’s official plan page"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "free-link-in-bio-creator-plan-comparison",
+      "source_id": "beacons",
+      "url": "https://beacons.ai/i/app-pages/link-in-bio",
+      "source_label": [
+        "Beacons：简介页",
+        "Beacons: link in bio"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 3,
+          "heading": [
+            "Beacons：适合研究内容与商品一起展示",
+            "Beacons: investigate a combined content and product page"
+          ],
+          "matched_terms": [
+            "Beacons 官方简介页",
+            "Beacons’ official bio-page explanation"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "free-link-in-bio-creator-plan-comparison",
+      "source_id": "lnk",
+      "url": "https://lnk.bio/",
+      "source_label": [
+        "Lnk.Bio：免费与付费计划",
+        "Lnk.Bio: free and paid plans"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 4,
+          "heading": [
+            "Lnk.Bio：比较基础统计与付费外观边界",
+            "Lnk.Bio: compare basic reporting and appearance boundaries"
+          ],
+          "matched_terms": [
+            "Lnk.Bio 官方计划页",
+            "Lnk.Bio’s official plan page"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    },
+    {
+      "article_slug": "free-link-in-bio-creator-plan-comparison",
+      "source_id": "buffer",
+      "url": "https://buffer.com/resources/retiring-start-page/",
+      "source_label": [
+        "Buffer：Start Page 停用安排",
+        "Buffer: Start Page retirement"
+      ],
+      "read_at": "2026-12-03",
+      "applies_to_sections": [
+        {
+          "section": 1,
+          "heading": [
+            "先确定主页要帮助谁完成什么",
+            "Define the visitor’s task before choosing a plan"
+          ],
+          "matched_terms": [
+            "Buffer 在11月4日的停用公告",
+            "Buffer’s November 4 retirement announcement"
+          ]
+        }
+      ],
+      "scope": "Source supports the attributed product, procedure, work record or format description next to its link; hypothetical assignments and editorial recommendations are not source findings.",
+      "retrieval": "Read in web research; raw retrieved records retained under research/.",
+      "hands_on_test": false
+    }
+  ],
+  "important_notes": [
+    {
+      "claim": "Desktop Analytics renamed Insights; channel and video routes differ",
+      "url": "https://support.google.com/youtube/answer/9002587?hl=en"
+    },
+    {
+      "claim": "Buffer stopped new Start Page creation November4; planned retirement beginsFebruary2,2027",
+      "url": "https://buffer.com/resources/retiring-start-page/"
+    },
+    {
+      "claim": "Pinterest September17,2026 announcement describes eligible advertiser beta; current account availability not tested",
+      "url": "https://newsroom.pinterest.com/en-gb/news/new-pinterest-visual-search-performance-ads/"
+    },
+    {
+      "claim": "QuickKOL official homepage describes AI creator discovery from briefs, keywords or similar creators; only this scoped task is used in the new copy",
+      "url": "https://www.quickkol.com/"
+    }
+  ]
+}
