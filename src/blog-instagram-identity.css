@@ -1,0 +1,103 @@
+/* Only the two localized username-lookup routes opt into these additions. */
+body[data-identity-article] #main,
+body[data-identity-article] .blog-article-hero,
+body[data-identity-article] .blog-article-layout { background:#fff; color:#20211f; }
+body[data-identity-article] .blog-article-content,
+body[data-identity-article] .blog-article-hero { font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+body[data-identity-article] .blog-article-hero h1 { color:#20211f; font-size:clamp(35px,4.2vw,54px); line-height:1.15; text-wrap:balance; }
+body[data-identity-article] .blog-intro { color:#666963; font-size:20px; line-height:1.55; }
+body[data-identity-article] .blog-article-content h2 { color:#20211f; font-size:29px; line-height:1.35; margin:48px 0 19px; }
+body[data-identity-article] .blog-article-content h3 { color:#20211f; font-size:24px; line-height:1.4; margin:27px 0 10px; }
+body[data-identity-article] .blog-article-content section:not(.identity-next-step) p { color:#20211f; font-size:18px; line-height:1.78; }
+body[data-identity-article] .blog-article-content #answer p { font-size:21px; line-height:1.6; }
+body[data-identity-article] .blog-toc { align-self:start; }
+body[data-identity-article] .blog-toc a { margin-top:0; padding:6px 0 6px 12px; font-size:12px; line-height:1.45; color:#666963; }
+body[data-identity-article] .blog-toc a:hover { color:#2359dc; }
+body[data-identity-article] .blog-toc > p { margin-bottom:12px; }
+body[data-identity-article] .blog-table-scroll { max-width:100%; overflow:auto; border:1px solid #d8dce3; border-radius:10px; }
+body[data-identity-article] .blog-table-scroll:focus-visible { outline:3px solid #2359dc; outline-offset:3px; }
+body[data-identity-article] .blog-table-scroll table { min-width:740px; }
+body[data-identity-article] .blog-table-scroll caption { text-align:left; padding:14px 16px; color:#666963; font-size:13px; line-height:1.6; }
+body[data-identity-article] .blog-table-scroll th,
+body[data-identity-article] .blog-table-scroll td { font-size:14px; line-height:1.65; color:#20211f; background:#fff; }
+body[data-identity-article] .blog-table-scroll thead th { background:#f3f5f8; }
+body[data-identity-article] .identity-checker { padding:28px; border-color:#c8d3e5; box-shadow:none; background:#f8fafc; color:#20211f; }
+body[data-identity-article] .identity-checker .blog-tool-heading h2 { margin-top:8px; text-wrap:balance; }
+body[data-identity-article] .identity-checker .blog-tool-heading > p:last-child { font-size:15px!important; line-height:1.7!important; color:#454e5e!important; }
+body[data-identity-article] .identity-checker .identity-privacy { border-left:3px solid #2359dc; padding:10px 14px; background:#eef3fc; font-size:14px; line-height:1.7; }
+body[data-identity-article] .identity-checker fieldset { min-width:0; margin:26px 0 0; padding:22px 0 0; border:0; border-top:1px solid #d6dde8; }
+body[data-identity-article] .identity-checker legend { max-width:100%; padding:0 10px 0 0; color:#20211f; font-size:17px; font-weight:700; line-height:1.6; }
+body[data-identity-article] .identity-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+body[data-identity-article] .identity-field { min-width:0; display:grid; gap:8px; color:#20211f; font-size:14px; font-weight:600; }
+body[data-identity-article] .identity-field > span small { color:#697281; font-weight:400; }
+body[data-identity-article] .identity-field input,
+body[data-identity-article] .identity-field textarea,
+body[data-identity-article] .identity-field select { box-sizing:border-box; min-width:0; width:100%; min-height:46px; border:1px solid #9eaaba; border-radius:8px; background:#fff; padding:10px 12px; font:inherit; font-weight:400; color:#20211f; }
+body[data-identity-article] .identity-field textarea { resize:vertical; line-height:1.65; }
+body[data-identity-article] .identity-field input:focus-visible,
+body[data-identity-article] .identity-field textarea:focus-visible,
+body[data-identity-article] .identity-field select:focus-visible,
+body[data-identity-article] .identity-actions button:focus-visible,
+body[data-identity-article] .identity-evidence input:focus-visible { outline:3px solid #2359dc; outline-offset:3px; }
+body[data-identity-article] .identity-evidence { display:grid; gap:12px; margin-bottom:14px; }
+body[data-identity-article] .identity-evidence label { display:flex; align-items:flex-start; gap:10px; font-size:15px; line-height:1.6; cursor:pointer; }
+body[data-identity-article] .identity-evidence input { flex:0 0 18px; width:18px; height:18px; margin:4px 0 0; accent-color:#2359dc; }
+body[data-identity-article] .identity-checker .identity-help,
+body[data-identity-article] .identity-field small { font-size:13px; font-weight:400; line-height:1.6; color:#566174; }
+body[data-identity-article] .identity-checker .identity-help { margin-top:12px; }
+body[data-identity-article] .identity-checker [data-identity-error]:not(:empty),
+body[data-identity-article] .identity-checker [data-identity-errors] { color:#a01f30; font-size:14px; line-height:1.65; }
+body[data-identity-article] .identity-checker [aria-invalid=true] { border-color:#a01f30; }
+body[data-identity-article] .identity-error-summary { padding:12px; border:1px solid #bf5260; border-radius:8px; }
+body[data-identity-article] .identity-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+body[data-identity-article] .identity-actions button { display:inline-flex; align-items:center; justify-content:center; min-height:46px; height:auto; padding:11px 16px; font-size:14px; white-space:normal; cursor:pointer; }
+body[data-identity-article] .identity-actions .button-primary { background:#2359dc; color:#fff; }
+body[data-identity-article] .identity-secondary { border:1px solid #a9b5c7; border-radius:8px; background:#fff; color:#20211f; font:inherit; }
+body[data-identity-article] .identity-checker [data-identity-message] { margin:12px 0 0; font-size:14px; color:#345878; }
+body[data-identity-article] .identity-record { padding:22px 0 0; border-top:2px solid #2359dc; margin-top:26px; }
+body[data-identity-article] .identity-record h3 { margin-top:0; }
+body[data-identity-article] .identity-record > p { font-size:14px!important; color:#566174!important; }
+body[data-identity-article] .identity-record dl { margin:0; }
+body[data-identity-article] .identity-record dl > div { padding:12px 0; border-bottom:1px solid #d6dde8; }
+body[data-identity-article] .identity-record dt { font-size:13px; font-weight:700; color:#566174; }
+body[data-identity-article] .identity-record dd { margin:6px 0 0; white-space:pre-wrap; overflow-wrap:anywhere; font-size:16px; line-height:1.7; }
+body[data-identity-article] .identity-checker [hidden] { display:none!important; }
+body[data-identity-article] .identity-next-step { background:#0d1729; color:#fff; }
+body[data-identity-article] .identity-next-step h2 { margin-top:10px; color:#fff; }
+body[data-identity-article] .blog-reading-v11 .blog-article-content .identity-next-step p,
+body[data-identity-article] .blog-reading-v11 .blog-article-content .identity-next-step li { color:#e0e6f0; font-size:16px; line-height:1.8; }
+body[data-identity-article] .blog-reading-v11 .blog-article-content .identity-next-step .blog-kicker { color:#a8c4ff; font-size:12px; }
+body[data-identity-article] .identity-next-step ul { padding-left:20px; }
+body[data-identity-article] .identity-next-step .button { background:#2359dc; color:#fff; }
+html[lang=zh-CN] body[data-identity-article] .blog-article-content section:not(.identity-next-step) p { line-height:1.9; }
+@media(max-width:760px) {
+  body[data-identity-article] .blog-article-hero h1 { font-size:36px; }
+  html[lang=zh-CN] body[data-identity-article] .blog-article-hero h1 { font-size:33px; line-height:1.3; }
+  body[data-identity-article] .blog-intro { font-size:17px; line-height:1.65; }
+  body[data-identity-article] .blog-article-content h2 { font-size:26px; margin-top:38px; }
+  body[data-identity-article] .blog-article-content h3 { font-size:22px; }
+  body[data-identity-article] .blog-article-content section:not(.identity-next-step) p { font-size:17px; line-height:1.8; }
+  body[data-identity-article] .blog-article-content #answer p { font-size:19px; }
+  body[data-identity-article] .identity-checker { padding:20px 16px; }
+  body[data-identity-article] .identity-fields { grid-template-columns:minmax(0,1fr); }
+  body[data-identity-article] .identity-actions { flex-direction:column; }
+  body[data-identity-article] .identity-actions button { width:100%; }
+  body[data-identity-article] .blog-table-scroll th,
+  body[data-identity-article] .blog-table-scroll td { font-size:13px; }
+}
+@media print {
+  body[data-identity-article]:has(#identity-record:not([hidden])) #app > :not(#main),
+  body[data-identity-article]:has(#identity-record:not([hidden])) article > :not(.blog-article-layout),
+  body[data-identity-article]:has(#identity-record:not([hidden])) .blog-article-inner > :not(.blog-article-content),
+  body[data-identity-article]:has(#identity-record:not([hidden])) .blog-article-content > :not(#interactive-tool),
+  body[data-identity-article]:has(#identity-record:not([hidden])) #interactive-tool > :not(#identity-record) { display:none!important; }
+  body[data-identity-article]:has(#identity-record:not([hidden])) #main,
+  body[data-identity-article]:has(#identity-record:not([hidden])) article,
+  body[data-identity-article]:has(#identity-record:not([hidden])) .blog-article-layout,
+  body[data-identity-article]:has(#identity-record:not([hidden])) .blog-article-inner,
+  body[data-identity-article]:has(#identity-record:not([hidden])) .blog-article-content,
+  body[data-identity-article]:has(#identity-record:not([hidden])) #interactive-tool,
+  body[data-identity-article]:has(#identity-record:not([hidden])) #identity-record { display:block; position:static; width:100%; max-width:none; min-height:0; border:0; box-shadow:none; margin:0; padding:0; color:#000; background:#fff; }
+  body[data-identity-article]:has(#identity-record:not([hidden])) #identity-record .identity-export,
+  body[data-identity-article]:has(#identity-record:not([hidden])) #identity-record [data-identity-copy-fallback] { display:none!important; }
+}
