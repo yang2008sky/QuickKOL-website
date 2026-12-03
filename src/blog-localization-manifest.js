@@ -836,5 +836,155 @@ export const localizedBlogArticles = [
     "slug": "kols-expertise-evidence-panel",
     "date": "2026-10-30",
     "topic": "discovery"
+  },
+  {
+    "slug": "influencer-outreach-tools-brand-operations",
+    "date": "2026-10-15",
+    "topic": "outreach"
+  },
+  {
+    "slug": "home-decor-influencers-project-fit",
+    "date": "2026-10-21",
+    "topic": "discovery"
+  },
+  {
+    "slug": "instagram-influencer-marketing-campaign",
+    "date": "2026-10-21",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-marketing-platform-workflow",
+    "date": "2026-10-21",
+    "topic": "commercial"
+  },
+  {
+    "slug": "other-sites-like-tomoson-product-seeding",
+    "date": "2026-10-21",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-marketing-brand-playbook",
+    "date": "2026-10-21",
+    "topic": "campaign"
+  },
+  {
+    "slug": "ambassador-brand-program-reward-economics",
+    "date": "2026-10-22",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-database-freshness-and-record-design",
+    "date": "2026-10-22",
+    "topic": "commercial"
+  },
+  {
+    "slug": "influencer-agencies-scope-and-accountability",
+    "date": "2026-10-22",
+    "topic": "commercial"
+  },
+  {
+    "slug": "top-instagram-influencers-by-account-role",
+    "date": "2026-10-22",
+    "topic": "discovery"
+  },
+  {
+    "slug": "ambassador-programs-member-application",
+    "date": "2026-10-22",
+    "topic": "campaign"
+  },
+  {
+    "slug": "us-fitness-recovery-creators-scope-check",
+    "date": "2026-10-22",
+    "topic": "discovery"
+  },
+  {
+    "slug": "us-instagram-surf-creators-around-20k",
+    "date": "2026-10-22",
+    "topic": "discovery"
+  },
+  {
+    "slug": "check-fake-instagram-followers-evidence-review",
+    "date": "2026-10-22",
+    "topic": "analytics"
+  },
+  {
+    "slug": "influencer-content-licensing-paid-media-schedule",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "ig-influencer-first-paid-assignment",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-marketing-trends-2026-evidence-to-tests",
+    "date": "2026-10-23",
+    "topic": "commercial"
+  },
+  {
+    "slug": "houston-fitness-instagram-influencers-around-20k",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "instagram-and-influencers-distribution-roles",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "fake-follower-detection-tool-validation-tests",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "australian-entrepreneurship-micro-influencers-business-education",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "thailand-running-influencers-community-activation",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "marketing-ambassadors-enablement-and-role-boundaries",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-reporting-decision-memo-and-evidence",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "check-fake-instagram-followers-comment-pattern-review",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "top-social-media-influencers-cross-platform-identity",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "find-aspiring-fitness-influencers-early-portfolio",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "fake-follower-check-audience-categories",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "what-is-influencer-brand-roles-guide",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "what-is-an-influencer-stakeholder-explainer",
+    "date": "2026-10-30",
+    "topic": "discovery"
   }
 ];
