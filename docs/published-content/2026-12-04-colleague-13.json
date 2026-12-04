@@ -1,0 +1,81 @@
+{
+  "integrationDate": "2026-12-04",
+  "articleCount": 13,
+  "totalArticleCount": 768,
+  "sourceBranch": "seo-blog",
+  "sourceCommit": "6c896e1826ceb762f13a647854cbd16556bcc8dd",
+  "articles": [
+    {
+      "slug": "tiktok-trends-april-2026-creator-format-review",
+      "en": "https://www.quickkol.com/blog/tiktok-trends-april-2026-creator-format-review/",
+      "zh": "https://www.quickkol.com/zh/blog/tiktok-trends-april-2026-creator-format-review/"
+    },
+    {
+      "slug": "reels-hashtags-creator-topic-selection",
+      "en": "https://www.quickkol.com/blog/reels-hashtags-creator-topic-selection/",
+      "zh": "https://www.quickkol.com/zh/blog/reels-hashtags-creator-topic-selection/"
+    },
+    {
+      "slug": "instagram-creator-account-partnership-tools",
+      "en": "https://www.quickkol.com/blog/instagram-creator-account-partnership-tools/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-creator-account-partnership-tools/"
+    },
+    {
+      "slug": "instagram-creation-tools-2025-creator-task-comparison",
+      "en": "https://www.quickkol.com/blog/instagram-creation-tools-2025-creator-task-comparison/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-creation-tools-2025-creator-task-comparison/"
+    },
+    {
+      "slug": "tiktok-text-to-speech-creator-script-review",
+      "en": "https://www.quickkol.com/blog/tiktok-text-to-speech-creator-script-review/",
+      "zh": "https://www.quickkol.com/zh/blog/tiktok-text-to-speech-creator-script-review/"
+    },
+    {
+      "slug": "schedule-instagram-stories-creator-campaign",
+      "en": "https://www.quickkol.com/blog/schedule-instagram-stories-creator-campaign/",
+      "zh": "https://www.quickkol.com/zh/blog/schedule-instagram-stories-creator-campaign/"
+    },
+    {
+      "slug": "stan-store-creator-digital-product-partnerships",
+      "en": "https://www.quickkol.com/blog/stan-store-creator-digital-product-partnerships/",
+      "zh": "https://www.quickkol.com/zh/blog/stan-store-creator-digital-product-partnerships/"
+    },
+    {
+      "slug": "instagram-algorithm-updates-creator-evidence-review",
+      "en": "https://www.quickkol.com/blog/instagram-algorithm-updates-creator-evidence-review/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-algorithm-updates-creator-evidence-review/"
+    },
+    {
+      "slug": "tiktok-green-screen-creator-explanation",
+      "en": "https://www.quickkol.com/blog/tiktok-green-screen-creator-explanation/",
+      "zh": "https://www.quickkol.com/zh/blog/tiktok-green-screen-creator-explanation/"
+    },
+    {
+      "slug": "instagram-gif-stickers-creator-campaign",
+      "en": "https://www.quickkol.com/blog/instagram-gif-stickers-creator-campaign/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-gif-stickers-creator-campaign/"
+    },
+    {
+      "slug": "instagram-like-privacy-counts-and-friends-activity",
+      "en": "https://www.quickkol.com/blog/instagram-like-privacy-counts-and-friends-activity/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-like-privacy-counts-and-friends-activity/"
+    },
+    {
+      "slug": "instagram-broadcast-channels-creator-partnerships",
+      "en": "https://www.quickkol.com/blog/instagram-broadcast-channels-creator-partnerships/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-broadcast-channels-creator-partnerships/"
+    },
+    {
+      "slug": "instagram-explore-creator-content-research",
+      "en": "https://www.quickkol.com/blog/instagram-explore-creator-content-research/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-explore-creator-content-research/"
+    }
+  ],
+  "integrationFixes": [
+    {
+      "slug": "instagram-broadcast-channels-creator-partnerships",
+      "issue": "Delivered contextual link target was not registered",
+      "fix": "Pointed both languages to existing creator-live-campaign-runbook/#answer and updated link wording"
+    }
+  ]
+}
