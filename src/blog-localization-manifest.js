@@ -1286,5 +1286,155 @@ export const localizedBlogArticles = [
     "slug": "tiktok-user-finder-account-search",
     "date": "2026-10-21",
     "topic": "discovery"
+  },
+  {
+    "slug": "influencer-gift-note-examples",
+    "date": "2026-10-21",
+    "topic": "outreach"
+  },
+  {
+    "slug": "instagram-engagement-rate-calculator-audit",
+    "date": "2026-10-21",
+    "topic": "analytics"
+  },
+  {
+    "slug": "engagement-rate-calculator-formulas",
+    "date": "2026-10-21",
+    "topic": "analytics"
+  },
+  {
+    "slug": "engagement-rate-instagram-campaign-aggregation",
+    "date": "2026-10-22",
+    "topic": "analytics"
+  },
+  {
+    "slug": "instagram-followers-check-net-vs-gross-change",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "top-pet-influencers-character-and-production-fit",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "denver-fitness-influencers-training-format-shortlist",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "influencer-rate-card-counteroffer-data-model",
+    "date": "2026-10-23",
+    "topic": "commercial"
+  },
+  {
+    "slug": "teen-fitness-influencer-search-age-eligibility",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "instagram-follower-tracker-growth-data-guide",
+    "date": "2026-10-30",
+    "topic": "analytics"
+  },
+  {
+    "slug": "top-tech-influencers-evidence-review-brief",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "top-home-decor-influencers-room-reveal-timeline",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "car-youtubers-long-term-loan-brief",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "how-to-see-followers-countries-evidence",
+    "date": "2026-10-30",
+    "topic": "analytics"
+  },
+  {
+    "slug": "how-to-negotiate-with-influencers-offer-options",
+    "date": "2026-10-30",
+    "topic": "commercial"
+  },
+  {
+    "slug": "measure-influencer-success-contribution-review",
+    "date": "2026-10-30",
+    "topic": "analytics"
+  },
+  {
+    "slug": "beauty-engagement-rate-philippines-2025-evidence",
+    "date": "2026-10-30",
+    "topic": "analytics"
+  },
+  {
+    "slug": "create-social-media-influencer-strategy-content-path",
+    "date": "2026-10-30",
+    "topic": "campaign"
+  },
+  {
+    "slug": "affiliate-networks-consumer-products-market-fit",
+    "date": "2026-10-30",
+    "topic": "commercial"
+  },
+  {
+    "slug": "best-influencer-marketing-platforms-proof-exit",
+    "date": "2026-10-30",
+    "topic": "commercial"
+  },
+  {
+    "slug": "what-is-ugc-creator-paid-organic-distinction",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "college-ambassador-programs-campus-permissions",
+    "date": "2026-10-30",
+    "topic": "campaign"
+  },
+  {
+    "slug": "affiliate-and-marketing-customer-journey",
+    "date": "2026-10-30",
+    "topic": "analytics"
+  },
+  {
+    "slug": "ugc-creators-roster-coverage-continuity",
+    "date": "2026-10-30",
+    "topic": "campaign"
+  },
+  {
+    "slug": "kols-audience-individual-roster-data",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "influencer-synonyms-accurate-partnership-writing",
+    "date": "2026-11-03",
+    "topic": "outreach"
+  },
+  {
+    "slug": "pure-encapsulations-partnership-official-paths",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "beauty-content-trends-2026-engagement-evidence",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "brand-ambassador-meaning-team-training",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-agency-client-representation-model",
+    "date": "2026-11-03",
+    "topic": "outreach"
   }
 ];
