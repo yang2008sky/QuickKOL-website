@@ -1,0 +1,574 @@
+[
+  {
+    "slug": "tiktok-trends-april-2026-creator-format-review",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "monthly",
+        "url": "https://ovative.com/wp-content/uploads/2026/04/Ovative-Influencer-Trend-Report-April-2026-1.pdf",
+        "label": [
+          "Ovative：2026 年 4 月达人趋势报告",
+          "Ovative: April 2026 influencer trend report"
+        ],
+        "evidence_scope": "Agency editorial observation of April 2026 formats; not a platform-wide ranking.",
+        "section_numbers": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "id": "annual",
+        "url": "https://ads.tiktok.com/business/library/TikTok_Next_2026_Trend_Report.pdf",
+        "label": [
+          "TikTok：2026 年度趋势报告",
+          "TikTok: Next 2026 trend report"
+        ],
+        "evidence_scope": "Annual TikTok context; not proof of an April peak.",
+        "section_numbers": [
+          1
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  },
+  {
+    "slug": "reels-hashtags-creator-topic-selection",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "announcement",
+        "url": "https://www.theverge.com/news/847739/instagram-hashtag-spam-limit",
+        "label": [
+          "The Verge：Instagram 标签限制公告报道",
+          "The Verge: reporting on Instagram’s hashtag announcement"
+        ],
+        "evidence_scope": "Named reporting of the announced five-tag change; original Meta pages access-restricted.",
+        "section_numbers": [
+          1
+        ]
+      },
+      {
+        "id": "meta",
+        "url": "https://en-gb.facebook.com/business/learn/lessons/get-more-instagram-followers-for-your-business",
+        "label": [
+          "Meta：Instagram 主题标签与互动课程",
+          "Meta: Instagram engagement and hashtag lesson"
+        ],
+        "evidence_scope": "Accessible Meta lesson retains older cap wording; use for relevance and label the conflict.",
+        "section_numbers": [
+          1,
+          3
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  },
+  {
+    "slug": "instagram-creator-account-partnership-tools",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "platform",
+        "url": "https://developers.facebook.com/documentation/instagram-platform",
+        "label": [
+          "Meta：Instagram Platform",
+          "Meta: Instagram Platform"
+        ],
+        "evidence_scope": "Professional-account integration routes, not personal account testing.",
+        "section_numbers": [
+          1
+        ]
+      },
+      {
+        "id": "later",
+        "url": "https://help.later.com/hc/en-us/articles/360042770474-Instagram-Profile-Types-How-to-Switch",
+        "label": [
+          "Later：Instagram 账号类型与切换",
+          "Later: Instagram profile types and switching"
+        ],
+        "evidence_scope": "Later-specific support table and prerequisites, not all providers.",
+        "section_numbers": [
+          2,
+          5
+        ]
+      },
+      {
+        "id": "insights",
+        "url": "https://business-auth.facebook.com/business/learn/lessons/instagram-insights-course",
+        "label": [
+          "Meta：Instagram Insights 课程",
+          "Meta: Instagram Insights course"
+        ],
+        "evidence_scope": "Native report concepts and access, not sponsor access entitlement.",
+        "section_numbers": [
+          3
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  },
+  {
+    "slug": "instagram-creation-tools-2025-creator-task-comparison",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "edits",
+        "url": "https://about.fb.com/news/2025/04/introducing-edits-streamlined-video-creation-app/",
+        "label": [
+          "Meta：Edits 发布与更新",
+          "Meta: Edits launch and updates"
+        ],
+        "evidence_scope": "Dated 2025 launch and subsequent updates; no backdated current feature claims.",
+        "section_numbers": [
+          2
+        ]
+      },
+      {
+        "id": "canva",
+        "url": "https://www.canva.com/create/instagram-posts/",
+        "label": [
+          "Canva：Instagram 帖子制作",
+          "Canva: Instagram post maker"
+        ],
+        "evidence_scope": "Provider-documented template and image-layout capabilities.",
+        "section_numbers": [
+          3
+        ]
+      },
+      {
+        "id": "adobe",
+        "url": "https://www.adobe.com/express/create/video/instagram",
+        "label": [
+          "Adobe Express：Instagram 视频制作",
+          "Adobe Express: Instagram video creation"
+        ],
+        "evidence_scope": "Provider-documented editing and collaboration; no pricing or hands-on ranking.",
+        "section_numbers": [
+          4
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  },
+  {
+    "slug": "tiktok-text-to-speech-creator-script-review",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "access",
+        "url": "https://newsroom.tiktok.com/building-an-accessible-and-inclusive-tiktok?lang=en-GB",
+        "label": [
+          "TikTok：无障碍功能说明",
+          "TikTok: accessibility update"
+        ],
+        "evidence_scope": "TikTok confirms text-to-speech as an accessibility feature.",
+        "section_numbers": [
+          1
+        ]
+      },
+      {
+        "id": "walkthrough",
+        "url": "https://www.shopify.com/blog/tiktok-ai-voice",
+        "label": [
+          "Shopify：TikTok 文字转语音教程",
+          "Shopify: TikTok text-to-speech walkthrough"
+        ],
+        "evidence_scope": "Accessible illustrated third-party walkthrough; no claim of direct account test.",
+        "section_numbers": [
+          2
+        ]
+      },
+      {
+        "id": "captions",
+        "url": "https://www.w3.org/WAI/media/av/captions/",
+        "label": [
+          "W3C WAI：字幕指南",
+          "W3C WAI: captions guidance"
+        ],
+        "evidence_scope": "W3C guidance on accurate captions, not TikTok product guarantees.",
+        "section_numbers": [
+          5
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  },
+  {
+    "slug": "schedule-instagram-stories-creator-campaign",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "stories",
+        "url": "https://business-auth.facebook.com/business/learn/lessons/instagram-stories",
+        "label": [
+          "Meta：Instagram Stories 课程",
+          "Meta: Instagram Stories lesson"
+        ],
+        "evidence_scope": "Meta Story scheduling, preview and visibility concepts.",
+        "section_numbers": [
+          1,
+          4
+        ]
+      },
+      {
+        "id": "suite",
+        "url": "https://business-auth.facebook.com/business/learn/lessons/introduction-meta-business-suite",
+        "label": [
+          "Meta：Business Suite 入门",
+          "Meta: Business Suite introduction"
+        ],
+        "evidence_scope": "Meta Business Suite public workflow, account-specific controls still need owner check.",
+        "section_numbers": [
+          3
+        ]
+      },
+      {
+        "id": "later",
+        "url": "https://help.later.com/hc/en-us/articles/360042770474-Instagram-Profile-Types-How-to-Switch",
+        "label": [
+          "Later：账号类型与发布能力",
+          "Later: profile types and publishing capabilities"
+        ],
+        "evidence_scope": "Later-specific support table and prerequisites, not all providers.",
+        "section_numbers": [
+          2
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  },
+  {
+    "slug": "stan-store-creator-digital-product-partnerships",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "overview",
+        "url": "https://help.stan.store/article/438-stan-store-vs-stanley-for-instagram-vs-stanley-for-linkedin",
+        "label": [
+          "Stan：Store 与其他产品的区别",
+          "Stan: Store and other product distinctions"
+        ],
+        "evidence_scope": "Stan product definition, not creator sales proof.",
+        "section_numbers": [
+          1
+        ]
+      },
+      {
+        "id": "downloads",
+        "url": "https://help.stan.store/article/14-sell-a-digital-download-product",
+        "label": [
+          "Stan：销售数字下载",
+          "Stan: selling a digital download"
+        ],
+        "evidence_scope": "Stan digital-product workflow.",
+        "section_numbers": [
+          2
+        ]
+      },
+      {
+        "id": "physical",
+        "url": "https://help.stan.store/article/117-can-i-sell-physical-products-with-stan",
+        "label": [
+          "Stan：实物产品与运费库存限制",
+          "Stan: physical products and fulfillment limits"
+        ],
+        "evidence_scope": "Stan physical-fulfillment limitations.",
+        "section_numbers": [
+          3
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  },
+  {
+    "slug": "instagram-algorithm-updates-creator-evidence-review",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "originality",
+        "url": "https://about.fb.com/news/2026/01/2026-ai-drives-performance/",
+        "label": [
+          "Meta：2026 年业务与推荐披露",
+          "Meta: 2026 business and recommendation disclosure"
+        ],
+        "evidence_scope": "Meta-reported US Q4 2025 recommendation composition, not one creator reach.",
+        "section_numbers": [
+          2
+        ]
+      },
+      {
+        "id": "india",
+        "url": "https://about.fb.com/news/2026/11/an-update-on-the-content-we-recommend-on-instagram-in-india/",
+        "label": [
+          "Meta：印度推荐内容更新",
+          "Meta: recommendation update in India"
+        ],
+        "evidence_scope": "India-specific recommendation protections, not a worldwide rollout.",
+        "section_numbers": [
+          3
+        ]
+      },
+      {
+        "id": "friends",
+        "url": "https://about.fb.com/news/2025/08/new-instagram-features-help-you-connect/",
+        "label": [
+          "Meta：Friends 功能与控制",
+          "Meta: Friends features and controls"
+        ],
+        "evidence_scope": "Reels Friends discovery and activity-display controls.",
+        "section_numbers": [
+          4
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  },
+  {
+    "slug": "tiktok-green-screen-creator-explanation",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "photo",
+        "url": "https://newsroom.tiktok.com/green-screen-effect-on-tik-tok?lang=en-GB",
+        "label": [
+          "TikTok：图片绿幕介绍（2019）",
+          "TikTok: photo green-screen introduction (2019)"
+        ],
+        "evidence_scope": "Historical 2019 in-app background effect and basic route.",
+        "section_numbers": [
+          1,
+          4
+        ]
+      },
+      {
+        "id": "video",
+        "url": "https://newsroom.tiktok.com/new-green-screen-video-effect-puts-users-at-the-center-of-the-action?lang=en",
+        "label": [
+          "TikTok：视频绿幕介绍（2019）",
+          "TikTok: video green-screen introduction (2019)"
+        ],
+        "evidence_scope": "Historical 2019 video-background effect, not current duration statistics.",
+        "section_numbers": [
+          1,
+          4
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  },
+  {
+    "slug": "instagram-gif-stickers-creator-campaign",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "maker",
+        "url": "https://support.giphy.com/hc/en-us/articles/360051726632-How-to-use-GIPHY-Sticker-Maker",
+        "label": [
+          "GIPHY：Sticker Maker 制作方法",
+          "GIPHY: Sticker Maker workflow"
+        ],
+        "evidence_scope": "GIPHY creation workflow.",
+        "section_numbers": [
+          3
+        ]
+      },
+      {
+        "id": "distribution",
+        "url": "https://support.giphy.com/hc/en-us/articles/360020235351-Get-Your-Stickers-and-GIFs-Into-Instagram-Stories",
+        "label": [
+          "GIPHY：素材进入 Instagram 搜索",
+          "GIPHY: getting stickers into Instagram"
+        ],
+        "evidence_scope": "GIPHY visibility, channel and moderation conditions.",
+        "section_numbers": [
+          4
+        ]
+      },
+      {
+        "id": "tags",
+        "url": "https://support.giphy.com/hc/en-us/articles/360026405951-How-to-Tag-Your-Content",
+        "label": [
+          "GIPHY：内容标签",
+          "GIPHY: content tagging"
+        ],
+        "evidence_scope": "GIPHY tag creation and editing.",
+        "section_numbers": [
+          4
+        ]
+      },
+      {
+        "id": "instagram",
+        "url": "https://support.giphy.com/hc/en-us/articles/360020330271-How-To-Use-Stickers-in-Instagram-Stories",
+        "label": [
+          "GIPHY：在 Instagram Story 中使用贴纸",
+          "GIPHY: using stickers in Instagram Stories"
+        ],
+        "evidence_scope": "GIPHY-published Instagram placement instructions.",
+        "section_numbers": [
+          5
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  },
+  {
+    "slug": "instagram-like-privacy-counts-and-friends-activity",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "counts",
+        "url": "https://about.fb.com/news/2021/05/giving-people-more-control/",
+        "label": [
+          "Meta：公开点赞数控制",
+          "Meta: public like-count controls"
+        ],
+        "evidence_scope": "Public-count display controls, distinct from liked activity.",
+        "section_numbers": [
+          2
+        ]
+      },
+      {
+        "id": "friends",
+        "url": "https://about.fb.com/news/2025/08/new-instagram-features-help-you-connect/",
+        "label": [
+          "Meta：Friends 与活动显示控制",
+          "Meta: Friends and activity controls"
+        ],
+        "evidence_scope": "Reels Friends discovery and activity-display controls.",
+        "section_numbers": [
+          3
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  },
+  {
+    "slug": "instagram-broadcast-channels-creator-partnerships",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "launch",
+        "url": "https://about.fb.com/news/2023/02/instagram-broadcast-channels-creators-deepen-connections-with-followers/",
+        "label": [
+          "Meta：Instagram 广播频道介绍",
+          "Meta: introducing Instagram broadcast channels"
+        ],
+        "evidence_scope": "Original Instagram broadcast-channel mechanism.",
+        "section_numbers": [
+          1
+        ]
+      },
+      {
+        "id": "updates",
+        "url": "https://about.fb.com/news/2024/12/get-closer-to-your-community-with-replies-prompts-and-insights/",
+        "label": [
+          "Meta：频道回复、提示与数据更新",
+          "Meta: channel replies, prompts and insights"
+        ],
+        "evidence_scope": "Later replies, prompts and native data; availability remains account-specific.",
+        "section_numbers": [
+          2,
+          6
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  },
+  {
+    "slug": "instagram-explore-creator-content-research",
+    "researched_at": "2026-12-04",
+    "sources": [
+      {
+        "id": "engineering",
+        "url": "https://engineering.fb.com/2023/08/09/ml-applications/scaling-instagram-explore-recommendations-system/",
+        "label": [
+          "Meta Engineering：Explore 推荐系统",
+          "Meta Engineering: Explore recommendation system"
+        ],
+        "evidence_scope": "Historical Explore architecture, not current secret weights.",
+        "section_numbers": [
+          1
+        ]
+      },
+      {
+        "id": "ranking",
+        "url": "https://about.fb.com/news/2023/06/how-ai-ranks-content-on-facebook-and-instagram/",
+        "label": [
+          "Meta：AI 与个性化排序",
+          "Meta: AI and personalized ranking"
+        ],
+        "evidence_scope": "Personalization transparency and user influence.",
+        "section_numbers": [
+          4
+        ]
+      },
+      {
+        "id": "guidelines",
+        "url": "https://about.fb.com/news/2020/08/recommendation-guidelines/",
+        "label": [
+          "Meta：推荐资格指南",
+          "Meta: recommendation eligibility guidelines"
+        ],
+        "evidence_scope": "Recommendation eligibility is distinct from permitted publication.",
+        "section_numbers": [
+          5
+        ]
+      }
+    ],
+    "unknowns": [
+      "No private-account operation or live feature test.",
+      "No campaign performance measurement."
+    ],
+    "example_status": "Explicit hypothetical/editorial examples, not client results."
+  }
+]

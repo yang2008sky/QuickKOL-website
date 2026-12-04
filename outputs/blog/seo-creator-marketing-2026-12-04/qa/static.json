@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-04",
+  "article_html_pages": 26,
+  "results": [
+    {
+      "slug": "tiktok-trends-april-2026-creator-format-review",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "tiktok-trends-april-2026-creator-format-review",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "reels-hashtags-creator-topic-selection",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "reels-hashtags-creator-topic-selection",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-creator-account-partnership-tools",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-creator-account-partnership-tools",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-creation-tools-2025-creator-task-comparison",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-creation-tools-2025-creator-task-comparison",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "tiktok-text-to-speech-creator-script-review",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "tiktok-text-to-speech-creator-script-review",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "schedule-instagram-stories-creator-campaign",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "schedule-instagram-stories-creator-campaign",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "stan-store-creator-digital-product-partnerships",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "stan-store-creator-digital-product-partnerships",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-algorithm-updates-creator-evidence-review",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-algorithm-updates-creator-evidence-review",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "tiktok-green-screen-creator-explanation",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "tiktok-green-screen-creator-explanation",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-gif-stickers-creator-campaign",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 4,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-gif-stickers-creator-campaign",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 4,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-like-privacy-counts-and-friends-activity",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-like-privacy-counts-and-friends-activity",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-broadcast-channels-creator-partnerships",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-broadcast-channels-creator-partnerships",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-explore-creator-content-research",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-explore-creator-content-research",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    }
+  ],
+  "figurePreflight": {
+    "pass": 0,
+    "fail": 0,
+    "review": 60
+  }
+}

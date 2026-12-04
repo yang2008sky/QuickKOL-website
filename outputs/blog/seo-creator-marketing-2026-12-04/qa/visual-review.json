@@ -1,0 +1,722 @@
+{
+  "date": "2026-12-04",
+  "status": "passed",
+  "source_photographs_reviewed": 17,
+  "cover_count": 13,
+  "inline_photographs": 4,
+  "explanatory_text_inside_images": "none",
+  "public_ai_disclaimer": "none",
+  "cover_contact_sheets_reviewed": [
+    "qa/cover-review/list-1-en.png",
+    "qa/cover-review/list-2-en.png"
+  ],
+  "scope": "All selected source images and actual-order cover contact sheets; representative rendered page, table, figure and reading screenshots. Automated locale/device currentSrc checks are separate in browser.json.",
+  "representative_screenshots_reviewed": [
+    "instagram-like-privacy-counts-and-friends-activity-en-mobile.png",
+    "instagram-creator-account-partnership-tools-zh-mobile-table.png",
+    "schedule-instagram-stories-creator-campaign-en-mobile-figure.png",
+    "tiktok-trends-april-2026-creator-format-review-zh-desktop.png",
+    "instagram-algorithm-updates-creator-evidence-review-en-mobile-table.png",
+    "instagram-explore-creator-content-research-zh-mobile.png",
+    "instagram-gif-stickers-creator-campaign-en-desktop-figure.png",
+    "instagram-creation-tools-2025-creator-task-comparison-zh-mobile-figure.png",
+    "reading-en-1440.png",
+    "reading-zh-CN-390.png"
+  ],
+  "cover_revision": "Initial GIF close-up repurposed for inline explanation; wider illustration workshop composition used as cover.",
+  "heading_adjustments": 33,
+  "heading_body_and_evidence_unchanged": true,
+  "heading_audit": {
+    "width": 390,
+    "article_language_pages": 26,
+    "issues": []
+  },
+  "images": [
+    {
+      "slug": "tiktok-trends-april-2026-creator-format-review",
+      "path": "public/assets/blog/tiktok-trends-april-2026-creator-format-review.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "reels-hashtags-creator-topic-selection",
+      "path": "public/assets/blog/reels-hashtags-creator-topic-selection.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "instagram-creator-account-partnership-tools",
+      "path": "public/assets/blog/instagram-creator-account-partnership-tools.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "instagram-creation-tools-2025-creator-task-comparison",
+      "path": "public/assets/blog/instagram-creation-tools-2025-creator-task-comparison.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "tiktok-text-to-speech-creator-script-review",
+      "path": "public/assets/blog/tiktok-text-to-speech-creator-script-review.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "schedule-instagram-stories-creator-campaign",
+      "path": "public/assets/blog/schedule-instagram-stories-creator-campaign.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "stan-store-creator-digital-product-partnerships",
+      "path": "public/assets/blog/stan-store-creator-digital-product-partnerships.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "tiktok-green-screen-creator-explanation",
+      "path": "public/assets/blog/tiktok-green-screen-creator-explanation.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "instagram-gif-stickers-creator-campaign",
+      "path": "public/assets/blog/instagram-gif-stickers-creator-campaign.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "instagram-broadcast-channels-creator-partnerships",
+      "path": "public/assets/blog/instagram-broadcast-channels-creator-partnerships.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "instagram-algorithm-updates-creator-evidence-review",
+      "path": "public/assets/blog/instagram-algorithm-updates-creator-evidence-review.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "instagram-like-privacy-counts-and-friends-activity",
+      "path": "public/assets/blog/instagram-like-privacy-counts-and-friends-activity.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "instagram-explore-creator-content-research",
+      "path": "public/assets/blog/instagram-explore-creator-content-research.jpg",
+      "placement": "cover",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "tiktok-text-to-speech-creator-script-review-photo",
+      "path": "public/assets/blog/tiktok-text-to-speech-creator-script-review-photo.jpg",
+      "placement": "inline",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "schedule-instagram-stories-creator-campaign-photo",
+      "path": "public/assets/blog/schedule-instagram-stories-creator-campaign-photo.jpg",
+      "placement": "inline",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "instagram-creation-tools-2025-creator-task-comparison-photo",
+      "path": "public/assets/blog/instagram-creation-tools-2025-creator-task-comparison-photo.jpg",
+      "placement": "inline",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    },
+    {
+      "slug": "instagram-gif-stickers-creator-campaign-photo",
+      "path": "public/assets/blog/instagram-gif-stickers-creator-campaign-photo.jpg",
+      "placement": "inline",
+      "visible_text_mode": "no-text",
+      "task_relevance": "passed",
+      "raster_visual_review": "passed"
+    }
+  ],
+  "actual_locale_device_image_records": [
+    {
+      "page": "tiktok-trends-april-2026-creator-format-review",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-trends-april-2026-creator-format-review.jpg",
+      "alt": "穿复古外套的创作者在洗衣店面对三脚架手机拍摄",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-trends-april-2026-creator-format-review",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-trends-april-2026-creator-format-review.jpg",
+      "alt": "A creator in a vintage jacket records to a tripod phone in a laundromat",
+      "loaded": true
+    },
+    {
+      "page": "reels-hashtags-creator-topic-selection",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/reels-hashtags-creator-topic-selection.jpg",
+      "alt": "园艺创作者向手机镜头展示盆栽叶片背面",
+      "loaded": true
+    },
+    {
+      "page": "reels-hashtags-creator-topic-selection",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/reels-hashtags-creator-topic-selection.jpg",
+      "alt": "A gardening creator shows the underside of a potted plant leaf to a phone camera",
+      "loaded": true
+    },
+    {
+      "page": "instagram-creator-account-partnership-tools",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-creator-account-partnership-tools.jpg",
+      "alt": "户外摄影创作者在海岸步道架设相机",
+      "loaded": true
+    },
+    {
+      "page": "instagram-creator-account-partnership-tools",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-creator-account-partnership-tools.jpg",
+      "alt": "An outdoor photography creator sets up a camera beside a coastal path",
+      "loaded": true
+    },
+    {
+      "page": "instagram-creation-tools-2025-creator-task-comparison",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-creation-tools-2025-creator-task-comparison.jpg",
+      "alt": "剪辑人员在照片分镜旁使用数位屏",
+      "loaded": true
+    },
+    {
+      "page": "instagram-creation-tools-2025-creator-task-comparison",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-creation-tools-2025-creator-task-comparison-photo.jpg",
+      "alt": "创作者把手放在椅子扶手上，竖向手机准备记录动作",
+      "loaded": true
+    },
+    {
+      "page": "instagram-creation-tools-2025-creator-task-comparison",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-creation-tools-2025-creator-task-comparison.jpg",
+      "alt": "An editor uses a pen display beside photographic storyboards",
+      "loaded": true
+    },
+    {
+      "page": "instagram-creation-tools-2025-creator-task-comparison",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-creation-tools-2025-creator-task-comparison-photo.jpg",
+      "alt": "A creator rests a hand on a chair armrest beside a vertically positioned recording phone",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-text-to-speech-creator-script-review",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-text-to-speech-creator-script-review.jpg",
+      "alt": "骑行创作者戴耳机在场馆看台试听手机中的作品",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-text-to-speech-creator-script-review",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-text-to-speech-creator-script-review-photo.jpg",
+      "alt": "创作者演示车架包开口，旁边的固定手机准备拍摄",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-text-to-speech-creator-script-review",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-text-to-speech-creator-script-review.jpg",
+      "alt": "A cycling creator listens to a phone draft through headphones beside a velodrome",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-text-to-speech-creator-script-review",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-text-to-speech-creator-script-review-photo.jpg",
+      "alt": "A creator demonstrates a frame-bag opening beside a fixed recording phone",
+      "loaded": true
+    },
+    {
+      "page": "schedule-instagram-stories-creator-campaign",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/schedule-instagram-stories-creator-campaign.jpg",
+      "alt": "穿搭创作者在衣架与镜子旁查看手机",
+      "loaded": true
+    },
+    {
+      "page": "schedule-instagram-stories-creator-campaign",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/schedule-instagram-stories-creator-campaign-photo.jpg",
+      "alt": "穿搭创作者在竖向手机镜头前展示袖口细节",
+      "loaded": true
+    },
+    {
+      "page": "schedule-instagram-stories-creator-campaign",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/schedule-instagram-stories-creator-campaign.jpg",
+      "alt": "A fashion creator checks a phone beside a garment rail and mirror",
+      "loaded": true
+    },
+    {
+      "page": "schedule-instagram-stories-creator-campaign",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/schedule-instagram-stories-creator-campaign-photo.jpg",
+      "alt": "A fashion creator shows a cuff detail to a vertically positioned phone camera",
+      "loaded": true
+    },
+    {
+      "page": "stan-store-creator-digital-product-partnerships",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/stan-store-creator-digital-product-partnerships.jpg",
+      "alt": "陶艺创作者在手机镜头前演示塑形动作",
+      "loaded": true
+    },
+    {
+      "page": "stan-store-creator-digital-product-partnerships",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/stan-store-creator-digital-product-partnerships.jpg",
+      "alt": "A ceramics creator demonstrates shaping at a wheel in front of a phone camera",
+      "loaded": true
+    },
+    {
+      "page": "instagram-algorithm-updates-creator-evidence-review",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-algorithm-updates-creator-evidence-review.jpg",
+      "alt": "创作者在市集拍摄面包制作过程",
+      "loaded": true
+    },
+    {
+      "page": "instagram-algorithm-updates-creator-evidence-review",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-algorithm-updates-creator-evidence-review.jpg",
+      "alt": "A creator films bread preparation at an outdoor market",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-green-screen-creator-explanation",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-green-screen-creator-explanation.jpg",
+      "alt": "食品创作者在拍摄现场面向手机解释并指向身旁区域",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-green-screen-creator-explanation",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-green-screen-creator-explanation.jpg",
+      "alt": "A food creator records an explanation while gesturing beside a phone camera",
+      "loaded": true
+    },
+    {
+      "page": "instagram-gif-stickers-creator-campaign",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-gif-stickers-creator-campaign.jpg",
+      "alt": "插画创作者在固定手机下调整纸叶动画的位置",
+      "loaded": true
+    },
+    {
+      "page": "instagram-gif-stickers-creator-campaign",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-gif-stickers-creator-campaign-photo.jpg",
+      "alt": "插画创作者在固定手机下逐次调整纸叶位置",
+      "loaded": true
+    },
+    {
+      "page": "instagram-gif-stickers-creator-campaign",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-gif-stickers-creator-campaign.jpg",
+      "alt": "An illustrator arranges paper leaves beneath a fixed recording phone",
+      "loaded": true
+    },
+    {
+      "page": "instagram-gif-stickers-creator-campaign",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-gif-stickers-creator-campaign-photo.jpg",
+      "alt": "An illustrator adjusts paper-leaf positions beneath a fixed phone",
+      "loaded": true
+    },
+    {
+      "page": "instagram-like-privacy-counts-and-friends-activity",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-like-privacy-counts-and-friends-activity.jpg",
+      "alt": "创作者在夜间列车里查看自己的手机",
+      "loaded": true
+    },
+    {
+      "page": "instagram-like-privacy-counts-and-friends-activity",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-like-privacy-counts-and-friends-activity.jpg",
+      "alt": "A creator checks her phone on a night train",
+      "loaded": true
+    },
+    {
+      "page": "instagram-broadcast-channels-creator-partnerships",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-broadcast-channels-creator-partnerships.jpg",
+      "alt": "舞蹈创作者在空剧场舞台边录制手机语音",
+      "loaded": true
+    },
+    {
+      "page": "instagram-broadcast-channels-creator-partnerships",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-broadcast-channels-creator-partnerships.jpg",
+      "alt": "A dance creator records a voice note at the edge of an empty theatre stage",
+      "loaded": true
+    },
+    {
+      "page": "instagram-explore-creator-content-research",
+      "locale": "zh",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-explore-creator-content-research.jpg",
+      "alt": "内容策划者在摄影展厅查看不同创作场景的照片",
+      "loaded": true
+    },
+    {
+      "page": "instagram-explore-creator-content-research",
+      "locale": "en",
+      "device": "desktop",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-explore-creator-content-research.jpg",
+      "alt": "An editor reviews photographs of creator work in an exhibition gallery",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-trends-april-2026-creator-format-review",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-trends-april-2026-creator-format-review.jpg",
+      "alt": "穿复古外套的创作者在洗衣店面对三脚架手机拍摄",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-trends-april-2026-creator-format-review",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-trends-april-2026-creator-format-review.jpg",
+      "alt": "A creator in a vintage jacket records to a tripod phone in a laundromat",
+      "loaded": true
+    },
+    {
+      "page": "reels-hashtags-creator-topic-selection",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/reels-hashtags-creator-topic-selection.jpg",
+      "alt": "园艺创作者向手机镜头展示盆栽叶片背面",
+      "loaded": true
+    },
+    {
+      "page": "reels-hashtags-creator-topic-selection",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/reels-hashtags-creator-topic-selection.jpg",
+      "alt": "A gardening creator shows the underside of a potted plant leaf to a phone camera",
+      "loaded": true
+    },
+    {
+      "page": "instagram-creator-account-partnership-tools",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-creator-account-partnership-tools.jpg",
+      "alt": "户外摄影创作者在海岸步道架设相机",
+      "loaded": true
+    },
+    {
+      "page": "instagram-creator-account-partnership-tools",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-creator-account-partnership-tools.jpg",
+      "alt": "An outdoor photography creator sets up a camera beside a coastal path",
+      "loaded": true
+    },
+    {
+      "page": "instagram-creation-tools-2025-creator-task-comparison",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-creation-tools-2025-creator-task-comparison.jpg",
+      "alt": "剪辑人员在照片分镜旁使用数位屏",
+      "loaded": true
+    },
+    {
+      "page": "instagram-creation-tools-2025-creator-task-comparison",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-creation-tools-2025-creator-task-comparison-photo.jpg",
+      "alt": "创作者把手放在椅子扶手上，竖向手机准备记录动作",
+      "loaded": true
+    },
+    {
+      "page": "instagram-creation-tools-2025-creator-task-comparison",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-creation-tools-2025-creator-task-comparison.jpg",
+      "alt": "An editor uses a pen display beside photographic storyboards",
+      "loaded": true
+    },
+    {
+      "page": "instagram-creation-tools-2025-creator-task-comparison",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-creation-tools-2025-creator-task-comparison-photo.jpg",
+      "alt": "A creator rests a hand on a chair armrest beside a vertically positioned recording phone",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-text-to-speech-creator-script-review",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-text-to-speech-creator-script-review.jpg",
+      "alt": "骑行创作者戴耳机在场馆看台试听手机中的作品",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-text-to-speech-creator-script-review",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-text-to-speech-creator-script-review-photo.jpg",
+      "alt": "创作者演示车架包开口，旁边的固定手机准备拍摄",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-text-to-speech-creator-script-review",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-text-to-speech-creator-script-review.jpg",
+      "alt": "A cycling creator listens to a phone draft through headphones beside a velodrome",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-text-to-speech-creator-script-review",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-text-to-speech-creator-script-review-photo.jpg",
+      "alt": "A creator demonstrates a frame-bag opening beside a fixed recording phone",
+      "loaded": true
+    },
+    {
+      "page": "schedule-instagram-stories-creator-campaign",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/schedule-instagram-stories-creator-campaign.jpg",
+      "alt": "穿搭创作者在衣架与镜子旁查看手机",
+      "loaded": true
+    },
+    {
+      "page": "schedule-instagram-stories-creator-campaign",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/schedule-instagram-stories-creator-campaign-photo.jpg",
+      "alt": "穿搭创作者在竖向手机镜头前展示袖口细节",
+      "loaded": true
+    },
+    {
+      "page": "schedule-instagram-stories-creator-campaign",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/schedule-instagram-stories-creator-campaign.jpg",
+      "alt": "A fashion creator checks a phone beside a garment rail and mirror",
+      "loaded": true
+    },
+    {
+      "page": "schedule-instagram-stories-creator-campaign",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/schedule-instagram-stories-creator-campaign-photo.jpg",
+      "alt": "A fashion creator shows a cuff detail to a vertically positioned phone camera",
+      "loaded": true
+    },
+    {
+      "page": "stan-store-creator-digital-product-partnerships",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/stan-store-creator-digital-product-partnerships.jpg",
+      "alt": "陶艺创作者在手机镜头前演示塑形动作",
+      "loaded": true
+    },
+    {
+      "page": "stan-store-creator-digital-product-partnerships",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/stan-store-creator-digital-product-partnerships.jpg",
+      "alt": "A ceramics creator demonstrates shaping at a wheel in front of a phone camera",
+      "loaded": true
+    },
+    {
+      "page": "instagram-algorithm-updates-creator-evidence-review",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-algorithm-updates-creator-evidence-review.jpg",
+      "alt": "创作者在市集拍摄面包制作过程",
+      "loaded": true
+    },
+    {
+      "page": "instagram-algorithm-updates-creator-evidence-review",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-algorithm-updates-creator-evidence-review.jpg",
+      "alt": "A creator films bread preparation at an outdoor market",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-green-screen-creator-explanation",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-green-screen-creator-explanation.jpg",
+      "alt": "食品创作者在拍摄现场面向手机解释并指向身旁区域",
+      "loaded": true
+    },
+    {
+      "page": "tiktok-green-screen-creator-explanation",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/tiktok-green-screen-creator-explanation.jpg",
+      "alt": "A food creator records an explanation while gesturing beside a phone camera",
+      "loaded": true
+    },
+    {
+      "page": "instagram-gif-stickers-creator-campaign",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-gif-stickers-creator-campaign.jpg",
+      "alt": "插画创作者在固定手机下调整纸叶动画的位置",
+      "loaded": true
+    },
+    {
+      "page": "instagram-gif-stickers-creator-campaign",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-gif-stickers-creator-campaign-photo.jpg",
+      "alt": "插画创作者在固定手机下逐次调整纸叶位置",
+      "loaded": true
+    },
+    {
+      "page": "instagram-gif-stickers-creator-campaign",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-gif-stickers-creator-campaign.jpg",
+      "alt": "An illustrator arranges paper leaves beneath a fixed recording phone",
+      "loaded": true
+    },
+    {
+      "page": "instagram-gif-stickers-creator-campaign",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-gif-stickers-creator-campaign-photo.jpg",
+      "alt": "An illustrator adjusts paper-leaf positions beneath a fixed phone",
+      "loaded": true
+    },
+    {
+      "page": "instagram-like-privacy-counts-and-friends-activity",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-like-privacy-counts-and-friends-activity.jpg",
+      "alt": "创作者在夜间列车里查看自己的手机",
+      "loaded": true
+    },
+    {
+      "page": "instagram-like-privacy-counts-and-friends-activity",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-like-privacy-counts-and-friends-activity.jpg",
+      "alt": "A creator checks her phone on a night train",
+      "loaded": true
+    },
+    {
+      "page": "instagram-broadcast-channels-creator-partnerships",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-broadcast-channels-creator-partnerships.jpg",
+      "alt": "舞蹈创作者在空剧场舞台边录制手机语音",
+      "loaded": true
+    },
+    {
+      "page": "instagram-broadcast-channels-creator-partnerships",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-broadcast-channels-creator-partnerships.jpg",
+      "alt": "A dance creator records a voice note at the edge of an empty theatre stage",
+      "loaded": true
+    },
+    {
+      "page": "instagram-explore-creator-content-research",
+      "locale": "zh",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-explore-creator-content-research.jpg",
+      "alt": "内容策划者在摄影展厅查看不同创作场景的照片",
+      "loaded": true
+    },
+    {
+      "page": "instagram-explore-creator-content-research",
+      "locale": "en",
+      "device": "mobile",
+      "currentSrc": "http://127.0.0.1:5174/assets/blog/instagram-explore-creator-content-research.jpg",
+      "alt": "An editor reviews photographs of creator work in an exhibition gallery",
+      "loaded": true
+    }
+  ],
+  "final_heading_examples_reviewed": [
+    "qa/screens/instagram-gif-stickers-creator-campaign-en-mobile.png",
+    "qa/screens/reading-zh-CN-390.png"
+  ]
+}
