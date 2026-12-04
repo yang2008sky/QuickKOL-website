@@ -1436,5 +1436,70 @@ export const localizedBlogArticles = [
     "slug": "influencer-agency-client-representation-model",
     "date": "2026-11-03",
     "topic": "outreach"
+  },
+  {
+    "slug": "influencer-marketing-platforms-capability-matrix",
+    "date": "2026-10-21",
+    "topic": "commercial"
+  },
+  {
+    "slug": "tiktok-trends-regional-research-log",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "influencer-marketing-services-modular-brief",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "affiliate-tracking-saas-trends-change-evidence",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "youtube-analytics-sponsored-content-cohorts",
+    "date": "2026-10-30",
+    "topic": "analytics"
+  },
+  {
+    "slug": "beauty-brand-instagram-engagement-2025-report-scope",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "step-by-step-campaign-tracking-evidence-log",
+    "date": "2026-10-30",
+    "topic": "analytics"
+  },
+  {
+    "slug": "influencer-discount-codes-offer-attribution",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "top-fitness-influencers-content-shortlist",
+    "date": "2026-10-21",
+    "topic": "discovery"
+  },
+  {
+    "slug": "tiktok-analytics-creative-review-windows",
+    "date": "2026-10-30",
+    "topic": "analytics"
+  },
+  {
+    "slug": "influencer-marketing-news-dated-change-log",
+    "date": "2026-10-30",
+    "topic": "campaign"
+  },
+  {
+    "slug": "affiliate-marketing-companies-commercial-roles",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "tiktok-influencers-three-part-series",
+    "date": "2026-10-30",
+    "topic": "campaign"
   }
 ];
