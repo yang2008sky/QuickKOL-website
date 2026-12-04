@@ -1136,5 +1136,155 @@ export const localizedBlogArticles = [
     "slug": "what-does-influencer-mean-trust-context",
     "date": "2026-11-03",
     "topic": "discovery"
+  },
+  {
+    "slug": "influencer-search-tool-reproducible-queries",
+    "date": "2026-10-15",
+    "topic": "discovery"
+  },
+  {
+    "slug": "influencer-finder-tool-account-identity",
+    "date": "2026-10-15",
+    "topic": "discovery"
+  },
+  {
+    "slug": "foodies-singapore-brand-collaborations",
+    "date": "2026-10-21",
+    "topic": "discovery"
+  },
+  {
+    "slug": "tiktok-engagement-rate-calculator-by-views",
+    "date": "2026-10-22",
+    "topic": "analytics"
+  },
+  {
+    "slug": "female-fitness-influencers-strength-and-coaching",
+    "date": "2026-10-22",
+    "topic": "discovery"
+  },
+  {
+    "slug": "find-fitness-influencers-instagram-subniche-queries",
+    "date": "2026-10-22",
+    "topic": "discovery"
+  },
+  {
+    "slug": "socialsnowball-software-features-verification",
+    "date": "2026-10-22",
+    "topic": "commercial"
+  },
+  {
+    "slug": "instagram-follower-check-minimum-evidence-request",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "instagram-engagement-rate-format-matched-definition",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "influencer-marketing-examples-documented-mechanisms",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "micro-influencers-complementary-evidence-portfolio",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "social-media-collaboration-multi-party-approval",
+    "date": "2026-10-23",
+    "topic": "campaign"
+  },
+  {
+    "slug": "free-instagram-influencer-follower-range-workbook",
+    "date": "2026-10-23",
+    "topic": "discovery"
+  },
+  {
+    "slug": "instagram-fake-follower-check-sampling-rule",
+    "date": "2026-10-23",
+    "topic": "analytics"
+  },
+  {
+    "slug": "instagram-analytics-format-decision-matrix",
+    "date": "2026-10-30",
+    "topic": "analytics"
+  },
+  {
+    "slug": "influencers-continuity-replacement-plan",
+    "date": "2026-10-30",
+    "topic": "campaign"
+  },
+  {
+    "slug": "tiktok-trends-response-calendar",
+    "date": "2026-10-30",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-marketing-operating-model",
+    "date": "2026-10-30",
+    "topic": "campaign"
+  },
+  {
+    "slug": "ugc-creator-product-demonstration-commission",
+    "date": "2026-10-30",
+    "topic": "commercial"
+  },
+  {
+    "slug": "entrepreneurship-micro-influencers-instagram-au-verification",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "what-is-a-media-kit-brand-review",
+    "date": "2026-10-30",
+    "topic": "outreach"
+  },
+  {
+    "slug": "top-eco-friendly-influencers-repair-reuse",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "top-beauty-influencers-claims-review",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "key-opinion-leader-expert-contribution-review",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "what-is-a-brand-ambassador-representation-boundaries",
+    "date": "2026-10-30",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-definition-research-classification",
+    "date": "2026-10-30",
+    "topic": "discovery"
+  },
+  {
+    "slug": "influencer-marketing-agency-service-acceptance",
+    "date": "2026-10-30",
+    "topic": "commercial"
+  },
+  {
+    "slug": "ugc-content-customer-contribution-intake",
+    "date": "2026-10-30",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-analytics-tools-data-stack",
+    "date": "2026-10-15",
+    "topic": "analytics"
+  },
+  {
+    "slug": "tiktok-user-finder-account-search",
+    "date": "2026-10-21",
+    "topic": "discovery"
   }
 ];
