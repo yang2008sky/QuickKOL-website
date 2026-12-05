@@ -14,8 +14,9 @@
     "source_count": 3,
     "length_reason": "Focused reference or documented product-task comparison; 900–1200 English body words; avoids padding into a general strategy guide.",
     "status": "github-handoff-awaiting-owner-integration",
-    "githubUploaded": false,
-    "githubUploadAuthorized": true
+    "githubUploaded": true,
+    "githubUploadAuthorized": true,
+    "githubContentCommit": "4c143d9f615150c28cb47439bd4a7f54cbcfe0a0"
   },
   {
     "input_id": 5,
@@ -32,8 +33,9 @@
     "source_count": 3,
     "length_reason": "Focused reference or documented product-task comparison; 900–1200 English body words; avoids padding into a general strategy guide.",
     "status": "github-handoff-awaiting-owner-integration",
-    "githubUploaded": false,
-    "githubUploadAuthorized": true
+    "githubUploaded": true,
+    "githubUploadAuthorized": true,
+    "githubContentCommit": "4c143d9f615150c28cb47439bd4a7f54cbcfe0a0"
   },
   {
     "input_id": 9,
@@ -50,8 +52,9 @@
     "source_count": 3,
     "length_reason": "Focused reference or documented product-task comparison; 900–1200 English body words; avoids padding into a general strategy guide.",
     "status": "github-handoff-awaiting-owner-integration",
-    "githubUploaded": false,
-    "githubUploadAuthorized": true
+    "githubUploaded": true,
+    "githubUploadAuthorized": true,
+    "githubContentCommit": "4c143d9f615150c28cb47439bd4a7f54cbcfe0a0"
   },
   {
     "input_id": 16,
@@ -68,8 +71,9 @@
     "source_count": 6,
     "length_reason": "Three bounded named creator examples with original work and selection analysis; 900–1300 English body words.",
     "status": "github-handoff-awaiting-owner-integration",
-    "githubUploaded": false,
-    "githubUploadAuthorized": true
+    "githubUploaded": true,
+    "githubUploadAuthorized": true,
+    "githubContentCommit": "4c143d9f615150c28cb47439bd4a7f54cbcfe0a0"
   },
   {
     "input_id": 20,
@@ -86,8 +90,9 @@
     "source_count": 2,
     "length_reason": "Focused reference or documented product-task comparison; 900–1200 English body words; avoids padding into a general strategy guide.",
     "status": "github-handoff-awaiting-owner-integration",
-    "githubUploaded": false,
-    "githubUploadAuthorized": true
+    "githubUploaded": true,
+    "githubUploadAuthorized": true,
+    "githubContentCommit": "4c143d9f615150c28cb47439bd4a7f54cbcfe0a0"
   },
   {
     "input_id": 21,
@@ -104,8 +109,9 @@
     "source_count": 4,
     "length_reason": "Substantive educational guide; 1500–2000 English body words.",
     "status": "github-handoff-awaiting-owner-integration",
-    "githubUploaded": false,
-    "githubUploadAuthorized": true
+    "githubUploaded": true,
+    "githubUploadAuthorized": true,
+    "githubContentCommit": "4c143d9f615150c28cb47439bd4a7f54cbcfe0a0"
   },
   {
     "input_id": 23,
@@ -122,8 +128,9 @@
     "source_count": 6,
     "length_reason": "Three bounded named creator examples with original work and selection analysis; 900–1300 English body words.",
     "status": "github-handoff-awaiting-owner-integration",
-    "githubUploaded": false,
-    "githubUploadAuthorized": true
+    "githubUploaded": true,
+    "githubUploadAuthorized": true,
+    "githubContentCommit": "4c143d9f615150c28cb47439bd4a7f54cbcfe0a0"
   },
   {
     "input_id": 28,
@@ -140,7 +147,8 @@
     "source_count": 6,
     "length_reason": "Three bounded named creator examples with original work and selection analysis; 900–1300 English body words.",
     "status": "github-handoff-awaiting-owner-integration",
-    "githubUploaded": false,
-    "githubUploadAuthorized": true
+    "githubUploaded": true,
+    "githubUploadAuthorized": true,
+    "githubContentCommit": "4c143d9f615150c28cb47439bd4a7f54cbcfe0a0"
   }
 ]
