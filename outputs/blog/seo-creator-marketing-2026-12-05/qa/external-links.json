@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-05",
+  "results": [
+    {
+      "url": "https://about.fb.com/news/2023/10/manage-your-information-across-apps/",
+      "status": 200,
+      "finalUrl": "https://about.fb.com/news/2023/10/manage-your-information-across-apps/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://about.fb.com/news/2022/03/two-new-ways-to-control-your-instagram-feed/",
+      "status": 200,
+      "finalUrl": "https://about.fb.com/news/2022/03/two-new-ways-to-control-your-instagram-feed/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://about.fb.com/news/2021/07/keeping-instagram-safe-and-secure/",
+      "status": 200,
+      "finalUrl": "https://about.fb.com/news/2021/07/keeping-instagram-safe-and-secure/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://www.semrush.com/kb/619-configuring-social-tracker",
+      "status": 200,
+      "finalUrl": "https://www.semrush.com/kb/619-configuring-social-tracker",
+      "category": "reachable"
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/9314486?hl=en",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/insights/overview",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://help.twitch.tv/s/article/creator-dashboard?language=en_US",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://dev.twitch.tv/docs/api/reference/channels/#get-channel-followers",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://dev.twitch.tv/docs/api/reference/",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://blog.youtube/creator-and-artist-stories/crownandglory-5-questions-jazzyguns/",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCYLHs-NR2le96KKqXofUOXg",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=89i6C--HcHI",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCzTlXb7ivVzuFlugVCv3Kvg",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nReCQmGEJno",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/154235?hl=en",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://www.heepsy.com/pricing",
+      "status": 403,
+      "finalUrl": "https://www.heepsy.com/pricing",
+      "category": "restricted-or-non-success"
+    },
+    {
+      "url": "https://help.heepsy.com/",
+      "status": 200,
+      "finalUrl": "https://help.heepsy.com/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://help.bandlab.com/hc/en-us/articles/36964545735193-Identifying-Suspicious-Activity",
+      "status": 403,
+      "finalUrl": "https://help.bandlab.com/hc/en-us/articles/36964545735193-Identifying-Suspicious-Activity",
+      "category": "restricted-or-non-success"
+    },
+    {
+      "url": "https://help.bandlab.com/hc/en-us/articles/52792020449689-Spam",
+      "status": 403,
+      "finalUrl": "https://help.bandlab.com/hc/en-us/articles/52792020449689-Spam",
+      "category": "restricted-or-non-success"
+    },
+    {
+      "url": "https://bandlabtechnologies.com/policies/bandlab-terms-of-use/",
+      "status": 200,
+      "finalUrl": "https://bandlabtechnologies.com/policies/bandlab-terms-of-use/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://help.bandlab.com/hc/en-us/articles/115002946973-How-to-Report-Content-or-Users",
+      "status": 403,
+      "finalUrl": "https://help.bandlab.com/hc/en-us/articles/115002946973-How-to-Report-Content-or-Users",
+      "category": "restricted-or-non-success"
+    },
+    {
+      "url": "https://chefmichaelsmith.com/michael/",
+      "status": 200,
+      "finalUrl": "https://chefmichaelsmith.com/michael/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://chefmichaelsmith.com/recipe/smoked-salmon-chowder/",
+      "status": 200,
+      "finalUrl": "https://chefmichaelsmith.com/recipe/smoked-salmon-chowder/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://annaolson.ca/about-anna/",
+      "status": 200,
+      "finalUrl": "https://annaolson.ca/about-anna/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://annaolson.ca/project/classic-chocolate-chip-cookies/",
+      "status": 200,
+      "finalUrl": "https://annaolson.ca/project/classic-chocolate-chip-cookies/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://www.landfood.ubc.ca/alumni-spotlight-pailin-chongchitnant/",
+      "status": 200,
+      "finalUrl": "https://www.landfood.ubc.ca/alumni-spotlight-pailin-chongchitnant/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://hot-thai-kitchen.com/best-pad-thai/",
+      "status": 403,
+      "finalUrl": "https://hot-thai-kitchen.com/best-pad-thai/",
+      "category": "restricted-or-non-success"
+    },
+    {
+      "url": "https://www.youtube.com/@MarekDrives",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=BuyZDQh9rjo",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=a3-KvnpU8Lw",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCCY4fePCsrmoP7zib9KhvBA",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=JE9v7jpqvVk",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://uokik.gov.pl/en/influencer-marketing",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    }
+  ],
+  "note": "HTTP reachability is separate from source fact review; 403,429 and timeouts do not establish a broken page.",
+  "fixes": [
+    {
+      "removed": "https://intercom.help/heepsy/en/articles/11792120-what-is-included-in-search-results-exports",
+      "reason": "404",
+      "replacement": "https://www.heepsy.com/pricing",
+      "validation": "Final static HTML and four browser variants checked"
+    }
+  ]
+}
