@@ -1,10 +1,8 @@
-# 2026-12-07：50个关键词审阅表
+# 2026-12-07：22篇双语博客统一审阅表
 
-50个原词按最新Skill核对搜索意图及773篇已有文章后：新增12篇双语稿，1个相关词同页覆盖，37个输入词映射已有文章。不是50篇新增文章。全部围绕达人营销；旧页面保留原文与URL，没有合并、重定向或重写旧稿。
+今天全部22篇新增双语文章集中在本文件夹，44份稿件、22张摄影封面、6张正文照片、7个原生表格。一个内容模块、一个交付目录；负责人只需使用本包。原80个关键词输入全部保留顺序，其中22个新增、1个相关词同页覆盖、57个使用既有文章；不是80篇新增。正文和资源未因整理而改写。
 
-12张人物工作场景摄影封面、3张正文任务照片，无矢量封面或简单步骤图。中英文共用无文字照片，分别使用对应语言的alt与图注。3篇实操指南为1500–2000英文正文词；9篇范围明确的定义、比较或新闻/查询参考为900–1200词；中文保留等效事实、步骤与例子。每篇准确词数及篇幅理由见manifest.json。
-
-当前只在独立本地5174预览，已获GitHub交接授权，实际提交见回执，尚未正式部署。新稿已排在列表前面，日期为2026年12月7日。
+已交付固定seo-blog，尚未正式接入、合并或部署。独立中文预览：http://127.0.0.1:5174/zh/blog/；英文预览：http://127.0.0.1:5174/blog/。本地旧模块用于既有预览，不重复接入。
 
 | 序号 | 原关键词 | 处理 | 中文预览 | 英文预览 | 理由 |
 |---|---|---|---|---|---|
@@ -58,14 +56,35 @@
 | 48 | how do i get followers on instagram | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/instagram-followers-profile-content-pilot/) | [打开](http://127.0.0.1:5174/blog/instagram-followers-profile-content-pilot/) | 已有页面回答相同核心任务；保留原URL，不重复建页。 |
 | 49 | social media occupations | 新增 | [打开](http://127.0.0.1:5174/zh/blog/social-media-occupations-creator-team-roles/) | [打开](http://127.0.0.1:5174/blog/social-media-occupations-creator-team-roles/) | 角色对照：研究、制片、社区、公关、分析，具体交付与交接，不编全球工资均值。 |
 | 50 | make a youtube channel | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/make-youtube-channel-creator-account-continuity/) | [打开](http://127.0.0.1:5174/blog/make-youtube-channel-creator-account-continuity/) | 已有页面回答相同核心任务；保留原URL，不重复建页。 |
+| 51 | how to promote your youtube channel | 新增 | [打开](http://127.0.0.1:5174/zh/blog/promote-youtube-channel-creator-distribution-plan/) | [打开](http://127.0.0.1:5174/blog/promote-youtube-channel-creator-distribution-plan/) | 自然引流、相关系列入口与YouTube Promote付费路线分开，新增可执行推广指南。 |
+| 52 | how to get more likes and followers on instagram | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/instagram-followers-profile-content-pilot/) | [打开](http://127.0.0.1:5174/blog/instagram-followers-profile-content-pilot/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 53 | how do i get more followers on instagram | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/instagram-followers-profile-content-pilot/) | [打开](http://127.0.0.1:5174/blog/instagram-followers-profile-content-pilot/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 54 | how to schedule tiktok posts | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/tiktok-scheduled-creator-content-release-gates/) | [打开](http://127.0.0.1:5174/blog/tiktok-scheduled-creator-content-release-gates/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 55 | explorepage instagram | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/instagram-explore-creator-content-research/) | [打开](http://127.0.0.1:5174/blog/instagram-explore-creator-content-research/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 56 | how do i create a new youtube channel | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/create-youtube-channel-collaboration-launch-check/) | [打开](http://127.0.0.1:5174/blog/create-youtube-channel-collaboration-launch-check/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 57 | facebook header size | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/facebook-page-cover-photo-dimensions-crop/) | [打开](http://127.0.0.1:5174/blog/facebook-page-cover-photo-dimensions-crop/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 58 | brand 24 | 新增 | [打开](http://127.0.0.1:5174/zh/blog/brand24-creator-mention-research-reference/) | [打开](http://127.0.0.1:5174/blog/brand24-creator-mention-research-reference/) | 品牌提及监测产品的项目、来源和费用口径，与已有Brandwatch询价/AI监测不同。 |
+| 59 | can you see instagram stories from desktop | 新增 | [打开](http://127.0.0.1:5174/zh/blog/instagram-stories-desktop-creator-review/) | [打开](http://127.0.0.1:5174/blog/instagram-stories-desktop-creator-review/) | 桌面查看Story的官方路径、可见性和合作审核；不写匿名绕过教程。 |
+| 60 | how to schedule a facebook post | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/facebook-creator-schedule-change-dependencies/) | [打开](http://127.0.0.1:5174/blog/facebook-creator-schedule-change-dependencies/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 61 | twitter handle | 新增 | [打开](http://127.0.0.1:5174/zh/blog/twitter-handle-creator-identity-reference/) | [打开](http://127.0.0.1:5174/blog/twitter-handle-creator-identity-reference/) | 用户名、显示名、URL与改名交接，避免达人身份错认。 |
+| 62 | linkedin ad manager | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/linkedin-ads-manager-thought-leader-review/) | [打开](http://127.0.0.1:5174/blog/linkedin-ads-manager-thought-leader-review/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 63 | google profile business | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/google-business-profile-creator-location-proof/) | [打开](http://127.0.0.1:5174/blog/google-business-profile-creator-location-proof/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 64 | reddit meaning | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/what-is-reddit-brand-community-context/) | [打开](http://127.0.0.1:5174/blog/what-is-reddit-brand-community-context/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 65 | can you schedule posts on facebook | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/facebook-creator-schedule-change-dependencies/) | [打开](http://127.0.0.1:5174/blog/facebook-creator-schedule-change-dependencies/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 66 | how to dm on x | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/twitter-dm-creator-business-enquiry/) | [打开](http://127.0.0.1:5174/blog/twitter-dm-creator-business-enquiry/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 67 | highlight on instagram story | 新增 | [打开](http://127.0.0.1:5174/zh/blog/instagram-story-highlights-partnership-maintenance/) | [打开](http://127.0.0.1:5174/blog/instagram-story-highlights-partnership-maintenance/) | Story存入Highlight与私有Archive的区别，保留与维护合作信息的具体操作。 |
+| 68 | get free followers on instagram for free | 已有教育稿 | [打开](http://127.0.0.1:5174/zh/blog/free-instagram-follower-offer-risk-triage/) | [打开](http://127.0.0.1:5174/blog/free-instagram-follower-offer-risk-triage/) | 已有免费涨粉风险教育稿，解释权限、虚假互动、数据失真与复核；不提供领取或刷量步骤。 |
+| 69 | instagram follow bot | 已有教育稿 | [打开](http://127.0.0.1:5174/zh/blog/instagram-bot-followers-signal-triangulation/) | [打开](http://127.0.0.1:5174/blog/instagram-bot-followers-signal-triangulation/) | 已有机器人粉丝教育稿，以异常信号交叉复核为主，不凭单一指标指控个人。 |
+| 70 | perfume beauty brand content strategy social media best practices | 新增 | [打开](http://127.0.0.1:5174/zh/blog/perfume-creator-content-scent-explanation-strategy/) | [打开](http://127.0.0.1:5174/blog/perfume-creator-content-scent-explanation-strategy/) | 完整香水内容策略：品牌香调、个人感受、可见作品与试香下一步，不写泛美妆模板。 |
+| 71 | tokbackup | 新增 | [打开](http://127.0.0.1:5174/zh/blog/tokbackup-creator-archive-scope-review/) | [打开](http://127.0.0.1:5174/blog/tokbackup-creator-archive-scope-review/) | 产品参考：备份创作者自有/获准作品、原件与可用范围，不把下载能力当作转载许可。 |
+| 72 | what is grin | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/grin-creator-product-program-task-fit/) | [打开](http://127.0.0.1:5174/blog/grin-creator-product-program-task-fit/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 73 | creator connections | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/amazon-creator-connections-campaign-economics/) | [打开](http://127.0.0.1:5174/blog/amazon-creator-connections-campaign-economics/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 74 | social ladder | 新增 | [打开](http://127.0.0.1:5174/zh/blog/socialladder-creator-ambassador-task-reference/) | [打开](http://127.0.0.1:5174/blog/socialladder-creator-ambassador-task-reference/) | 大使管理产品与具体任务/积分/奖励交接，不把积分等同销售。 |
+| 75 | phlanx | 新增 | [打开](http://127.0.0.1:5174/zh/blog/phlanx-engagement-calculator-creator-reference/) | [打开](http://127.0.0.1:5174/blog/phlanx-engagement-calculator-creator-reference/) | Phlanx官方页本次返回429，限定为历史公开报表的口径复核参考，不声称当前产品功能、价格或实测。 |
+| 76 | amazon following | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/amazon-following-profile-scope-check/) | [打开](http://127.0.0.1:5174/blog/amazon-following-profile-scope-check/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 77 | amazon creators | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/amazon-storefront-creator-brand-program-routes/) | [打开](http://127.0.0.1:5174/blog/amazon-storefront-creator-brand-program-routes/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 78 | amazon follow list | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/amazon-following-profile-scope-check/) | [打开](http://127.0.0.1:5174/blog/amazon-following-profile-scope-check/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
+| 79 | urban gardener | 新增 | [打开](http://127.0.0.1:5174/zh/blog/urban-gardening-creator-work-references/) | [打开](http://127.0.0.1:5174/blog/urban-gardening-creator-work-references/) | 以The Frenchie Gardener在Opinel、elho及Back Market的三项原始品牌内容作研究，明确对象与来源，不凑无依据达人名单。 |
+| 80 | how to remove a follower on ig | 已有覆盖 | [打开](http://127.0.0.1:5174/zh/blog/instagram-remove-follower-account-steps/) | [打开](http://127.0.0.1:5174/blog/instagram-remove-follower-account-steps/) | 已有页面回答相同核心任务，保留原URL与内容，不重复新增。 |
 
-addgramfollowers：未核实为唯一经营主体，以已有免费涨粉风险教育稿覆盖权限、虚假互动、数据失真及复核，不给领取步骤或指控个人/商家。此关键词映射不是新增一篇同名文章。
-
-instagram algorithm 2025 映射既有2025年10月回顾，范围是有日期的更新，不能称为全年所有算法变更。all time most popular youtube videos 使用有日期的历史里程碑页面，不是2026年12月实时排名。涉及LIVE、收益、价格与工具的旧稿保持原研究日期，本批不声称重新登录实测全部旧页面。
-
-Brandwatch没有取得私人报价或登录测试；当前官网另列Search Intelligence，不能把整个公司只描述为社交聆听。AI监测比较区分原始数据、AI回答提及、真实链接引用、推荐与流量；未执行额外模型监测。Facebook新闻限2026年10月13日公告，不承诺所有账号可用。安保示例限2025年英国SIA资料和受控演练，未建议为拍摄隐藏工作牌照。
-
-验收结果、限制与未执行事项见QA.md。用户已明确通知上传，此次交付固定seo-blog分支；负责人负责最终接入、审核、合并和部署。
-
-
-上传授权与资源归档更新：2026年12月7日用户已明确授权上传固定seo-blog。实际交付以包含本包的提交及github-upload-receipt.json为准；正式审核、接入、合并和部署由负责人执行。原始PNG、完整网页响应及截图保存在本地，远端只交付最终JPEG、结构化模块、稿件和验收记录。
+教育向输入保持权限风险、虚假互动、数据失真与交叉复核，不提供领取、刷量步骤或仅凭单一信号指控个人。已有目标页保留原研究日期。Phlanx是已有报告的口径解释，不能称现行工具实测；品牌和平台资料均保留原归属与适用范围。详细限制见QA.md与research/evidence-ledger.json。
