@@ -1,0 +1,904 @@
+[
+  {
+    "slug": "brand-affinity-creator-message-reference",
+    "checked_on": "2026-12-07",
+    "method": "Public first-party/authoritative documents and existing content inspected. Editorial scenarios and arithmetic explicitly hypothetical. No unperformed product tests, interviews or campaign results.",
+    "sources": [
+      {
+        "id": "arf",
+        "url": "https://thearf-org-unified-admin.s3.amazonaws.com/ARFReports/ARF_SocialCouncilFieldGuide_2021_09.pdf",
+        "label": [
+          "ARF：社媒衡量指南术语",
+          "ARF: social measurement glossary"
+        ],
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "好感与认知有什么不同",
+              "Affinity and awareness"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tracking",
+        "url": "https://www.qualtrics.com/articles/strategy-research/brand-tracking-guide/",
+        "label": [
+          "Qualtrics：品牌追踪",
+          "Qualtrics: brand tracking"
+        ],
+        "used_in_sections": [
+          {
+            "section": 3,
+            "heading": [
+              "怎样保留可比的调查",
+              "Keep survey conditions stable"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lift",
+        "url": "https://support.google.com/google-ads/answer/9049825?hl=en",
+        "label": [
+          "Google Ads：Brand Lift",
+          "Google Ads: Brand Lift"
+        ],
+        "used_in_sections": [
+          {
+            "section": 5,
+            "heading": [
+              "互动与提升研究怎样使用",
+              "Interaction and lift studies"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "品牌健康追踪指南",
+          "brand-health tracking guide"
+        ],
+        "url": "/blog/brand-health-creator-message-associations/#answer"
+      },
+      {
+        "terms": [
+          "受众分析指南",
+          "audience-analysis guide"
+        ],
+        "url": "/blog/audience-analysis-creator-content-decision/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取方法资料。无客户调查或品牌提升实测，算例为假设；品牌亲和度与各平台互动指标分开解释。",
+      "Methods reviewed December 7, 2026. No client survey or lift test was conducted. Arithmetic is hypothetical; affinity and platform interaction remain separate measures."
+    ]
+  },
+  {
+    "slug": "social-platform-creator-payout-comparison",
+    "checked_on": "2026-12-07",
+    "method": "Public first-party/authoritative documents and existing content inspected. Editorial scenarios and arithmetic explicitly hypothetical. No unperformed product tests, interviews or campaign results.",
+    "sources": [
+      {
+        "id": "youtube",
+        "url": "https://support.google.com/youtube/answer/72902?hl=en",
+        "label": [
+          "YouTube：合作伙伴收益",
+          "YouTube: partner earnings"
+        ],
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "YouTube 的分成怎么读",
+              "Read YouTube’s shares"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tiktok",
+        "url": "https://newsroom.tiktok.com/introducing-the-new-creator-rewards-program/?lang=en",
+        "label": [
+          "TikTok：Creator Rewards 说明",
+          "TikTok: Creator Rewards announcement"
+        ],
+        "used_in_sections": [
+          {
+            "section": 3,
+            "heading": [
+              "TikTok 与 Facebook 的口径",
+              "TikTok and Facebook scope"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "facebook",
+        "url": "https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/amp/",
+        "label": [
+          "Meta：Facebook 创作者收益字段",
+          "Meta: Facebook creator-earnings fields"
+        ],
+        "used_in_sections": [
+          {
+            "section": 3,
+            "heading": [
+              "TikTok 与 Facebook 的口径",
+              "TikTok and Facebook scope"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "YouTube 收入与赞助范围说明",
+          "YouTube income and sponsorship guide"
+        ],
+        "url": "/blog/youtube-ad-revenue-sponsorship-scope/#answer"
+      },
+      {
+        "terms": [
+          "TikTok 奖励与赞助作品说明",
+          "TikTok rewards and sponsored-work guide"
+        ],
+        "url": "/blog/creator-rewards-sponsored-video-eligibility/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日核验公开资料。未读取任何个人收入或登录计划后台；有日期的公告不视为所有市场当前资格保证。算例不是实付费率。",
+      "Public material reviewed December 7, 2026. No personal earnings or program dashboard accessed. Dated announcements do not guarantee current eligibility in every market; arithmetic is not an actual payment rate."
+    ]
+  },
+  {
+    "slug": "luxury-fitness-brands-creator-positioning-examples",
+    "checked_on": "2026-12-07",
+    "method": "Public first-party/authoritative documents and existing content inspected. Editorial scenarios and arithmetic explicitly hypothetical. No unperformed product tests, interviews or campaign results.",
+    "sources": [
+      {
+        "id": "alo",
+        "url": "https://www.aloyoga.com/en-gb/blogs/alo-blog/alo-kendall",
+        "label": [
+          "Alo：ALO + KENDALL",
+          "Alo: ALO + KENDALL"
+        ],
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "Alo：生活方式如何进入画面",
+              "Alo: lifestyle in the frame"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lulu",
+        "url": "https://corporate.lululemon.com/newsroom/our-stories/2026/lululemon-brings-its-global-ambassador-community-together",
+        "label": [
+          "lululemon：2026大使峰会",
+          "lululemon: 2026 Ambassador Summit"
+        ],
+        "used_in_sections": [
+          {
+            "section": 3,
+            "heading": [
+              "lululemon：感受与社区",
+              "lululemon: community"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "agency",
+        "url": "https://www.space150.com/work/lululemon-social",
+        "label": [
+          "space150：lululemon 社交项目",
+          "space150: lululemon social work"
+        ],
+        "used_in_sections": [
+          {
+            "section": 3,
+            "heading": [
+              "lululemon：感受与社区",
+              "lululemon: community"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "已有运动服饰作品参考",
+          "sports-activewear reference guide"
+        ],
+        "url": "/blog/sports-activewear-brands-creator-reference-examples/#answer"
+      },
+      {
+        "terms": [
+          "合作使用范围指南",
+          "partnership usage-scope guide"
+        ],
+        "url": "/blog/influencer-content-licensing-paid-media-schedule/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取品牌原始页面与制作方项目记录。没有穿着测试、商业效果实测或招募确认；编辑场景与假设镜头清单不冒充这些品牌的真实新合作。",
+      "Original brand pages and the producer’s project record reviewed December 7, 2026. No garment test, campaign-effectiveness study or recruitment confirmation. Hypothetical shot lists are not actual new partnerships with these brands."
+    ]
+  },
+  {
+    "slug": "instagram-photo-likes-creator-visual-brief",
+    "checked_on": "2026-12-07",
+    "method": "Public first-party/authoritative documents and existing content inspected. Editorial scenarios and arithmetic explicitly hypothetical. No unperformed product tests, interviews or campaign results.",
+    "sources": [
+      {
+        "id": "ranking",
+        "url": "https://about.fb.com/news/2023/06/how-ai-ranks-content-on-facebook-and-instagram/",
+        "label": [
+          "Meta：排名系统说明",
+          "Meta: ranking systems explanation"
+        ],
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "平台解释与编辑判断分开",
+              "Separate ranking from craft"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ftc",
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "label": [
+          "FTC：达人商业关系披露",
+          "FTC: influencer relationship disclosures"
+        ],
+        "used_in_sections": [
+          {
+            "section": 5,
+            "heading": [
+              "说明文字与合作披露",
+              "Write the explanation"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "轮播简报指南",
+          "carousel-brief guide"
+        ],
+        "url": "/blog/instagram-carousels-kol-sequence-brief/#answer"
+      },
+      {
+        "terms": [
+          "Instagram 分析格式比较指南",
+          "Instagram format-analysis guide"
+        ],
+        "url": "/blog/instagram-analytics-format-decision-matrix/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取官方资料。拍摄任务、理解检查和数值均为编辑示例；未进行真实受众实验，不提供固定构图的点赞保证。",
+      "Official sources reviewed December 7, 2026. The brief, comprehension check and arithmetic are editorial examples. No audience experiment was conducted and no composition is guaranteed to increase likes."
+    ]
+  },
+  {
+    "slug": "brandwatch-pricing-creator-procurement-reference",
+    "checked_on": "2026-12-07",
+    "method": "Public first-party/authoritative documents and existing content inspected. Editorial scenarios and arithmetic explicitly hypothetical. No unperformed product tests, interviews or campaign results.",
+    "sources": [
+      {
+        "id": "plans",
+        "url": "https://www.brandwatch.com/plans/",
+        "label": [
+          "Brandwatch：方案",
+          "Brandwatch: plans"
+        ],
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "先确定产品范围",
+              "Choose the product scope"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "data",
+        "url": "https://www.brandwatch.com/datanetworks/",
+        "label": [
+          "Brandwatch：数据网络",
+          "Brandwatch: data networks"
+        ],
+        "used_in_sections": [
+          {
+            "section": 3,
+            "heading": [
+              "核对资料与支持入口",
+              "Check data and support"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "help",
+        "url": "https://www.brandwatch.com/help-center/",
+        "label": [
+          "Brandwatch：帮助与支持",
+          "Brandwatch: help and support"
+        ],
+        "used_in_sections": [
+          {
+            "section": 3,
+            "heading": [
+              "核对资料与支持入口",
+              "Check data and support"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "AI 品牌监测比较",
+          "AI brand-monitoring comparison"
+        ],
+        "url": "/blog/ai-brand-monitoring-creator-source-comparison/#answer"
+      },
+      {
+        "terms": [
+          "达人平台选择指南",
+          "influencer-platform selection guide"
+        ],
+        "url": "/blog/influencer-marketing-platforms-capability-matrix/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取官方公开入口。没有取得私人报价、采购账户或产品测试；费用算例为假设，实际金额与范围需由供应商书面确认。",
+      "Official public pages reviewed December 7, 2026. No private quote, purchasing account or product test was obtained. Cost arithmetic is hypothetical; actual price and scope require a written supplier proposal."
+    ]
+  },
+  {
+    "slug": "ai-brand-monitoring-creator-source-comparison",
+    "checked_on": "2026-12-07",
+    "method": "Public first-party/authoritative documents and existing content inspected. Editorial scenarios and arithmetic explicitly hypothetical. No unperformed product tests, interviews or campaign results.",
+    "sources": [
+      {
+        "id": "brandwatch",
+        "url": "https://www.brandwatch.com/datanetworks/",
+        "label": [
+          "Brandwatch：数据网络",
+          "Brandwatch: data networks"
+        ],
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "三条路线怎样比较",
+              "Compare three routes"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "semrush",
+        "url": "https://www.semrush.com/kb/1607-semrush-ai-visibility-data",
+        "label": [
+          "Semrush：AI 可见度数据来源",
+          "Semrush: AI visibility data sources"
+        ],
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "三条路线怎样比较",
+              "Compare three routes"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "alerts",
+        "url": "https://www.google.com/alerts",
+        "label": [
+          "Google Alerts",
+          "Google Alerts"
+        ],
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "三条路线怎样比较",
+              "Compare three routes"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "品牌监测纠错指南",
+          "brand-mention correction guide"
+        ],
+        "url": "/blog/brand-monitoring-creator-mention-corrections/#answer"
+      },
+      {
+        "terms": [
+          "Brandwatch 询价参考",
+          "Brandwatch quote reference"
+        ],
+        "url": "/blog/brandwatch-pricing-creator-procurement-reference/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取官方资料，未运行产品测试、创建提醒或执行额外 AI 模型查询。三回答示例是假设，用于解释计数口径。",
+      "Official documentation reviewed December 7, 2026. No product test, alert or additional AI-model query was run. The three-answer example is hypothetical and explains counting scope."
+    ]
+  },
+  {
+    "slug": "facebook-algorithm-news-2026-topic-controls",
+    "checked_on": "2026-12-07",
+    "method": "Public first-party/authoritative documents and existing content inspected. Editorial scenarios and arithmetic explicitly hypothetical. No unperformed product tests, interviews or campaign results.",
+    "sources": [
+      {
+        "id": "october",
+        "url": "https://about.fb.com/news/2026/10/introducing-your-algorithm-facebook/",
+        "label": [
+          "Meta：Your algorithm，2026年10月13日",
+          "Meta: Your algorithm, October 13, 2026"
+        ],
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "这条新闻具体说了什么",
+              "What was announced"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ranking",
+        "url": "https://about.fb.com/news/2023/06/how-ai-ranks-content-on-facebook-and-instagram/",
+        "label": [
+          "Meta：Facebook 与 Instagram 排名说明",
+          "Meta: Facebook and Instagram ranking explanation"
+        ],
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "与既有排名解释怎样连接",
+              "Connect the ranking context"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "original",
+        "url": "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/",
+        "label": [
+          "Meta：奖励原创创作者，2026年3月",
+          "Meta: rewarding original creators, March 2026"
+        ],
+        "used_in_sections": [
+          {
+            "section": 4,
+            "heading": [
+              "不要把原创更新混在一起",
+              "Keep announcements distinct"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "Facebook 原创与推荐指南",
+          "Facebook originality guide"
+        ],
+        "url": "/blog/facebook-algorithm-2026-creator-ranking-guide/#answer"
+      },
+      {
+        "terms": [
+          "社媒互动率指南",
+          "social-engagement rate guide"
+        ],
+        "url": "/blog/social-media-engagement-rate-monthly-explanation/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取官方材料。本篇聚焦2026年10月13日公告，不是实时新闻订阅或所有账号可用性测试；编辑建议与官方披露分开。",
+      "Official sources reviewed December 7, 2026. This analysis focuses on the October 13 announcement, not a live news feed or an availability test across accounts. Editorial recommendations are distinct from disclosed product facts."
+    ]
+  },
+  {
+    "slug": "impressions-creator-campaign-field-reference",
+    "checked_on": "2026-12-07",
+    "method": "Public first-party/authoritative documents and existing content inspected. Editorial scenarios and arithmetic explicitly hypothetical. No unperformed product tests, interviews or campaign results.",
+    "sources": [
+      {
+        "id": "ads",
+        "url": "https://support.google.com/google-ads/answer/6320?hl=en",
+        "label": [
+          "Google Ads：展示次数",
+          "Google Ads: impressions"
+        ],
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "一次展示记录了什么",
+              "What a display records"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "url": "https://support.google.com/youtube/answer/9314486?hl=en",
+        "label": [
+          "YouTube：缩略图展示及观看时间",
+          "YouTube: thumbnail impressions and watch time"
+        ],
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "缩略图展示有条件",
+              "Thumbnail rules differ"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "社媒指标决策指南",
+          "social-metrics decision guide"
+        ],
+        "url": "/blog/social-media-metrics-creator-decision-tree/#answer"
+      },
+      {
+        "terms": [
+          "YouTube 合作内容比较指南",
+          "sponsored-content cohort guide"
+        ],
+        "url": "/blog/youtube-analytics-sponsored-content-cohorts/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日核对两份平台定义。算例为假设，没有取得客户投放后台，也未将不同平台字段合成统一标准。",
+      "Two platform definitions reviewed December 7, 2026. Arithmetic is hypothetical. No client advertising account was accessed and platform fields were not collapsed into a universal standard."
+    ]
+  },
+  {
+    "slug": "security-services-instagram-creator-content-plan",
+    "checked_on": "2026-12-07",
+    "method": "Public first-party/authoritative documents and existing content inspected. Editorial scenarios and arithmetic explicitly hypothetical. No unperformed product tests, interviews or campaign results.",
+    "sources": [
+      {
+        "id": "policy",
+        "url": "https://www.gov.uk/government/publications/sia-social-media-policy/sia-social-media-policy",
+        "label": [
+          "SIA：社媒政策，2025年12月5日更新",
+          "SIA: social-media policy, updated December 5, 2025"
+        ],
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "怎样使用2025年资料",
+              "Use the 2025 sources"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "licence",
+        "url": "https://www.gov.uk/government/publications/whether-sia-licence-holders-must-always-display-their-licence/whether-sia-licence-holders-must-always-display-their-licence",
+        "label": [
+          "SIA：工作牌照展示答复",
+          "SIA: work licence display response"
+        ],
+        "used_in_sections": [
+          {
+            "section": 4,
+            "heading": [
+              "受控场景怎样拍摄",
+              "Film a controlled rehearsal"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ftc",
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "label": [
+          "FTC：达人披露",
+          "FTC: influencer disclosure"
+        ],
+        "used_in_sections": [
+          {
+            "section": 6,
+            "heading": [
+              "披露与事实审核",
+              "Review claims and disclosure"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "达人分工参考",
+          "creator-team role reference"
+        ],
+        "url": "/blog/social-media-occupations-creator-team-roles/#answer"
+      },
+      {
+        "terms": [
+          "内容规划参考",
+          "content-planning reference"
+        ],
+        "url": "/blog/social-media-planner-creator-learning-backlog/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取2025年英国 SIA 资料及美国 FTC 说明。本文为内容制作方法，不是地区通用法律意见或安保绩效案例；场景和试点为假设，无客户勤务拍摄或实际测试。",
+      "Reviewed dated 2025 UK SIA material and US FTC guidance on December 7, 2026. This is a content-production method, not cross-market legal advice or a security-performance case. Scenes and pilot are hypothetical; no client operations were filmed or tested."
+    ]
+  },
+  {
+    "slug": "twitter-search-creator-work-query-reference",
+    "checked_on": "2026-12-07",
+    "method": "Public first-party/authoritative documents and existing content inspected. Editorial scenarios and arithmetic explicitly hypothetical. No unperformed product tests, interviews or campaign results.",
+    "sources": [
+      {
+        "id": "advanced",
+        "url": "https://help.x.com/en/using-x/x-advanced-search",
+        "label": [
+          "X：高级搜索",
+          "X: advanced search"
+        ],
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "网页端从哪里进入",
+              "Open the web controls"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "general",
+        "url": "https://help.x.com/en/using-x/x-search",
+        "label": [
+          "X：使用搜索",
+          "X: using search"
+        ],
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "网页端从哪里进入",
+              "Open the web controls"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "policy",
+        "url": "https://help.x.com/en/rules-and-policies/x-search-policies",
+        "label": [
+          "X：搜索规则与限制",
+          "X: search rules and restrictions"
+        ],
+        "used_in_sections": [
+          {
+            "section": 5,
+            "heading": [
+              "搜索缺失说明不了什么",
+              "Interpret missing results"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "社交聆听抽样指南",
+          "social-listening sampling guide"
+        ],
+        "url": "/blog/social-listening-query-sample-validation/#answer"
+      },
+      {
+        "terms": [
+          "品牌提及纠错指南",
+          "brand-mention correction guide"
+        ],
+        "url": "/blog/brand-monitoring-creator-mention-corrections/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取 X 官方说明。三组查询为可复用的假设填写示例，未登录执行、导出搜索结果或联系任何创作者。",
+      "X documentation reviewed December 7, 2026. The three queries are hypothetical reusable field examples; no logged-in search, result export or creator outreach was performed."
+    ]
+  },
+  {
+    "slug": "creator-pr-tips-pitch-evidence-guide",
+    "checked_on": "2026-12-07",
+    "method": "Public first-party/authoritative documents and existing content inspected. Editorial scenarios and arithmetic explicitly hypothetical. No unperformed product tests, interviews or campaign results.",
+    "sources": [
+      {
+        "id": "prsa",
+        "url": "https://www.prsa.org/professional-development/prsa-resources/ethics",
+        "label": [
+          "PRSA：职业伦理",
+          "PRSA: professional ethics"
+        ],
+        "used_in_sections": [
+          {
+            "section": 3,
+            "heading": [
+              "准备一份可核实资料",
+              "Build the factual packet"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ftc",
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "label": [
+          "FTC：达人披露",
+          "FTC: influencer disclosures"
+        ],
+        "used_in_sections": [
+          {
+            "section": 5,
+            "heading": [
+              "商业关系说清楚",
+              "Make relationships clear"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "amec",
+        "url": "https://amecorg.com/amecframework/?trk=public_post_comment-text",
+        "label": [
+          "AMEC：综合评估框架",
+          "AMEC: Integrated Evaluation Framework"
+        ],
+        "used_in_sections": [
+          {
+            "section": 9,
+            "heading": [
+              "评价真实的沟通结果",
+              "Evaluate the actual result"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "媒体资料包与达人提案区别",
+          "press-kit and creator-proposal comparison"
+        ],
+        "url": "/blog/creator-media-kit-press-kit-recipient-scope/#answer"
+      },
+      {
+        "terms": [
+          "品牌监测纠错参考",
+          "brand-mention correction reference"
+        ],
+        "url": "/blog/brand-monitoring-creator-mention-corrections/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取职业伦理、美国披露与评估框架资料。邮件、陶艺合作与采访安排为编辑示例，未发送消息、进行采访或取得媒体刊发结果。",
+      "Professional ethics, US disclosure and evaluation materials reviewed December 7, 2026. The pitch, ceramics partnership and interview arrangement are editorial examples; no outreach, interview or media placement was performed."
+    ]
+  },
+  {
+    "slug": "social-media-occupations-creator-team-roles",
+    "checked_on": "2026-12-07",
+    "method": "Public first-party/authoritative documents and existing content inspected. Editorial scenarios and arithmetic explicitly hypothetical. No unperformed product tests, interviews or campaign results.",
+    "sources": [
+      {
+        "id": "research",
+        "url": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm",
+        "label": [
+          "BLS：市场研究分析师",
+          "BLS: market research analysts"
+        ],
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "职业与项目职责怎样区分",
+              "Jobs and project functions"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pr",
+        "url": "https://www.bls.gov/ooh/media-and-communication/public-relations-specialists.htm",
+        "label": [
+          "BLS：公关专员",
+          "BLS: public relations specialists"
+        ],
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "职业与项目职责怎样区分",
+              "Jobs and project functions"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "video",
+        "url": "https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm",
+        "label": [
+          "BLS：视频剪辑与摄影",
+          "BLS: film and video editors and camera operators"
+        ],
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "职业与项目职责怎样区分",
+              "Jobs and project functions"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "受众分析指南",
+          "audience-analysis guide"
+        ],
+        "url": "/blog/audience-analysis-creator-content-decision/#answer"
+      },
+      {
+        "terms": [
+          "媒体资料包比较指南",
+          "media-kit and press-kit comparison"
+        ],
+        "url": "/blog/creator-media-kit-press-kit-recipient-scope/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取美国职业资料。五类分工是本文编辑示例，不是官方全球职业分类；未提供未经同口径核验的工资数字。",
+      "US occupational documentation reviewed December 7, 2026. The five-function division is an editorial example rather than an official global taxonomy. No unmatched salary estimate is supplied."
+    ]
+  }
+]

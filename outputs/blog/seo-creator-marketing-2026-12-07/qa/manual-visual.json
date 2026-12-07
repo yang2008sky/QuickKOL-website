@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-07",
+  "images_reviewed": 15,
+  "covers": 12,
+  "inline": 3,
+  "contact_sheets": [
+    "qa/cover-review/list-1-en.png",
+    "qa/cover-review/list-2-en.png"
+  ],
+  "checks": [
+    "Subject/action relevance",
+    "Distinct settings and compositions",
+    "Anatomy and equipment plausibility",
+    "Final JPEG crop",
+    "No readable image writing requiring localization",
+    "No public AI-production labels",
+    "Actual page resources match manifest",
+    "Representative desktop/mobile reading and table screens inspected"
+  ],
+  "result": "passed",
+  "source_mode": "builtin image_gen; fictional editorial scenes; prompts retained internally"
+}

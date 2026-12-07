@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-07",
+  "article_html_pages": 24,
+  "results": [
+    {
+      "slug": "brand-affinity-creator-message-reference",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "brand-affinity-creator-message-reference",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "social-platform-creator-payout-comparison",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "social-platform-creator-payout-comparison",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "luxury-fitness-brands-creator-positioning-examples",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "luxury-fitness-brands-creator-positioning-examples",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-photo-likes-creator-visual-brief",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-photo-likes-creator-visual-brief",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "brandwatch-pricing-creator-procurement-reference",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "brandwatch-pricing-creator-procurement-reference",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "ai-brand-monitoring-creator-source-comparison",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "ai-brand-monitoring-creator-source-comparison",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "facebook-algorithm-news-2026-topic-controls",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "facebook-algorithm-news-2026-topic-controls",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "impressions-creator-campaign-field-reference",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "impressions-creator-campaign-field-reference",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "security-services-instagram-creator-content-plan",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "security-services-instagram-creator-content-plan",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "twitter-search-creator-work-query-reference",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "twitter-search-creator-work-query-reference",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "creator-pr-tips-pitch-evidence-guide",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "creator-pr-tips-pitch-evidence-guide",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "social-media-occupations-creator-team-roles",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "social-media-occupations-creator-team-roles",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    }
+  ],
+  "figurePreflight": {
+    "pass": 0,
+    "fail": 0,
+    "review": 54
+  }
+}
