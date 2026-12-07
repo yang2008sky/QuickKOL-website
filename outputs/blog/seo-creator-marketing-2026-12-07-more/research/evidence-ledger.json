@@ -1,0 +1,850 @@
+[
+  {
+    "slug": "promote-youtube-channel-creator-distribution-plan",
+    "checked_on": "2026-12-07",
+    "sources": [
+      {
+        "id": "promotion",
+        "terms": [
+          "YouTube 的视频推广建议",
+          "YouTube’s video promotion guidance"
+        ],
+        "label": [
+          "YouTube：推广视频",
+          "YouTube: promote your videos"
+        ],
+        "url": "https://support.google.com/youtube/answer/141808?hl=en",
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "写出观众值得点击的理由",
+              "Write the invitation"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "end",
+        "terms": [
+          "YouTube 片尾画面说明",
+          "YouTube’s end screen instructions"
+        ],
+        "label": [
+          "YouTube：片尾画面",
+          "YouTube: end screens"
+        ],
+        "url": "https://support.google.com/youtube/answer/6388789?hl=en",
+        "used_in_sections": [
+          {
+            "section": 4,
+            "heading": [
+              "安排站内的下一步",
+              "Connect the next video"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "promote",
+        "terms": [
+          "YouTube Promote 说明",
+          "YouTube Promote guidance"
+        ],
+        "label": [
+          "YouTube：Promote 的创建及指标",
+          "YouTube: creating and measuring Promote"
+        ],
+        "url": "https://support.google.com/youtube/answer/12199105?hl=en",
+        "used_in_sections": [
+          {
+            "section": 6,
+            "heading": [
+              "广告是一项单独决定",
+              "Decide on paid promotion"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "YouTube 系列策略参考",
+          "YouTube series strategy reference"
+        ],
+        "url": "/blog/youtube-strategy-creator-series-plan/#answer"
+      },
+      {
+        "terms": [
+          "内容授权参考",
+          "content licensing reference"
+        ],
+        "url": "/blog/influencer-content-licensing-paid-media-schedule/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日核对 YouTube 一方帮助资料。陶艺计划和费用算例均为假设；没有发布推广片段、创建广告或取得后台效果。",
+      "YouTube first-party guidance reviewed December 7, 2026. The ceramics plan and cost calculation are hypothetical; no excerpt was published, advertisement created or account performance obtained."
+    ]
+  },
+  {
+    "slug": "brand24-creator-mention-research-reference",
+    "checked_on": "2026-12-07",
+    "sources": [
+      {
+        "id": "product",
+        "terms": [
+          "Brand24 官方产品页",
+          "Brand24’s official product page"
+        ],
+        "label": [
+          "Brand24：产品入口",
+          "Brand24: product overview"
+        ],
+        "url": "https://brand24.com/",
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "产品与任务怎样对应",
+              "Match product to task"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "help",
+        "terms": [
+          "官方达人营销帮助页",
+          "official influencer-marketing help page"
+        ],
+        "label": [
+          "Brand24：达人营销帮助",
+          "Brand24: influencer-marketing help"
+        ],
+        "url": "https://help.brand24.com/en/articles/10129619-influencer-marketing",
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "项目词怎样开始",
+              "Start with project terms"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "plans",
+        "terms": [
+          "Brand24 的方案页",
+          "Brand24’s plans page"
+        ],
+        "label": [
+          "Brand24：方案与计费口径",
+          "Brand24: plans and billing basis"
+        ],
+        "url": "https://brand24.com/prices/",
+        "used_in_sections": [
+          {
+            "section": 5,
+            "heading": [
+              "方案与费用怎么核对",
+              "Check the plan basis"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "社交聆听查询参考",
+          "social-listening query reference"
+        ],
+        "url": "/blog/social-listening-query-sample-validation/#answer"
+      },
+      {
+        "terms": [
+          "AI 品牌监测比较",
+          "AI brand-monitoring comparison"
+        ],
+        "url": "/blog/ai-brand-monitoring-creator-source-comparison/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取官方产品、帮助与方案资料。露营灯及六条记录为假设，未登录产品、运行项目或进行采购。官方功能披露不当作独立性能验证。",
+      "Official product, help and plan information reviewed December 7, 2026. The lamp project and six records are hypothetical; no login, project run or purchase occurred. Vendor descriptions are not independent performance tests."
+    ]
+  },
+  {
+    "slug": "instagram-stories-desktop-creator-review",
+    "checked_on": "2026-12-07",
+    "sources": [
+      {
+        "id": "view",
+        "terms": [
+          "官方 Story 查看帮助",
+          "official Story-viewing help"
+        ],
+        "label": [
+          "Instagram：电脑端查看Story",
+          "Instagram: view a Story on desktop"
+        ],
+        "url": "https://help.instagram.com/899271546851408/",
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "网页端怎样查看",
+              "Use the desktop route"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "plus",
+        "terms": [
+          "Meta 在2026年6月的 Instagram Plus 公告",
+          "Meta’s June 2026 Instagram Plus announcement"
+        ],
+        "label": [
+          "Meta：Instagram Plus，2026年6月",
+          "Meta: Instagram Plus, June 2026"
+        ],
+        "url": "https://about.fb.com/ltam/news/2026/06/presentamos-instagram-plus/",
+        "used_in_sections": [
+          {
+            "section": 4,
+            "heading": [
+              "电脑观看不是匿名设置",
+              "Do not infer anonymity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "course",
+        "terms": [
+          "Meta 的 Story 商业课程",
+          "Meta’s business Story course"
+        ],
+        "label": [
+          "Meta：Story 商业课程",
+          "Meta: Stories for business course"
+        ],
+        "url": "https://business-auth.facebook.com/business/learn/lessons/instagram-stories?locale=en_GB",
+        "used_in_sections": [
+          {
+            "section": 7,
+            "heading": [
+              "查看与发布分开确认",
+              "Separate review and posting"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "Instagram Story 简报参考",
+          "Instagram Story brief reference"
+        ],
+        "url": "/blog/instagram-story-brand-sequence-brief/#answer"
+      },
+      {
+        "terms": [
+          "Story 分帧报告指南",
+          "frame-level Story reporting guide"
+        ],
+        "url": "/blog/instagram-stories-frame-level-reporting/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日实际读取公开官方帮助，设备选择明确为桌面版；另读取Meta课程与Plus公告。未登录私人Instagram、查看任何个人Story或实测后台数据。",
+      "Public official help inspected December 7, 2026 with Desktop Help explicitly selected, alongside Meta course and Plus announcement. No private Instagram session, individual Story or reporting dashboard was accessed."
+    ]
+  },
+  {
+    "slug": "twitter-handle-creator-identity-reference",
+    "checked_on": "2026-12-07",
+    "sources": [
+      {
+        "id": "handle",
+        "terms": [
+          "X 的用户名说明",
+          "X’s username guidance"
+        ],
+        "label": [
+          "X：用户名与更改用户名",
+          "X: usernames and changing a handle"
+        ],
+        "url": "https://help.x.com/en/managing-your-account/change-x-handle",
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "用户名与显示名",
+              "Handle and display name"
+            ]
+          },
+          {
+            "section": 2,
+            "heading": [
+              "改名入口怎样查",
+              "Check the rename route"
+            ]
+          },
+          {
+            "section": 3,
+            "heading": [
+              "旧名字为什么要保留",
+              "Retain the identity history"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "search",
+        "terms": [
+          "官方搜索字段",
+          "official search fields"
+        ],
+        "label": [
+          "X：高级搜索",
+          "X: advanced search"
+        ],
+        "url": "https://help.x.com/en/using-x/x-advanced-search",
+        "used_in_sections": [
+          {
+            "section": 4,
+            "heading": [
+              "从原作品交叉核对",
+              "Cross-check original work"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "X 搜索参考",
+          "X search reference"
+        ],
+        "url": "/blog/twitter-search-creator-work-query-reference/#answer"
+      },
+      {
+        "terms": [
+          "X 私信指南",
+          "X direct-message guide"
+        ],
+        "url": "/blog/twitter-dm-creator-business-enquiry/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取 X 官方说明。账号与木工示例为假设，没有更改账号、搜索私人资料或发送消息。第二来源说明搜索字段与作者/提及区别。",
+      "X documentation reviewed December 7, 2026. The woodworking identity is hypothetical; no account change, private-data search or message was performed. The second source supports search-field and author/mention distinctions."
+    ]
+  },
+  {
+    "slug": "instagram-story-highlights-partnership-maintenance",
+    "checked_on": "2026-12-07",
+    "sources": [
+      {
+        "id": "history",
+        "terms": [
+          "Meta 在介绍 Highlights 与 Archive 的原公告",
+          "Meta’s original Highlights-and-Archive announcement"
+        ],
+        "label": [
+          "Meta：Highlights 与 Archive，2017年",
+          "Meta: Highlights and Archive, 2017"
+        ],
+        "url": "https://about.fb.com/ja/news/2017/12/instagram_highlight_archive/amp/",
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "三种位置先分清",
+              "Separate the three places"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "course",
+        "terms": [
+          "Meta 的 Highlight 操作说明",
+          "Meta’s Highlight instructions"
+        ],
+        "label": [
+          "Meta：Instagram Stories 商业课程",
+          "Meta: Instagram Stories business course"
+        ],
+        "url": "https://business-auth.facebook.com/business/learn/lessons/instagram-stories?locale=en_GB",
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "从现有作品添加",
+              "Add existing work"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "plus",
+        "terms": [
+          "Meta 2026年6月的 Instagram Plus 公告",
+          "Meta’s June 2026 Instagram Plus announcement"
+        ],
+        "label": [
+          "Meta：Instagram Plus，2026年6月",
+          "Meta: Instagram Plus, June 2026"
+        ],
+        "url": "https://about.fb.com/ltam/news/2026/06/presentamos-instagram-plus/",
+        "used_in_sections": [
+          {
+            "section": 5,
+            "heading": [
+              "旧规则与新功能",
+              "Keep feature dates visible"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "Instagram Story 简报参考",
+          "Instagram Story brief reference"
+        ],
+        "url": "/blog/instagram-story-brand-sequence-brief/#answer"
+      },
+      {
+        "terms": [
+          "素材使用范围指南",
+          "content-usage scope guide"
+        ],
+        "url": "/blog/influencer-content-licensing-paid-media-schedule/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取Meta课程、2017功能原公告及2026年Plus说明。保留功能日期与路线区别，未操作账号、创建Highlight或修改任何合作许可。",
+      "Meta course, original 2017 announcement and 2026 Plus documentation reviewed December 7, 2026. Feature dates and routes remain distinct. No account operation, Highlight creation or usage agreement change occurred."
+    ]
+  },
+  {
+    "slug": "perfume-creator-content-scent-explanation-strategy",
+    "checked_on": "2026-12-07",
+    "sources": [
+      {
+        "id": "glossier",
+        "terms": [
+          "Glossier You 官方产品页",
+          "official Glossier You product page"
+        ],
+        "label": [
+          "Glossier：You 产品资料",
+          "Glossier: You product information"
+        ],
+        "url": "https://www.glossier.com/products/glossier-you",
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "把三类描述分开",
+              "Separate kinds of description"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ftc",
+        "terms": [
+          "FTC 达人披露说明",
+          "FTC influencer disclosure guidance"
+        ],
+        "label": [
+          "FTC：达人商业关系披露",
+          "FTC: disclosures for social media influencers"
+        ],
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "used_in_sections": [
+          {
+            "section": 6,
+            "heading": [
+              "合作关系要随作品说明",
+              "Disclose with the work"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "美妆达人主张核验参考",
+          "beauty creator claims reference"
+        ],
+        "url": "/blog/top-beauty-influencers-claims-review/#answer"
+      },
+      {
+        "terms": [
+          "Instagram 照片简报参考",
+          "Instagram photo brief reference"
+        ],
+        "url": "/blog/instagram-photo-likes-creator-visual-brief/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取品牌产品页与FTC一方资料。香水简报、评论情境与分工均为策划示例，没有进行试香、采访、临床或销售测试。产品香调保留品牌归属。",
+      "Brand product information and FTC guidance reviewed December 7, 2026. Briefs, comment scenarios and assignments are planning examples. No scent, interview, clinical or sales test was conducted; listed notes remain attributed to the brand."
+    ]
+  },
+  {
+    "slug": "tokbackup-creator-archive-scope-review",
+    "checked_on": "2026-12-07",
+    "sources": [
+      {
+        "id": "product",
+        "terms": [
+          "Tokbackup 官方首页",
+          "Tokbackup’s official homepage"
+        ],
+        "label": [
+          "Tokbackup：产品与FAQ",
+          "Tokbackup: product and FAQ"
+        ],
+        "url": "https://www.tokbackup.com/",
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "先读清产品宣传",
+              "Read the product claim"
+            ]
+          },
+          {
+            "section": 4,
+            "heading": [
+              "保存与使用分别确认",
+              "Separate storage and use"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "privacy",
+        "terms": [
+          "Tokbackup 隐私政策入口",
+          "Tokbackup privacy-policy entry"
+        ],
+        "label": [
+          "Tokbackup：隐私政策入口",
+          "Tokbackup: privacy-policy entry"
+        ],
+        "url": "https://www.tokbackup.com/privacy-policy",
+        "used_in_sections": [
+          {
+            "section": 5,
+            "heading": [
+              "隐私与费用有哪些未知",
+              "Identify unanswered terms"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "素材使用范围参考",
+          "content-usage scope reference"
+        ],
+        "url": "/blog/influencer-content-licensing-paid-media-schedule/#answer"
+      },
+      {
+        "terms": [
+          "社媒追踪工具选择参考",
+          "social-tracking tool reference"
+        ],
+        "url": "/blog/social-media-tracker-creator-tool-selection/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取服务商产品页及隐私入口。未创建账户、运行下载、提交账号资料或测试安全/恢复能力。隐私文本不足与页面不存在不同，保留待确认。",
+      "Vendor product and privacy entry reviewed December 7, 2026. No account, download, profile submission or security/recovery test was performed. Insufficient policy detail is distinct from a missing page and remains awaiting confirmation."
+    ]
+  },
+  {
+    "slug": "socialladder-creator-ambassador-task-reference",
+    "checked_on": "2026-12-07",
+    "sources": [
+      {
+        "id": "product",
+        "terms": [
+          "SocialLadder 官方产品页",
+          "SocialLadder’s official product page"
+        ],
+        "label": [
+          "SocialLadder：产品与问答",
+          "SocialLadder: product and FAQ"
+        ],
+        "url": "https://www.socialladderapp.com/",
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "平台解决哪段工作",
+              "Locate the platform’s role"
+            ]
+          },
+          {
+            "section": 4,
+            "heading": [
+              "审核仍需要事实依据",
+              "Review the actual work"
+            ]
+          },
+          {
+            "section": 7,
+            "heading": [
+              "费用与试点怎样准备",
+              "Prepare pricing and a pilot"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "guide",
+        "terms": [
+          "官方大使入门说明",
+          "official ambassador introduction"
+        ],
+        "label": [
+          "SocialLadder：大使入门",
+          "SocialLadder: ambassador introduction"
+        ],
+        "url": "https://socialladderhelp.zendesk.com/hc/en-us/articles/27527460745101-Welcome-Ambassadors-How-To-Use-SocialLadder",
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "把挑战写成具体交付",
+              "Define a useful challenge"
+            ]
+          },
+          {
+            "section": 3,
+            "heading": [
+              "积分与奖励分开读",
+              "Read points and rewards"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ftc",
+        "terms": [
+          "美国 FTC 的达人披露说明",
+          "US FTC’s influencer-disclosure guidance"
+        ],
+        "label": [
+          "FTC：达人披露",
+          "FTC: influencer disclosures"
+        ],
+        "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+        "used_in_sections": [
+          {
+            "section": 5,
+            "heading": [
+              "商业关系与范围",
+              "Clarify the relationship"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "达人团队分工参考",
+          "creator-team roles reference"
+        ],
+        "url": "/blog/social-media-occupations-creator-team-roles/#answer"
+      },
+      {
+        "terms": [
+          "品牌大使职责参考",
+          "ambassador-role reference"
+        ],
+        "url": "/blog/brand-ambassador-role-program/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取公开官方资料及美国FTC说明。未加入大使项目、连接账号或提交任务；餐具任务和积分为假设，AI预检为服务商披露而非独立测试。",
+      "Public official material and US FTC guidance reviewed December 7, 2026. No ambassador enrollment, account connection or task submission. Tableware tasks and points are hypothetical; AI prescreening is vendor-described rather than independently tested."
+    ]
+  },
+  {
+    "slug": "phlanx-engagement-calculator-creator-reference",
+    "checked_on": "2026-12-07",
+    "sources": [
+      {
+        "id": "ala",
+        "terms": [
+          "ALA 的2025年项目报告",
+          "ALA 2025 project report"
+        ],
+        "label": [
+          "ALA：2025项目报告，第17页",
+          "ALA: 2025 project report, page 17"
+        ],
+        "url": "https://www.ala.org/sites/default/files/2025-06/EL25_Team%20G_Final%20Report.pdf",
+        "used_in_sections": [
+          {
+            "section": 1,
+            "heading": [
+              "先确认资料日期",
+              "Start with the evidence date"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "amec",
+        "terms": [
+          "AMEC 的评估框架",
+          "AMEC’s evaluation framework"
+        ],
+        "label": [
+          "AMEC：综合评估框架",
+          "AMEC: Integrated Evaluation Framework"
+        ],
+        "url": "https://amecorg.com/amecframework/?trk=public_post_comment-text",
+        "used_in_sections": [
+          {
+            "section": 5,
+            "heading": [
+              "百分比不证明真实性",
+              "Match claims to evidence"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "互动率公式参考",
+          "engagement-formula reference"
+        ],
+        "url": "/blog/engagement-rate-formula-metric-contract/#answer"
+      },
+      {
+        "terms": [
+          "Instagram bot 复核指南",
+          "Instagram bot-review guide"
+        ],
+        "url": "/blog/instagram-bot-followers-signal-triangulation/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取ALA一方项目记录与评估框架。Phlanx官方入口本次返回429／不可读取，未登录或计算；不确认当前价格、功能和算法。公式明确为编辑教学示例。",
+      "ALA first-party project record and evaluation framework reviewed December 7, 2026. Current Phlanx entry returned 429 or was inaccessible; no login or calculation run. Present pricing, features and algorithm remain unverified. Formula is explicitly an editorial teaching example."
+    ]
+  },
+  {
+    "slug": "urban-gardening-creator-work-references",
+    "checked_on": "2026-12-07",
+    "sources": [
+      {
+        "id": "opinel",
+        "terms": [
+          "Opinel Australia 2023年4月13日的采访",
+          "Opinel Australia’s April 13, 2023 interview"
+        ],
+        "label": [
+          "Opinel：The Frenchie Gardener采访",
+          "Opinel: The Frenchie Gardener interview"
+        ],
+        "url": "https://opinel.com.au/blogs/stories/opinel-through-the-eyes-of-the-frenchie-gardener",
+        "used_in_sections": [
+          {
+            "section": 2,
+            "heading": [
+              "Opinel：经验为什么相关",
+              "Opinel: explain relevance"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "elho",
+        "terms": [
+          "elho 的 Stack & grow 原作品",
+          "elho Stack & grow work"
+        ],
+        "label": [
+          "elho：Stack & grow 原作品",
+          "elho: original Stack & grow work"
+        ],
+        "url": "https://www.elho.com/en/inspiration/blog/stack-grow-the-optimal-tetris-wall-to-grow-your-veggies-fruits/",
+        "used_in_sections": [
+          {
+            "section": 3,
+            "heading": [
+              "elho：空间问题怎么讲",
+              "elho: explain the space"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "backmarket",
+        "terms": [
+          "Back Market 2025年2月6日的项目记录",
+          "Back Market’s February 6, 2025 project account"
+        ],
+        "label": [
+          "Back Market：广告材料再利用项目",
+          "Back Market: advertising-material reuse project"
+        ],
+        "url": "https://www.backmarket.co.uk/en-gb/c/tech-education/the-frenchie-gardener-life-after-ads-billboard-upcycling",
+        "used_in_sections": [
+          {
+            "section": 4,
+            "heading": [
+              "Back Market：项目不只拍照",
+              "Back Market: project work"
+            ]
+          }
+        ]
+      }
+    ],
+    "internal_links": [
+      {
+        "terms": [
+          "高端运动品牌作品参考",
+          "premium-activewear work reference"
+        ],
+        "url": "/blog/luxury-fitness-brands-creator-positioning-examples/#answer"
+      },
+      {
+        "terms": [
+          "受众分析参考",
+          "audience-analysis reference"
+        ],
+        "url": "/blog/audience-analysis-creator-content-decision/#answer"
+      }
+    ],
+    "research_note": [
+      "2026年12月7日读取三份一方品牌原资料；保留2023、2025历史日期。未进行种植、产品、环保或商业效果测试，未声称观看全部社媒作品。配图不冒充Patrick或真实品牌活动。",
+      "Three first-party brand records reviewed December 7, 2026, retaining 2023 and 2025 dates. No gardening, product, environmental or campaign test was conducted; no complete social-video viewing is claimed. Illustrations do not depict Patrick or actual brand events."
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-07",
+  "input_keywords": 30,
+  "new_bilingual_articles": 10,
+  "related_keyword_mappings": 0,
+  "existing_keyword_mappings": 20,
+  "educational_keywords": 2,
+  "manuscripts": 20,
+  "covers": 10,
+  "body_photographs": 3,
+  "native_tables": 3,
+  "localPreviewIntegrated": true,
+  "githubUploaded": "See containing content commit and upload receipt",
+  "productionPublished": false,
+  "qa": "see QA.md",
+  "githubUploadAuthorized": true,
+  "status": "github-handoff-awaiting-owner-integration",
+  "branch": "seo-blog",
+  "remoteBase": "5425d5e422f00823bfd67e5a023d55bd8308f37f"
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-07",
+  "branch": "seo-blog",
+  "remoteBase": "5425d5e422f00823bfd67e5a023d55bd8308f37f",
+  "ownerBaseMessage": "Archive eight delivered articles after main integration 9f51fd0",
+  "scope": "outputs/blog/seo-creator-marketing-2026-12-07-more/",
+  "input_keywords": 30,
+  "new_bilingual_articles": 10,
+  "related_keyword_mappings": 0,
+  "existing_keyword_mappings": 20,
+  "markdown_files": 20,
+  "cover_photographs": 10,
+  "inline_photographs": 3,
+  "productionPublished": false,
+  "rootWebsiteCodeApplied": false,
+  "module": "src/blog-december-seventh-more.js",
+  "export": "decemberSeventhMorePosts",
+  "registryIntegration": "Owner registers this module through the current production build-time registry and copies the final JPEGs. Do not copy the legacy preview integration.",
+  "local_only": [
+    "source PNGs",
+    "screenshots",
+    "raw research responses",
+    "draft helper scripts",
+    "Skill backups",
+    "dependencies",
+    "preview integration"
+  ]
+}

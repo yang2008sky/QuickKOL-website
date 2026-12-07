@@ -1,0 +1,424 @@
+{
+  "counts": {
+    "pass": 0,
+    "fail": 0,
+    "review": 46
+  },
+  "results": [
+    {
+      "article_slug": "promote-youtube-channel-creator-distribution-plan",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/promote-youtube-channel-creator-distribution-plan.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 2
+    },
+    {
+      "article_slug": "promote-youtube-channel-creator-distribution-plan",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/promote-youtube-channel-creator-distribution-plan.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 3
+    },
+    {
+      "article_slug": "promote-youtube-channel-creator-distribution-plan",
+      "page_locale": "zh-CN",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/promote-youtube-channel-creator-distribution-plan-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 4
+    },
+    {
+      "article_slug": "promote-youtube-channel-creator-distribution-plan",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/promote-youtube-channel-creator-distribution-plan.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 5
+    },
+    {
+      "article_slug": "promote-youtube-channel-creator-distribution-plan",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/promote-youtube-channel-creator-distribution-plan.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 6
+    },
+    {
+      "article_slug": "promote-youtube-channel-creator-distribution-plan",
+      "page_locale": "en",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/promote-youtube-channel-creator-distribution-plan-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 7
+    },
+    {
+      "article_slug": "brand24-creator-mention-research-reference",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/brand24-creator-mention-research-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 8
+    },
+    {
+      "article_slug": "brand24-creator-mention-research-reference",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/brand24-creator-mention-research-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 9
+    },
+    {
+      "article_slug": "brand24-creator-mention-research-reference",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/brand24-creator-mention-research-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 10
+    },
+    {
+      "article_slug": "brand24-creator-mention-research-reference",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/brand24-creator-mention-research-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 11
+    },
+    {
+      "article_slug": "instagram-stories-desktop-creator-review",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/instagram-stories-desktop-creator-review.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 12
+    },
+    {
+      "article_slug": "instagram-stories-desktop-creator-review",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/instagram-stories-desktop-creator-review.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 13
+    },
+    {
+      "article_slug": "instagram-stories-desktop-creator-review",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/instagram-stories-desktop-creator-review.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 14
+    },
+    {
+      "article_slug": "instagram-stories-desktop-creator-review",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/instagram-stories-desktop-creator-review.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 15
+    },
+    {
+      "article_slug": "twitter-handle-creator-identity-reference",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/twitter-handle-creator-identity-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 16
+    },
+    {
+      "article_slug": "twitter-handle-creator-identity-reference",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/twitter-handle-creator-identity-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 17
+    },
+    {
+      "article_slug": "twitter-handle-creator-identity-reference",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/twitter-handle-creator-identity-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 18
+    },
+    {
+      "article_slug": "twitter-handle-creator-identity-reference",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/twitter-handle-creator-identity-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 19
+    },
+    {
+      "article_slug": "instagram-story-highlights-partnership-maintenance",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/instagram-story-highlights-partnership-maintenance.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 20
+    },
+    {
+      "article_slug": "instagram-story-highlights-partnership-maintenance",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/instagram-story-highlights-partnership-maintenance.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 21
+    },
+    {
+      "article_slug": "instagram-story-highlights-partnership-maintenance",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/instagram-story-highlights-partnership-maintenance.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 22
+    },
+    {
+      "article_slug": "instagram-story-highlights-partnership-maintenance",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/instagram-story-highlights-partnership-maintenance.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 23
+    },
+    {
+      "article_slug": "perfume-creator-content-scent-explanation-strategy",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/perfume-creator-content-scent-explanation-strategy.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 24
+    },
+    {
+      "article_slug": "perfume-creator-content-scent-explanation-strategy",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/perfume-creator-content-scent-explanation-strategy.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 25
+    },
+    {
+      "article_slug": "perfume-creator-content-scent-explanation-strategy",
+      "page_locale": "zh-CN",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/perfume-creator-content-scent-explanation-strategy-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 26
+    },
+    {
+      "article_slug": "perfume-creator-content-scent-explanation-strategy",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/perfume-creator-content-scent-explanation-strategy.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 27
+    },
+    {
+      "article_slug": "perfume-creator-content-scent-explanation-strategy",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/perfume-creator-content-scent-explanation-strategy.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 28
+    },
+    {
+      "article_slug": "perfume-creator-content-scent-explanation-strategy",
+      "page_locale": "en",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/perfume-creator-content-scent-explanation-strategy-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 29
+    },
+    {
+      "article_slug": "tokbackup-creator-archive-scope-review",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/tokbackup-creator-archive-scope-review.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 30
+    },
+    {
+      "article_slug": "tokbackup-creator-archive-scope-review",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/tokbackup-creator-archive-scope-review.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 31
+    },
+    {
+      "article_slug": "tokbackup-creator-archive-scope-review",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/tokbackup-creator-archive-scope-review.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 32
+    },
+    {
+      "article_slug": "tokbackup-creator-archive-scope-review",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/tokbackup-creator-archive-scope-review.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 33
+    },
+    {
+      "article_slug": "socialladder-creator-ambassador-task-reference",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/socialladder-creator-ambassador-task-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 34
+    },
+    {
+      "article_slug": "socialladder-creator-ambassador-task-reference",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/socialladder-creator-ambassador-task-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 35
+    },
+    {
+      "article_slug": "socialladder-creator-ambassador-task-reference",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/socialladder-creator-ambassador-task-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 36
+    },
+    {
+      "article_slug": "socialladder-creator-ambassador-task-reference",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/socialladder-creator-ambassador-task-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 37
+    },
+    {
+      "article_slug": "phlanx-engagement-calculator-creator-reference",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/phlanx-engagement-calculator-creator-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 38
+    },
+    {
+      "article_slug": "phlanx-engagement-calculator-creator-reference",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/phlanx-engagement-calculator-creator-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 39
+    },
+    {
+      "article_slug": "phlanx-engagement-calculator-creator-reference",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/phlanx-engagement-calculator-creator-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 40
+    },
+    {
+      "article_slug": "phlanx-engagement-calculator-creator-reference",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/phlanx-engagement-calculator-creator-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 41
+    },
+    {
+      "article_slug": "urban-gardening-creator-work-references",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/urban-gardening-creator-work-references.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 42
+    },
+    {
+      "article_slug": "urban-gardening-creator-work-references",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/urban-gardening-creator-work-references.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 43
+    },
+    {
+      "article_slug": "urban-gardening-creator-work-references",
+      "page_locale": "zh-CN",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/urban-gardening-creator-work-references-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 44
+    },
+    {
+      "article_slug": "urban-gardening-creator-work-references",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/urban-gardening-creator-work-references.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 45
+    },
+    {
+      "article_slug": "urban-gardening-creator-work-references",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/urban-gardening-creator-work-references.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 46
+    },
+    {
+      "article_slug": "urban-gardening-creator-work-references",
+      "page_locale": "en",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/urban-gardening-creator-work-references-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 47
+    }
+  ],
+  "visual_review_required": true
+}
