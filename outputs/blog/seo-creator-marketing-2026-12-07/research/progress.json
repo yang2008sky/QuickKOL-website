@@ -9,11 +9,12 @@
   "covers": 12,
   "body_photographs": 3,
   "localPreviewIntegrated": true,
-  "githubUploaded": "See containing content commit and upload receipt",
+  "githubUploaded": true,
   "productionPublished": false,
   "qa": "completed; see QA.md for scope and legacy test exception",
   "githubUploadAuthorized": true,
-  "status": "github-handoff-awaiting-owner-integration",
+  "status": "uploaded-awaiting-owner-integration",
   "branch": "seo-blog",
-  "remoteBase": "5425d5e422f00823bfd67e5a023d55bd8308f37f"
+  "remoteBase": "5425d5e422f00823bfd67e5a023d55bd8308f37f",
+  "githubContentCommit": "7d901e93779679446c867451c39a09ffa72e5aa0"
 }

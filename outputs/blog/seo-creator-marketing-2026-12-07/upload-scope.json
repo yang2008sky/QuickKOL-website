@@ -24,5 +24,8 @@
     "Skill backups",
     "dependencies",
     "preview integration"
-  ]
+  ],
+  "status": "uploaded-awaiting-owner-integration",
+  "githubUploaded": true,
+  "githubContentCommit": "7d901e93779679446c867451c39a09ffa72e5aa0"
 }
