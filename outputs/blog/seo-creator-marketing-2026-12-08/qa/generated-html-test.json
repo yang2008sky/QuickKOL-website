@@ -1,9 +1,0 @@
-{
-  "date": "2026-12-08",
-  "command": "node --test tests/generated-html.test.js",
-  "working_directory": "QuickKOL-local-preview",
-  "passed": 1,
-  "failed": 0,
-  "duration_ms": 21213.818542,
-  "scope": "Every sitemap page ships readable, styled content and canonical metadata. This is one generated-HTML test, not all repository tests."
-}

@@ -1,0 +1,85 @@
+{
+  "integrationDate": "2026-12-09",
+  "articleCount": 12,
+  "totalArticleCount": 810,
+  "sourceBranch": "seo-blog",
+  "sourceCommit": "7476a72988ceb53b86d06d4ea6359b6487ebab96",
+  "sourceBatch": "seo-creator-marketing-2026-12-08",
+  "articles": [
+    {
+      "slug": "linkin-bio-company-later-product-identity",
+      "published": "2026-12-08",
+      "en": "https://www.quickkol.com/blog/linkin-bio-company-later-product-identity/",
+      "zh": "https://www.quickkol.com/zh/blog/linkin-bio-company-later-product-identity/"
+    },
+    {
+      "slug": "iso-facebook-community-creator-request",
+      "published": "2026-12-08",
+      "en": "https://www.quickkol.com/blog/iso-facebook-community-creator-request/",
+      "zh": "https://www.quickkol.com/zh/blog/iso-facebook-community-creator-request/"
+    },
+    {
+      "slug": "tiktok-trends-june-2026-creator-format-notes",
+      "published": "2026-12-08",
+      "en": "https://www.quickkol.com/blog/tiktok-trends-june-2026-creator-format-notes/",
+      "zh": "https://www.quickkol.com/zh/blog/tiktok-trends-june-2026-creator-format-notes/"
+    },
+    {
+      "slug": "instagram-boomerang-creator-motion-capture",
+      "published": "2026-12-08",
+      "en": "https://www.quickkol.com/blog/instagram-boomerang-creator-motion-capture/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-boomerang-creator-motion-capture/"
+    },
+    {
+      "slug": "lnk-bio-creator-link-plan-reference",
+      "published": "2026-12-08",
+      "en": "https://www.quickkol.com/blog/lnk-bio-creator-link-plan-reference/",
+      "zh": "https://www.quickkol.com/zh/blog/lnk-bio-creator-link-plan-reference/"
+    },
+    {
+      "slug": "milkshake-link-in-bio-2026-plan-costs",
+      "published": "2026-12-08",
+      "en": "https://www.quickkol.com/blog/milkshake-link-in-bio-2026-plan-costs/",
+      "zh": "https://www.quickkol.com/zh/blog/milkshake-link-in-bio-2026-plan-costs/"
+    },
+    {
+      "slug": "mavely-later-creator-affiliate-route",
+      "published": "2026-12-08",
+      "en": "https://www.quickkol.com/blog/mavely-later-creator-affiliate-route/",
+      "zh": "https://www.quickkol.com/zh/blog/mavely-later-creator-affiliate-route/"
+    },
+    {
+      "slug": "local-social-media-management-creator-fieldwork",
+      "published": "2026-12-08",
+      "en": "https://www.quickkol.com/blog/local-social-media-management-creator-fieldwork/",
+      "zh": "https://www.quickkol.com/zh/blog/local-social-media-management-creator-fieldwork/"
+    },
+    {
+      "slug": "instagram-story-night-mode-capture-theme",
+      "published": "2026-12-08",
+      "en": "https://www.quickkol.com/blog/instagram-story-night-mode-capture-theme/",
+      "zh": "https://www.quickkol.com/zh/blog/instagram-story-night-mode-capture-theme/"
+    },
+    {
+      "slug": "tiktok-account-types-creator-business-roles",
+      "published": "2026-12-08",
+      "en": "https://www.quickkol.com/blog/tiktok-account-types-creator-business-roles/",
+      "zh": "https://www.quickkol.com/zh/blog/tiktok-account-types-creator-business-roles/"
+    },
+    {
+      "slug": "youtube-company-revenue-creator-context",
+      "published": "2026-12-08",
+      "en": "https://www.quickkol.com/blog/youtube-company-revenue-creator-context/",
+      "zh": "https://www.quickkol.com/zh/blog/youtube-company-revenue-creator-context/"
+    },
+    {
+      "slug": "youtube-user-count-creator-audience-scope",
+      "published": "2026-12-08",
+      "en": "https://www.quickkol.com/blog/youtube-user-count-creator-audience-scope/",
+      "zh": "https://www.quickkol.com/zh/blog/youtube-user-count-creator-audience-scope/"
+    }
+  ],
+  "mainCommit": "6fc13624879233d177badedee3be9c4459609b79",
+  "status": "integrated-and-pushed-to-main",
+  "removedFiles": 67
+}
