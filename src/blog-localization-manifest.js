@@ -1501,5 +1501,505 @@ export const localizedBlogArticles = [
     "slug": "tiktok-influencers-three-part-series",
     "date": "2026-10-30",
     "topic": "campaign"
+  },
+  {
+    "slug": "affiliate-marketing-websites-publisher-models",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "brand-ambassador-mutual-fit-conversation",
+    "date": "2026-11-03",
+    "topic": "outreach"
+  },
+  {
+    "slug": "fake-followers-anomaly-evidence-literacy",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "influencer-emv-roi-calculation-field-dictionary",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "woman-ugc-representation-production-brief",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "calculate-engagement-rate-denominator-workbook",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "ugc-creator-meaning-service-purchase",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "whitelisting-meaning-context-permission-request",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "ambassador-program-feedback-renewal-loop",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "influencer-marketing-strategy-hypothesis-portfolio",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "how-much-influencers-make-gross-net-workload",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "allbirds-affiliate-program-social-publication-routes",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "lululemon-affiliate-program-official-routes",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "what-is-whitelisting-creator-ad-permissions",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "influencer-platforms-record-interoperability",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "beauty-influencer-trends-facebook-instagram-2025-review",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "kol-meaning-brief-terminology",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "spot-fake-influencers-verification-false-positives",
+    "date": "2026-11-03",
+    "topic": "discovery"
+  },
+  {
+    "slug": "skincare-makeup-meta-ads-creative-claims",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "creator-collaboration-fan-base-2025-review",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "follow-electronic-music-creators-brand-listening",
+    "date": "2026-11-03",
+    "topic": "discovery"
+  },
+  {
+    "slug": "brand-partnerships-joint-content-governance",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "social-media-engagement-rate-monthly-explanation",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "beauty-engagement-statistics-2026-platform-scope",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "tiktok-spark-ads-authorization-lifecycle",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "what-is-kol-social-listening-report",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "what-is-kol-product-launch-advisory-work",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "define-influencer-b2b-education-project",
+    "date": "2026-11-03",
+    "topic": "discovery"
+  },
+  {
+    "slug": "beauty-instagram-ads-engagement-2025-scope",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "creator-audit-tools-2026-evidence-coverage",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "princess-polly-ambassador-official-program-routes",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "scalable-affiliate-ad-platforms-operating-controls",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "fake-instagram-followers-claim-reporting-literacy",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "web3-instagram-follower-quality-2024-evidence-literacy",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "affiliate-creator-content-partnership-ads-role-map",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "valueyournetwork-agency-evaluation-source-checks",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "tiktok-400k-500k-engagement-verified-cohort",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "emv-meaning-executive-report-annotation",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "brand-deals-commercial-memo-content-brief",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "munich-influencer-agencies-local-coordination",
+    "date": "2026-11-03",
+    "topic": "outreach"
+  },
+  {
+    "slug": "engagement-rate-formula-metric-contract",
+    "date": "2026-11-03",
+    "topic": "analytics"
+  },
+  {
+    "slug": "technology-disruption-influencer-marketing-change-register",
+    "date": "2026-11-03",
+    "topic": "ai"
+  },
+  {
+    "slug": "what-is-travel-influencer-destination-brief",
+    "date": "2026-11-03",
+    "topic": "discovery"
+  },
+  {
+    "slug": "join-paid-partnership-programs-offer-reading",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "brand-ambassador-customer-facing-explanation",
+    "date": "2026-11-03",
+    "topic": "commercial"
+  },
+  {
+    "slug": "influencer-marketing-agencies-operating-rhythm",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "optimize-influencer-campaigns-bottleneck-decisions",
+    "date": "2026-11-03",
+    "topic": "campaign"
+  },
+  {
+    "slug": "free-instagram-followers-organic-audience-plan",
+    "date": "2026-11-04",
+    "topic": "campaign"
+  },
+  {
+    "slug": "what-is-reddit-brand-community-context",
+    "date": "2026-11-04",
+    "topic": "discovery"
+  },
+  {
+    "slug": "social-media-marketing-operating-plan",
+    "date": "2026-11-04",
+    "topic": "campaign"
+  },
+  {
+    "slug": "free-instagram-likes-comparison-distortion",
+    "date": "2026-11-04",
+    "topic": "analytics"
+  },
+  {
+    "slug": "instagram-story-brand-sequence-brief",
+    "date": "2026-11-04",
+    "topic": "campaign"
+  },
+  {
+    "slug": "use-pinterest-brand-search-content-planning",
+    "date": "2026-11-04",
+    "topic": "campaign"
+  },
+  {
+    "slug": "grin-creator-product-program-task-fit",
+    "date": "2026-11-04",
+    "topic": "commercial"
+  },
+  {
+    "slug": "free-instagram-followers-offer-claim-literacy",
+    "date": "2026-11-04",
+    "topic": "analytics"
+  },
+  {
+    "slug": "clickbank-brand-affiliate-offer-review",
+    "date": "2026-11-04",
+    "topic": "commercial"
+  },
+  {
+    "slug": "amazon-storefront-creator-brand-program-routes",
+    "date": "2026-11-04",
+    "topic": "commercial"
+  },
+  {
+    "slug": "socialblade-data-reporting-handoff",
+    "date": "2026-11-04",
+    "topic": "analytics"
+  },
+  {
+    "slug": "socialblade-official-site-identity-navigation",
+    "date": "2026-11-04",
+    "topic": "commercial"
+  },
+  {
+    "slug": "linktree-brand-destination-hierarchy",
+    "date": "2026-11-04",
+    "topic": "campaign"
+  },
+  {
+    "slug": "google-business-profile-manager-local-collaboration",
+    "date": "2026-11-04",
+    "topic": "campaign"
+  },
+  {
+    "slug": "trending-social-content-signal-brief",
+    "date": "2026-11-04",
+    "topic": "campaign"
+  },
+  {
+    "slug": "benchmarking-creator-pilot-comparison-design",
+    "date": "2026-11-04",
+    "topic": "analytics"
+  },
+  {
+    "slug": "free-tiktok-likes-engagement-literacy",
+    "date": "2026-11-04",
+    "topic": "analytics"
+  },
+  {
+    "slug": "social-blade-public-channel-statistics",
+    "date": "2026-11-04",
+    "topic": "analytics"
+  },
+  {
+    "slug": "reels-brand-education-content-assignment",
+    "date": "2026-11-04",
+    "topic": "campaign"
+  },
+  {
+    "slug": "bluesky-social-brand-public-conversation",
+    "date": "2026-11-04",
+    "topic": "discovery"
+  },
+  {
+    "slug": "later-social-influence-services-task-fit",
+    "date": "2026-11-04",
+    "topic": "commercial"
+  },
+  {
+    "slug": "instagram-verification-routes-evidence",
+    "date": "2026-11-05",
+    "topic": "commercial"
+  },
+  {
+    "slug": "brandwatch-listening-influence-task-pilot",
+    "date": "2026-11-05",
+    "topic": "commercial"
+  },
+  {
+    "slug": "tiktok-updates-change-control-register",
+    "date": "2026-11-05",
+    "topic": "campaign"
+  },
+  {
+    "slug": "best-tiktok-hashtags-query-fit-experiment",
+    "date": "2026-11-05",
+    "topic": "campaign"
+  },
+  {
+    "slug": "tiktok-followers-count-cohort-fit",
+    "date": "2026-11-05",
+    "topic": "analytics"
+  },
+  {
+    "slug": "facebook-marketing-page-service-workflow",
+    "date": "2026-11-05",
+    "topic": "campaign"
+  },
+  {
+    "slug": "instagram-ads-creator-placement-preflight",
+    "date": "2026-11-05",
+    "topic": "commercial"
+  },
+  {
+    "slug": "twitch-statistics-live-sponsor-window",
+    "date": "2026-11-05",
+    "topic": "analytics"
+  },
+  {
+    "slug": "tiktok-likes-creative-response-reading",
+    "date": "2026-11-05",
+    "topic": "analytics"
+  },
+  {
+    "slug": "tiktok-views-count-definition-comparison",
+    "date": "2026-11-05",
+    "topic": "analytics"
+  },
+  {
+    "slug": "free-tiktok-views-promotion-literacy",
+    "date": "2026-11-05",
+    "topic": "analytics"
+  },
+  {
+    "slug": "make-instagram-reel-production-review",
+    "date": "2026-11-05",
+    "topic": "campaign"
+  },
+  {
+    "slug": "app-bluesky-official-entry-identity-check",
+    "date": "2026-11-05",
+    "topic": "commercial"
+  },
+  {
+    "slug": "what-is-bluesky-at-protocol-brand-context",
+    "date": "2026-11-05",
+    "topic": "discovery"
+  },
+  {
+    "slug": "activewear-apparel-brands-movement-evidence",
+    "date": "2026-11-05",
+    "topic": "discovery"
+  },
+  {
+    "slug": "walmart-creator-retail-placement-commission",
+    "date": "2026-11-05",
+    "topic": "commercial"
+  },
+  {
+    "slug": "instagram-followers-reach-denominator",
+    "date": "2026-11-05",
+    "topic": "analytics"
+  },
+  {
+    "slug": "youtubed-youtube-video-provenance",
+    "date": "2026-11-05",
+    "topic": "campaign"
+  },
+  {
+    "slug": "instagram-stories-frame-level-reporting",
+    "date": "2026-11-05",
+    "topic": "analytics"
+  },
+  {
+    "slug": "bluesky-app-editorial-desk-workflow",
+    "date": "2026-11-05",
+    "topic": "campaign"
+  },
+  {
+    "slug": "free-tiktok-followers-organic-learning-plan",
+    "date": "2026-11-05",
+    "topic": "campaign"
+  },
+  {
+    "slug": "instamark-followers-source-verification",
+    "date": "2026-11-05",
+    "topic": "analytics"
+  },
+  {
+    "slug": "tiktok-creator-rewards-brand-budget-boundary",
+    "date": "2026-11-05",
+    "topic": "commercial"
+  },
+  {
+    "slug": "go-live-tiktok-account-readiness",
+    "date": "2026-11-05",
+    "topic": "campaign"
+  },
+  {
+    "slug": "dancer-creator-movement-production-brief",
+    "date": "2026-11-05",
+    "topic": "discovery"
+  },
+  {
+    "slug": "tiktok-duet-brand-response-brief",
+    "date": "2026-11-05",
+    "topic": "campaign"
+  },
+  {
+    "slug": "tiktokers-brand-shortlist-production-fit",
+    "date": "2026-11-06",
+    "topic": "discovery"
+  },
+  {
+    "slug": "hypeauditor-score-evidence-review",
+    "date": "2026-11-06",
+    "topic": "analytics"
+  },
+  {
+    "slug": "youtube-subscribers-count-and-active-viewers",
+    "date": "2026-11-06",
+    "topic": "analytics"
+  },
+  {
+    "slug": "childhood-youtuber-archive-reuse-review",
+    "date": "2026-11-06",
+    "topic": "commercial"
+  },
+  {
+    "slug": "twitter-algorithm-x-feed-evidence",
+    "date": "2026-11-06",
+    "topic": "analytics"
+  },
+  {
+    "slug": "upfluence-shopify-attribution-pilot",
+    "date": "2026-11-06",
+    "topic": "commercial"
   }
 ];
