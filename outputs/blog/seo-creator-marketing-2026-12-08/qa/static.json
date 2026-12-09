@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-08",
+  "article_html_pages": 24,
+  "results": [
+    {
+      "slug": "linkin-bio-company-later-product-identity",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "linkin-bio-company-later-product-identity",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "iso-facebook-community-creator-request",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "iso-facebook-community-creator-request",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "tiktok-trends-june-2026-creator-format-notes",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "tiktok-trends-june-2026-creator-format-notes",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-boomerang-creator-motion-capture",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-boomerang-creator-motion-capture",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "lnk-bio-creator-link-plan-reference",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "lnk-bio-creator-link-plan-reference",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "milkshake-link-in-bio-2026-plan-costs",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "milkshake-link-in-bio-2026-plan-costs",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "mavely-later-creator-affiliate-route",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "mavely-later-creator-affiliate-route",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "local-social-media-management-creator-fieldwork",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "local-social-media-management-creator-fieldwork",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-story-night-mode-capture-theme",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "instagram-story-night-mode-capture-theme",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "tiktok-account-types-creator-business-roles",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "tiktok-account-types-creator-business-roles",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 3,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "youtube-company-revenue-creator-context",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "youtube-company-revenue-creator-context",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "youtube-user-count-creator-audience-scope",
+      "lang": "zh-CN",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    },
+    {
+      "slug": "youtube-user-count-creator-audience-scope",
+      "lang": "en",
+      "metadata": "passed",
+      "sources": 2,
+      "internals": 2,
+      "assets": "passed"
+    }
+  ],
+  "figurePreflight": {
+    "pass": 0,
+    "fail": 0,
+    "review": 60
+  }
+}

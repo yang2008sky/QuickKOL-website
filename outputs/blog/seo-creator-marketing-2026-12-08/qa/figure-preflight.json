@@ -1,0 +1,550 @@
+{
+  "counts": {
+    "pass": 0,
+    "fail": 0,
+    "review": 60
+  },
+  "results": [
+    {
+      "article_slug": "linkin-bio-company-later-product-identity",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/linkin-bio-company-later-product-identity.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 2
+    },
+    {
+      "article_slug": "linkin-bio-company-later-product-identity",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/linkin-bio-company-later-product-identity.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 3
+    },
+    {
+      "article_slug": "linkin-bio-company-later-product-identity",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/linkin-bio-company-later-product-identity.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 4
+    },
+    {
+      "article_slug": "linkin-bio-company-later-product-identity",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/linkin-bio-company-later-product-identity.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 5
+    },
+    {
+      "article_slug": "iso-facebook-community-creator-request",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/iso-facebook-community-creator-request.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 6
+    },
+    {
+      "article_slug": "iso-facebook-community-creator-request",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/iso-facebook-community-creator-request.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 7
+    },
+    {
+      "article_slug": "iso-facebook-community-creator-request",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/iso-facebook-community-creator-request.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 8
+    },
+    {
+      "article_slug": "iso-facebook-community-creator-request",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/iso-facebook-community-creator-request.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 9
+    },
+    {
+      "article_slug": "tiktok-trends-june-2026-creator-format-notes",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/tiktok-trends-june-2026-creator-format-notes.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 10
+    },
+    {
+      "article_slug": "tiktok-trends-june-2026-creator-format-notes",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/tiktok-trends-june-2026-creator-format-notes.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 11
+    },
+    {
+      "article_slug": "tiktok-trends-june-2026-creator-format-notes",
+      "page_locale": "zh-CN",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/tiktok-trends-june-2026-creator-format-notes-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 12
+    },
+    {
+      "article_slug": "tiktok-trends-june-2026-creator-format-notes",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/tiktok-trends-june-2026-creator-format-notes.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 13
+    },
+    {
+      "article_slug": "tiktok-trends-june-2026-creator-format-notes",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/tiktok-trends-june-2026-creator-format-notes.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 14
+    },
+    {
+      "article_slug": "tiktok-trends-june-2026-creator-format-notes",
+      "page_locale": "en",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/tiktok-trends-june-2026-creator-format-notes-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 15
+    },
+    {
+      "article_slug": "instagram-boomerang-creator-motion-capture",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/instagram-boomerang-creator-motion-capture.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 16
+    },
+    {
+      "article_slug": "instagram-boomerang-creator-motion-capture",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/instagram-boomerang-creator-motion-capture.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 17
+    },
+    {
+      "article_slug": "instagram-boomerang-creator-motion-capture",
+      "page_locale": "zh-CN",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/instagram-boomerang-creator-motion-capture-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 18
+    },
+    {
+      "article_slug": "instagram-boomerang-creator-motion-capture",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/instagram-boomerang-creator-motion-capture.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 19
+    },
+    {
+      "article_slug": "instagram-boomerang-creator-motion-capture",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/instagram-boomerang-creator-motion-capture.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 20
+    },
+    {
+      "article_slug": "instagram-boomerang-creator-motion-capture",
+      "page_locale": "en",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/instagram-boomerang-creator-motion-capture-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 21
+    },
+    {
+      "article_slug": "lnk-bio-creator-link-plan-reference",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/lnk-bio-creator-link-plan-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 22
+    },
+    {
+      "article_slug": "lnk-bio-creator-link-plan-reference",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/lnk-bio-creator-link-plan-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 23
+    },
+    {
+      "article_slug": "lnk-bio-creator-link-plan-reference",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/lnk-bio-creator-link-plan-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 24
+    },
+    {
+      "article_slug": "lnk-bio-creator-link-plan-reference",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/lnk-bio-creator-link-plan-reference.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 25
+    },
+    {
+      "article_slug": "milkshake-link-in-bio-2026-plan-costs",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/milkshake-link-in-bio-2026-plan-costs.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 26
+    },
+    {
+      "article_slug": "milkshake-link-in-bio-2026-plan-costs",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/milkshake-link-in-bio-2026-plan-costs.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 27
+    },
+    {
+      "article_slug": "milkshake-link-in-bio-2026-plan-costs",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/milkshake-link-in-bio-2026-plan-costs.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 28
+    },
+    {
+      "article_slug": "milkshake-link-in-bio-2026-plan-costs",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/milkshake-link-in-bio-2026-plan-costs.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 29
+    },
+    {
+      "article_slug": "mavely-later-creator-affiliate-route",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/mavely-later-creator-affiliate-route.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 30
+    },
+    {
+      "article_slug": "mavely-later-creator-affiliate-route",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/mavely-later-creator-affiliate-route.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 31
+    },
+    {
+      "article_slug": "mavely-later-creator-affiliate-route",
+      "page_locale": "zh-CN",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/mavely-later-creator-affiliate-route-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 32
+    },
+    {
+      "article_slug": "mavely-later-creator-affiliate-route",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/mavely-later-creator-affiliate-route.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 33
+    },
+    {
+      "article_slug": "mavely-later-creator-affiliate-route",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/mavely-later-creator-affiliate-route.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 34
+    },
+    {
+      "article_slug": "mavely-later-creator-affiliate-route",
+      "page_locale": "en",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/mavely-later-creator-affiliate-route-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 35
+    },
+    {
+      "article_slug": "local-social-media-management-creator-fieldwork",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/local-social-media-management-creator-fieldwork.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 36
+    },
+    {
+      "article_slug": "local-social-media-management-creator-fieldwork",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/local-social-media-management-creator-fieldwork.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 37
+    },
+    {
+      "article_slug": "local-social-media-management-creator-fieldwork",
+      "page_locale": "zh-CN",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/local-social-media-management-creator-fieldwork-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 38
+    },
+    {
+      "article_slug": "local-social-media-management-creator-fieldwork",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/local-social-media-management-creator-fieldwork.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 39
+    },
+    {
+      "article_slug": "local-social-media-management-creator-fieldwork",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/local-social-media-management-creator-fieldwork.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 40
+    },
+    {
+      "article_slug": "local-social-media-management-creator-fieldwork",
+      "page_locale": "en",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/local-social-media-management-creator-fieldwork-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 41
+    },
+    {
+      "article_slug": "instagram-story-night-mode-capture-theme",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/instagram-story-night-mode-capture-theme.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 42
+    },
+    {
+      "article_slug": "instagram-story-night-mode-capture-theme",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/instagram-story-night-mode-capture-theme.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 43
+    },
+    {
+      "article_slug": "instagram-story-night-mode-capture-theme",
+      "page_locale": "zh-CN",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/instagram-story-night-mode-capture-theme-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 44
+    },
+    {
+      "article_slug": "instagram-story-night-mode-capture-theme",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/instagram-story-night-mode-capture-theme.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 45
+    },
+    {
+      "article_slug": "instagram-story-night-mode-capture-theme",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/instagram-story-night-mode-capture-theme.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 46
+    },
+    {
+      "article_slug": "instagram-story-night-mode-capture-theme",
+      "page_locale": "en",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/instagram-story-night-mode-capture-theme-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 47
+    },
+    {
+      "article_slug": "tiktok-account-types-creator-business-roles",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/tiktok-account-types-creator-business-roles.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 48
+    },
+    {
+      "article_slug": "tiktok-account-types-creator-business-roles",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/tiktok-account-types-creator-business-roles.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 49
+    },
+    {
+      "article_slug": "tiktok-account-types-creator-business-roles",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/tiktok-account-types-creator-business-roles.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 50
+    },
+    {
+      "article_slug": "tiktok-account-types-creator-business-roles",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/tiktok-account-types-creator-business-roles.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 51
+    },
+    {
+      "article_slug": "youtube-company-revenue-creator-context",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/youtube-company-revenue-creator-context.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 52
+    },
+    {
+      "article_slug": "youtube-company-revenue-creator-context",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/youtube-company-revenue-creator-context.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 53
+    },
+    {
+      "article_slug": "youtube-company-revenue-creator-context",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/youtube-company-revenue-creator-context.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 54
+    },
+    {
+      "article_slug": "youtube-company-revenue-creator-context",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/youtube-company-revenue-creator-context.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 55
+    },
+    {
+      "article_slug": "youtube-user-count-creator-audience-scope",
+      "page_locale": "zh-CN",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/youtube-user-count-creator-audience-scope.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 56
+    },
+    {
+      "article_slug": "youtube-user-count-creator-audience-scope",
+      "page_locale": "zh-CN",
+      "placement": "social",
+      "asset_path": "public/assets/blog/youtube-user-count-creator-audience-scope.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 57
+    },
+    {
+      "article_slug": "youtube-user-count-creator-audience-scope",
+      "page_locale": "zh-CN",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/youtube-user-count-creator-audience-scope-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 58
+    },
+    {
+      "article_slug": "youtube-user-count-creator-audience-scope",
+      "page_locale": "en",
+      "placement": "cover",
+      "asset_path": "public/assets/blog/youtube-user-count-creator-audience-scope.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 59
+    },
+    {
+      "article_slug": "youtube-user-count-creator-audience-scope",
+      "page_locale": "en",
+      "placement": "social",
+      "asset_path": "public/assets/blog/youtube-user-count-creator-audience-scope.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 60
+    },
+    {
+      "article_slug": "youtube-user-count-creator-audience-scope",
+      "page_locale": "en",
+      "placement": "inline",
+      "asset_path": "public/assets/blog/youtube-user-count-creator-audience-scope-photo.jpg",
+      "status": "review",
+      "reason": "Non-SVG asset: inspect visible text and language visually.",
+      "row": 61
+    }
+  ],
+  "visual_review_required": true
+}

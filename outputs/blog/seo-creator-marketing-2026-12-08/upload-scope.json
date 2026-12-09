@@ -1,0 +1,31 @@
+{
+  "upload_date": "2026-12-09",
+  "article_date": "2026-12-08",
+  "branch": "seo-blog",
+  "remoteBase": "7b7f5d09e1181fdd2c2a475d59fcd350d7e99d8b",
+  "ownerBaseMessage": "Archive twenty-two delivered articles after main integration 6f015aa",
+  "scope": "outputs/blog/seo-creator-marketing-2026-12-08/",
+  "new_bilingual_articles": 12,
+  "markdown_files": 24,
+  "cover_photographs": 12,
+  "inline_photographs": 6,
+  "native_tables": 6,
+  "input_keywords": 44,
+  "paused": [
+    "mavenly"
+  ],
+  "module": "src/blog-december-eighth.js",
+  "export": "decemberEighthPosts",
+  "githubUploaded": "See containing commit",
+  "productionPublished": false,
+  "rootWebsiteCodeApplied": false,
+  "local_only": [
+    "source PNGs",
+    "screenshots",
+    "raw research responses",
+    "draft helper scripts",
+    "Skill backups",
+    "dependencies",
+    "preview integration"
+  ]
+}

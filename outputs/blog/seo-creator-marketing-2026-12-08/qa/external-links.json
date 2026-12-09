@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-08",
+  "results": [
+    {
+      "url": "https://later.com/link-in-bio/",
+      "status": 200,
+      "finalUrl": "https://later.com/link-in-bio/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://help.later.com/hc/en-us/articles/360045129433-Where-Are-My-Link-in-Bio-Links",
+      "status": 200,
+      "finalUrl": "https://help.later.com/en/articles/14681729",
+      "category": "reachable"
+    },
+    {
+      "url": "https://later.com/social-media-glossary/iso/",
+      "status": 200,
+      "finalUrl": "https://later.com/social-media-glossary/iso/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://www.iso.org/about",
+      "status": 403,
+      "finalUrl": "https://www.iso.org/about",
+      "category": "restricted-or-non-success"
+    },
+    {
+      "url": "https://later.com/blog/tiktok-trends/",
+      "status": 200,
+      "finalUrl": "https://later.com/blog/tiktok-trends/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/commercial-use-of-music-on-tiktok",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://eventsmanager.facebook.com/business/learn/lessons/instagram-stories?locale=en_GB",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://support.apple.com/en-us/104966",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/en-us/104966",
+      "category": "reachable"
+    },
+    {
+      "url": "https://lnk.bio/",
+      "status": 403,
+      "finalUrl": "https://lnk.bio/",
+      "category": "restricted-or-non-success"
+    },
+    {
+      "url": "https://lnk.bio/linkin/smarter-timezone-display-for-scheduled-links-on-lnkbio",
+      "status": 403,
+      "finalUrl": "https://lnk.bio/linkin/smarter-timezone-display-for-scheduled-links-on-lnkbio",
+      "category": "restricted-or-non-success"
+    },
+    {
+      "url": "https://milkshake.app/how-it-works/",
+      "status": 200,
+      "finalUrl": "https://milkshake.app/how-it-works/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://milkshake.app/pricing/",
+      "status": 200,
+      "finalUrl": "https://milkshake.app/pricing/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://help.milkshake.app/en/articles/15159788-how-stripe-and-milkshake-fees-work",
+      "status": 200,
+      "finalUrl": "https://help.milkshake.app/en/articles/15159788-how-stripe-and-milkshake-fees-work",
+      "category": "reachable"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/later-surpasses-300-million-in-creator-payouts-as-revenue-more-than-doubles-in-two-years-302866533.html",
+      "status": 200,
+      "finalUrl": "https://www.prnewswire.com/news-releases/later-surpasses-300-million-in-creator-payouts-as-revenue-more-than-doubles-in-two-years-302866533.html",
+      "category": "reachable"
+    },
+    {
+      "url": "https://later.com/creator/",
+      "status": 200,
+      "finalUrl": "https://later.com/creator/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+      "status": 200,
+      "finalUrl": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+      "category": "reachable"
+    },
+    {
+      "url": "https://support.google.com/business/answer/7091?hl=en",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://support.google.com/business/answer/7163406?hl=en",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://android-developers.googleblog.com/2024/12/instagram-on-android-low-light-photos.html",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://support.tiktok.com/en/using-tiktok/growing-your-audience/switching-to-a-creator-or-business-account",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://ads.tiktok.com/resources/help/article/tiktok-and-tiktok-business-account-types",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/commercial-use-of-music-on-tiktok?lang=en",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000344/goog014907-ars.pdf",
+      "status": 200,
+      "finalUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000344/goog014907-ars.pdf",
+      "category": "reachable"
+    },
+    {
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+      "status": 403,
+      "finalUrl": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+      "category": "restricted-or-non-success"
+    },
+    {
+      "url": "https://blog.youtube/press/",
+      "status": 200,
+      "finalUrl": "https://blog.youtube/press/",
+      "category": "reachable"
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/9314416?hl=en",
+      "status": null,
+      "category": "network-unverified",
+      "error": "TypeError"
+    }
+  ],
+  "note": "HTTP reachability is separate from source fact review; 403,429 and timeouts do not establish a broken page."
+}
