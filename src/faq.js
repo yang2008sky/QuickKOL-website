@@ -1,5 +1,6 @@
 import './faq.css';
 import { initI18n, setPageLocale, localizeCopy, applyTranslations, loadLocale } from './i18n.js';
+import { pricingQuestions } from './pricing-faq.js';
 
 const questions = [
   [
@@ -62,76 +63,7 @@ const questions = [
       "Yes. Start with one brief, search, or shortlist. Once your criteria and workflow are stable, gradually hand outreach and follow-up to Agent."
     ]
   ],
-  [
-    [
-      "可以先免费试用吗？",
-      "Can I try QuickKOL for free?"
-    ],
-    [
-      "可以。免费用户每天获得 3 个积分，可用于体验基础搜索和查看达人数据，再根据使用需求选择套餐。",
-      "Yes. Free users receive 3 credits per day to try basic search and creator data before choosing a plan."
-    ]
-  ],
-  [
-    [
-      "月付和年付有什么区别？",
-      "How do monthly and yearly billing differ?"
-    ],
-    [
-      "月付按月收取 $29 / $59 / $299。年付一次收取全年费用 $228 / $588 / $3,108，折合每月 $19 / $49 / $259；套餐卡片中的额度均为每月额度。",
-      "Monthly plans cost $29 / $59 / $299 per month. Yearly plans are billed once at $228 / $588 / $3,108 per year, equivalent to $19 / $49 / $259 per month. The allowances shown on each card are monthly allowances."
-    ]
-  ],
-  [
-    [
-      "积分如何计费？",
-      "How billing works"
-    ],
-    [
-      "按功能与实际用量扣除积分，每一项计费都有明确标准。",
-      "Credits are charged by feature and usage, with a clear rate for every action."
-    ]
-  ],
-  [
-    [
-      "可以升级或降级套餐吗？",
-      "Can I upgrade or downgrade my plan?"
-    ],
-    [
-      "可以。套餐变更通常在下一个计费周期开始时生效，在此之前，当前套餐的额度与权益继续有效。",
-      "Yes. Plan changes typically take effect at the start of the next billing cycle. Your current quota and features remain in effect until then."
-    ]
-  ],
-  [
-    [
-      "支持哪些支付方式？",
-      "What payment methods are supported?"
-    ],
-    [
-      "QuickKOL 通过 Stripe 处理付款。你可以在结账页面使用信用卡，或选择 Stripe 支持的其他方式，例如支付宝；具体以结账页显示为准。",
-      "Payments are processed through Stripe. Use a credit card or other supported methods such as Alipay. Available methods are shown at checkout."
-    ]
-  ],
-  [
-    [
-      "如何查看剩余额度和重置时间？",
-      "Where can I check my remaining allowance?"
-    ],
-    [
-      "打开 QuickKOL 账户页面，即可查看剩余积分和下次重置时间。不同操作会消耗相应额度，例如达人搜索、数据查看或高级功能。",
-      "Open your QuickKOL account page to see your remaining credits and next reset time. Credits are deducted by action, such as creator searches, data views or advanced features."
-    ]
-  ],
-  [
-    [
-      "团队协作应该选择哪个套餐？",
-      "Which plan supports team collaboration?"
-    ],
-    [
-      "Max 套餐包含成员管理；Performance 和 Max 均支持批量邮箱匹配与数据导出。如需了解团队席位或更大规模的使用需求，请联系 support@quickkol.com。",
-      "Max includes member management. Performance and Max both support bulk email matching and data export. For team seats or larger usage requirements, contact support@quickkol.com."
-    ]
-  ]
+  ...pricingQuestions
 ];
 const arrow = '<i class="ph ph-arrow-right" aria-hidden="true"></i>';
 
@@ -156,9 +88,9 @@ export function mountFaq(initialLocale) {
         <p>${copy('关于达人发现、AI Agent、套餐与积分计费，在这里找到答案。', 'Answers about creator discovery, AI Agent, plans, and credit billing.')}</p>
       </section>
       <section class="faq-page-list" aria-label="${copy('常见问题', 'FAQ')}">
-        ${questions.map(([question, answer], index) => `<details id="faq-question-${index}" ${openQuestions.includes(`faq-question-${index}`) ? 'open' : ''}>
+        ${questions.map(([question, answer, href], index) => `<details id="faq-question-${index}" ${openQuestions.includes(`faq-question-${index}`) ? 'open' : ''}>
           <summary><span class="faq-page-number" aria-hidden="true">${String(index + 1).padStart(2, '0')}</span><span>${copy(...question)}</span><i class="ph ph-plus" aria-hidden="true"></i></summary>
-          <div class="faq-page-answer"><p>${copy(...answer)}</p>${question[1] === 'How billing works' ? `<a href="/pricing/#usage">${copy('用量与计费，清楚明白', 'How billing works')} ${arrow}</a>` : ''}</div>
+          <div class="faq-page-answer"><p>${copy(...answer)}</p>${href ? `<a href="${href}">${copy('用量与计费，清楚明白', 'How billing works')} ${arrow}</a>` : ''}</div>
         </details>`).join('')}
       </section>
       <section class="faq-page-contact" aria-labelledby="faq-contact-title">

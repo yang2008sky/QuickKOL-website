@@ -1,23 +1,20 @@
 import './pricing.css';
 import { initI18n, setPageLocale, localizeCopy, applyTranslations, loadLocale } from './i18n.js';
+import { pricingQuestions } from './pricing-faq.js';
 
 // USD prices confirmed for this page; yearly prices are billed once per year.
 const plans = [
-  { name: 'Launch', price: 29, yearlyPrice: 228, searches: 50, emails: 300, monitoring: 100, icon: 'ph-rocket-launch', description: ['轻量起步，开启第一次达人合作', 'A simple start for your first creator campaign'] },
-  { name: 'Performance', price: 59, yearlyPrice: 588, searches: 500, emails: 3000, monitoring: 600, icon: 'ph-lightning', description: ['让日常达人营销，更高效地运转', 'More capacity for your everyday creator marketing'] },
-  { name: 'Max', price: 299, yearlyPrice: 3108, searches: 3000, emails: 20000, monitoring: 1000, icon: 'ph-users-three', description: ['为规模化合作与团队协作而准备', 'Built for creator marketing at scale'] },
+  { name: 'Launch', price: 29, yearlyPrice: 228, credits: 200, outreach: 2000, emailMatches: 200, accounts: 1, icon: 'ph-rocket-launch', description: ['轻量起步，开启第一次达人合作', 'A simple start for your first creator campaign'] },
+  { name: 'Performance', price: 59, yearlyPrice: 588, credits: 500, outreach: 5000, emailMatches: 500, accounts: 3, icon: 'ph-lightning', description: ['让日常达人营销，更高效地运转', 'More capacity for your everyday creator marketing'] },
+  { name: 'Max', price: 299, yearlyPrice: 3108, credits: 3000, outreach: 30000, emailMatches: 3000, accounts: 10, icon: 'ph-users-three', description: ['为规模化合作与团队协作而准备', 'Built for creator marketing at scale'] },
 ];
 const check = '<i class="ph ph-check" aria-hidden="true"></i>';
 const arrow = '<i class="ph ph-arrow-right" aria-hidden="true"></i>';
 const workspaceUrl = 'https://app.quickkol.com/en/login';
-const creditBilling = [
-  { feature: ['QuickKOL AI Flash', 'QuickKOL AI Flash'], icon: 'ph-lightning', credits: 1, unit: ['2 位达人', '2 creators'], detail: ['快速获取结果', 'fast results'] },
-  { feature: ['QuickKOL AI 深度搜索', 'QuickKOL AI Deep Search'], icon: 'ph-magnifying-glass', credits: 1, unit: ['位达人', 'creator'], detail: ['实时数据与深度分析', 'live data and deeper analysis'] },
-  { feature: ['邮箱查找', 'Find emails'], icon: 'ph-envelope-simple', credits: 0.2, unit: ['有效达人链接', 'valid creator link'] },
-  { feature: ['受众分析', 'Audience analysis'], icon: 'ph-users-three', credits: 40, unit: ['次分析', 'analysis'] },
-  { feature: ['虚假粉丝检测', 'Fake follower detection'], icon: 'ph-shield-check', credits: 30, unit: ['份报告', 'report'] },
-  { feature: ['Campaign 数据监控', 'Campaign tracking'], icon: 'ph-chart-line-up', credits: 0.2, unit: ['次采集', 'collection'] },
-  { feature: ['评论情感分析', 'Comment sentiment analysis'], icon: 'ph-chat-text', credits: 1, unit: ['50 条评论', '50 comments'] },
+const planCreditRates = [
+  { feature: ['达人搜索', 'Creator search'], icon: 'ph-magnifying-glass', rate: ['1 积分 / 次搜索', '1 credit / search'] },
+  { feature: ['受众分析', 'Audience analysis'], icon: 'ph-users-three', rate: ['2 积分 / 次分析', '2 credits / analysis'] },
+  { feature: ['数据监控', 'Data monitoring'], icon: 'ph-chart-line-up', rate: ['0.05 积分 / 条链接', '0.05 credits / link'] },
 ];
 
 export function mountPricing(initialLocale) {
@@ -61,57 +58,54 @@ export function mountPricing(initialLocale) {
               <p class="pricing-plan-description">${copy(...plan.description)}</p>
               <div class="pricing-price-block">
                 <p class="pricing-price"><span class="pricing-currency">$</span><strong data-plan-price>${billingCycle === 'yearly' ? plan.yearlyPrice / 12 : plan.price}</strong><span>${copy('/ 月', '/ month')}</span></p>
-                <p class="pricing-price-note"><span data-billing-note></span><small class="pricing-savings" data-plan-savings></small></p>
+                <p class="pricing-price-note">
+                  <span class="pricing-price-monthly">${copy('按月支付 · USD', 'Billed monthly · USD')}</span>
+                  <span class="pricing-price-yearly">
+                    <span>${copy(`每年支付 $${number(plan.yearlyPrice)} USD`, `$${number(plan.yearlyPrice)} USD billed yearly`)}</span>
+                    <small class="pricing-savings">${copy(`每年省 $${number(plan.price * 12 - plan.yearlyPrice)}`, `Save $${number(plan.price * 12 - plan.yearlyPrice)}/year`)}</small>
+                  </span>
+                </p>
               </div>
-              <a class="button ${index === 1 ? 'button-primary' : 'button-secondary'}" href="${workspaceUrl}">${copy(`选择 ${plan.name}`, `Choose ${plan.name}`)} ${arrow}</a>
               <div class="pricing-card-features">
                 <p>${copy('每月套餐额度', 'Monthly plan allowances')}</p>
                 <ul class="pricing-quota-list">
-                  <li>${check}<span>${copy('达人搜索', 'Creator searches')}</span><b>${number(plan.searches)}</b></li>
-                  <li>${check}<span>${copy('邮箱匹配', 'Email matches')}</span><b>${number(plan.emails)}</b></li>
-                  <li>${check}<span>${copy('数据监控', 'Data monitoring')}</span><b>${number(plan.monitoring)}</b></li>
+                  <li>${check}<span>${copy('每月积分', 'Monthly credits')}</span><b>${number(plan.credits)}</b></li>
+                  <li>${check}<span>${copy('邮件触达', 'Email outreach')}</span><b>${number(plan.outreach)}</b></li>
+                  <li>${check}<span>${copy('邮箱匹配', 'Email match')}</span><b>${number(plan.emailMatches)}</b></li>
                 </ul>
                 <ul class="pricing-feature-list">
-                  ${[['资料洞察', 'Profile insights'], ['达人收藏', 'Saved creators'], ['高级筛选', 'Advanced filters']].map((label) => `<li>${check}<span>${copy(...label)}</span><small>${copy('不限量', 'Unlimited')}</small></li>`).join('')}
-                  ${[['批量邮箱匹配', 'Bulk email matching'], ['数据导出', 'Data export'], ['成员管理', 'Member management']].map((label, feature) => {
-                    const included = feature === 2 ? index === 2 : index > 0;
-                    return `<li class="${included ? '' : 'is-unavailable'}">${included ? check : '<i class="ph ph-minus" aria-hidden="true"></i>'}<span>${copy(...label)}</span><small>${included ? copy('不限量', 'Unlimited') : copy('不包含', 'Not included')}</small></li>`;
-                  }).join('')}
+                  ${planCreditRates.map(({ feature, rate }) => `<li>${check}<span>${copy(...feature)}</span><small>${copy(...rate)}</small></li>`).join('')}
+                  <li>${plan.accounts === 1 ? '<i class="ph ph-minus" aria-hidden="true"></i>' : check}<span>${copy('成员管理', 'Member management')}</span><small>${plan.accounts === 1 ? copy('仅限 1 个账号', '1 account only') : copy(`${plan.accounts} 个账号`, `${plan.accounts} accounts`)}</small></li>
                 </ul>
               </div>
+              <a class="button ${index === 1 ? 'button-primary' : 'button-secondary'}" href="${workspaceUrl}">${copy(`选择 ${plan.name}`, `Choose ${plan.name}`)} ${arrow}</a>
             </article>
           `).join('')}
         </div>
-        <aside class="pricing-free-note"><span class="pricing-free-icon"><i class="ph ph-gift" aria-hidden="true"></i></span><div><b>${copy('先体验，再选择', 'Try it before you choose')}</b><p>${copy('免费用户每天可获得 3 个积分，用于体验基础搜索和达人数据。', 'Free users receive 3 credits a day to try basic search and creator data.')}</p></div><a href="${workspaceUrl}">${copy('免费开始', 'Start free')} ${arrow}</a></aside>
+        <aside class="pricing-free-note" aria-labelledby="pricing-free-title">
+          <span class="pricing-free-icon"><i class="ph ph-gift" aria-hidden="true"></i></span>
+          <div>
+            <h2 id="pricing-free-title">${copy('想体验一下 QuickKOL 吗？', 'Want to try QuickKOL?')}</h2>
+            <p>${copy('免费试用，送你 <strong>10 个积分</strong>。', 'Try it free with <strong>10 credits</strong> on us.')}</p>
+          </div>
+          <a class="button button-primary" href="${workspaceUrl}">${copy('免费开始', 'Start free')} ${arrow}</a>
+        </aside>
       </section>
 
       <section class="pricing-usage" id="usage" aria-labelledby="usage-title">
         <div class="pricing-section-heading"><p class="eyebrow">HOW BILLING WORKS</p><h2 id="usage-title">${copy('用量与计费，清楚明白', 'How billing works')}</h2><p>${copy('按功能与实际用量扣除积分，每一项计费都有明确标准。', 'Credits are charged by feature and usage, with a clear rate for every action.')}</p></div>
         <div class="pricing-usage-table"><table aria-labelledby="usage-title"><thead><tr><th scope="col">${copy('功能', 'Feature')}</th><th scope="col">${copy('积分计费', 'Credit billing')}</th></tr></thead><tbody>
-          ${creditBilling.map((item) => `<tr><th scope="row"><i class="ph ${item.icon}" aria-hidden="true"></i>${copy(...item.feature)}</th><td><strong class="pricing-billing-rate">${item.credits} ${copy('积分', item.credits === 1 ? 'credit' : 'credits')} / ${copy(...item.unit)}</strong>${item.detail ? `<span class="pricing-billing-detail">${copy(...item.detail)}</span>` : ''}</td></tr>`).join('')}
+          ${planCreditRates.map(({ feature, icon, rate }) => `<tr><th scope="row"><i class="ph ${icon}" aria-hidden="true"></i>${copy(...feature)}</th><td><strong class="pricing-billing-rate">${copy(...rate)}</strong></td></tr>`).join('')}
         </tbody></table></div>
-        <div class="pricing-billing-notes">
-          <p>${copy('评论情感分析按实际采集的评论数计费，每 50 条评论消耗 1 积分，不足 50 条按 50 条计。', 'Comment sentiment analysis costs 1 credit per 50 comments collected, rounded up to the next group of 50.')}</p>
-          <p>${copy('AI 搜索、相似达人查找与封面搜索按实际交付的达人数量计费；Campaign 数据监控按每次数据采集计费，系统失败时自动退还积分；受众分析因系统失败时也会自动退还积分。', 'AI search, find similar, and cover search are charged per delivered creator. Campaign tracking is charged per data collection, and system failures are refunded automatically. Audience-analysis system failures are also refunded automatically.')}</p>
-          <p>${copy('邮箱查找按有效且去重后的达人主页链接计费，即使该达人没有公开邮箱，也会扣除相应积分。', 'Email lookup is charged per valid deduplicated creator profile link, even when no public email is available.')}</p>
-        </div>
         <h3 class="pricing-automation-title" id="automation-title">${copy('自动化', 'Automation')}</h3>
         <div class="pricing-usage-table"><table aria-labelledby="automation-title"><thead><tr><th scope="col">${copy('功能', 'Feature')}</th><th scope="col">${copy('积分计费', 'Credit billing')}</th></tr></thead><tbody>
-          <tr><th scope="row"><i class="ph ph-flow-arrow" aria-hidden="true"></i>${copy('端到端 Campaign 自动化', 'End-to-end campaign automation')}</th><td><strong class="pricing-billing-rate">25 ${copy('积分 / 位达人', 'credits / creator')}</strong></td></tr>
+          <tr><th scope="row"><i class="ph ph-flow-arrow" aria-hidden="true"></i>${copy('端到端 Campaign 自动化', 'End-to-end campaign automation')}</th><td>${copy('执行时会按你要搜索的达人数量显示预计消耗的积分。', 'When you run the campaign, you’ll see a credit estimate based on how many creators you want to find.')}</td></tr>
         </tbody></table></div>
-        <p class="pricing-usage-note"><i class="ph ph-info" aria-hidden="true"></i>${copy('「不限量」指该项功能的使用权限，不代表搜索、邮箱匹配或数据监控额度不限量。', '“Unlimited” refers to access to that feature; search, email matching and monitoring allowances still apply.')}</p>
       </section>
 
       <section class="pricing-faq" id="faq" aria-labelledby="pricing-faq-title">
         <div class="pricing-section-heading"><p class="eyebrow">A FEW MORE DETAILS</p><h2 id="pricing-faq-title">${copy('关于订阅，你可能想知道', 'Questions? Let’s clear them up.')}</h2><p>${copy('选择之前，把常见问题讲清楚。', 'A few things to know before choosing your plan.')}</p></div>
-        <div class="pricing-faq-list">${[
-          [['可以先免费试用吗？', 'Can I try QuickKOL for free?'], ['可以。免费用户每天获得 3 个积分，可用于体验基础搜索和查看达人数据，再根据使用需求选择套餐。', 'Yes. Free users receive 3 credits per day to try basic search and creator data before choosing a plan.']],
-          [['月付和年付有什么区别？', 'How do monthly and yearly billing differ?'], ['月付按月收取 $29 / $59 / $299。年付一次收取全年费用 $228 / $588 / $3,108，折合每月 $19 / $49 / $259；套餐卡片中的额度均为每月额度。', 'Monthly plans cost $29 / $59 / $299 per month. Yearly plans are billed once at $228 / $588 / $3,108 per year, equivalent to $19 / $49 / $259 per month. The allowances shown on each card are monthly allowances.']],
-          [['可以升级或降级套餐吗？', 'Can I upgrade or downgrade my plan?'], ['可以。套餐变更通常在下一个计费周期开始时生效，在此之前，当前套餐的额度与权益继续有效。', 'Yes. Plan changes typically take effect at the start of the next billing cycle. Your current quota and features remain in effect until then.']],
-          [['支持哪些支付方式？', 'What payment methods are supported?'], ['QuickKOL 通过 Stripe 处理付款。你可以在结账页面使用信用卡，或选择 Stripe 支持的其他方式，例如支付宝；具体以结账页显示为准。', 'Payments are processed through Stripe. Use a credit card or other supported methods such as Alipay. Available methods are shown at checkout.']],
-          [['如何查看剩余额度和重置时间？', 'Where can I check my remaining allowance?'], ['打开 QuickKOL 账户页面，即可查看剩余积分和下次重置时间。不同操作会消耗相应额度，例如达人搜索、数据查看或高级功能。', 'Open your QuickKOL account page to see your remaining credits and next reset time. Credits are deducted by action, such as creator searches, data views or advanced features.']],
-          [['团队协作应该选择哪个套餐？', 'Which plan supports team collaboration?'], ['Max 套餐包含成员管理；Performance 和 Max 均支持批量邮箱匹配与数据导出。如需了解团队席位或更大规模的使用需求，请联系 support@quickkol.com。', 'Max includes member management. Performance and Max both support bulk email matching and data export. For team seats or larger usage requirements, contact support@quickkol.com.']],
-        ].map(([question, answer], index) => `<details id="pricing-faq-${index}" ${openFaqs.includes(`pricing-faq-${index}`) ? 'open' : ''}><summary>${copy(...question)}<i class="ph ph-plus" aria-hidden="true"></i></summary><p>${copy(...answer)}</p></details>`).join('')}</div>
+        <div class="pricing-faq-list">${pricingQuestions.map(([question, answer], index) => `<details id="pricing-faq-${index}" ${openFaqs.includes(`pricing-faq-${index}`) ? 'open' : ''}><summary>${copy(...question)}<i class="ph ph-plus" aria-hidden="true"></i></summary><p>${copy(...answer)}</p></details>`).join('')}</div>
       </section>
 
       <section class="final-cta" id="get-started" aria-labelledby="final-cta-title">
@@ -136,6 +130,7 @@ export function mountPricing(initialLocale) {
   function updateBilling(animate = false) {
     window.cancelAnimationFrame(priceFrame);
     const yearly = billingCycle === 'yearly';
+    main.dataset.billingCycle = billingCycle;
     const toggle = main.querySelector('[data-billing-toggle]');
     toggle.dataset.cycle = billingCycle;
     toggle.querySelectorAll('[data-billing-cycle]').forEach((button) => {
@@ -154,13 +149,6 @@ export function mountPricing(initialLocale) {
       const price = card.querySelector('[data-plan-price]');
       const target = yearly ? plan.yearlyPrice / 12 : plan.price;
       const from = Number(price.textContent.replaceAll(',', ''));
-      card.querySelector('[data-billing-note]').textContent = yearly
-        ? copy(`每年支付 $${number(plan.yearlyPrice)} USD`, `$${number(plan.yearlyPrice)} USD billed yearly`)
-        : copy('按月支付 · USD', 'Billed monthly · USD');
-      const savings = card.querySelector('[data-plan-savings]');
-      savings.hidden = !yearly;
-      const saved = plan.price * 12 - plan.yearlyPrice;
-      savings.textContent = copy(`每年省 $${number(saved)}`, `Save $${number(saved)}/year`);
       if (animate && !reducedMotion.matches) {
         const block = card.querySelector('.pricing-price-block');
         block.getAnimations().forEach((animation) => animation.cancel());
