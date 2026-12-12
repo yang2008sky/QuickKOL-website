@@ -195,7 +195,7 @@ export function applyTranslations(root = document.body) {
     const href = link.getAttribute('href');
     if (href.startsWith('//')) continue;
     const base = routePath(href);
-    if (!/^\/(?:$|[?#]|blog(?:\/|$)|tools\/|pricing(?:\/|$)|about(?:\/|$)|contact(?:\/|$)|faq(?:\/|$)|(?:privacy|terms)\.html(?:[?#]|$))/.test(base)) continue;
+    if (!/^\/(?:$|[?#]|blog(?:\/|$)|tools\/|pricing(?:\/|$)|creators(?:\/|$)|about(?:\/|$)|contact(?:\/|$)|faq(?:\/|$)|(?:privacy|terms)\.html(?:[?#]|$))/.test(base)) continue;
     const language = link.dataset.languageOption || pathLocale(window.location.pathname);
     const target = link.dataset.languageOption
       ? languageSwitchPath(window.location.pathname + window.location.search + window.location.hash, language)

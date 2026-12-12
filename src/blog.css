@@ -192,9 +192,6 @@ html[lang^='zh'] .blog-page .mobile-menu-button::before { content: '菜单'; }
 .blog-page-jump button { cursor: pointer; }
 .blog-page-buttons a:hover, .blog-page-jump button:hover { border-color: #2680ff; }
 .blog-pagination :focus-visible { outline: 2px solid #74aaff; outline-offset: 2px; }
-.blog-page-directory { flex-basis: 100%; color: #9a9da5; font-size: 12px; }
-.blog-page-directory summary { width: fit-content; margin-inline-start: auto; cursor: pointer; }
-.blog-page-directory .blog-page-buttons { margin-top: 12px; flex-wrap: wrap; justify-content: flex-end; }
 .blog-empty { padding: 70px 20px; border: 1px dashed #303136; border-radius: 14px; text-align: center; }
 .blog-empty .ph { color: #4b92ff; font-size: 32px; }
 .blog-empty h3 { margin: 16px 0 10px; font-size: 19px; }

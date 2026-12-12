@@ -30,12 +30,14 @@ test('Word and Excel exports include current metadata, adjustments and safely es
     const document = buildInvoiceDocument({ ...invoice, title: '<img onerror="bad">', from: 'Acme & Studio', notes: '</td><script>bad</script>' }, format);
     assert.ok(document.includes('INV20261009'));
     assert.ok(document.includes('PO-12'));
-    assert.ok(document.includes('$220.00'));
+    assert.match(document, /<td>Due date<\/td><td class="text">2026-10-23<\/td><\/tr><tr><td>Currency<\/td><td class="text">USD<\/td>/);
+    assert.match(document, /<td>Total amount<\/td><td>USD\s220\.00<\/td>/);
     assert.ok(document.includes('Amount paid'));
     assert.ok(document.includes('Acme &amp; Studio'));
     assert.ok(document.includes('&lt;script&gt;'));
     assert.ok(!document.includes('<script>'));
   }
   assert.match(invoiceMoney(123.45, 'EUR'), /€123.45/);
+  assert.match(invoiceMoney(123.45, 'EUR', 'code'), /^EUR\s123\.45$/);
   assert.match(invoiceMoney(123.45, 'JPY'), /123.45/);
 });

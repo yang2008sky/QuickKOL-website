@@ -1,4 +1,5 @@
 {
+  "For Creators": "Für Creator",
   "A creator and production team making product content together": "Ein Creator- und Produktionsteam, das gemeinsam Produktinhalte erstellt",
   "Rooted in the work we know": "Verwurzelt in der Arbeit, die wir kennen",
   "We’ve done the work.<br>Now, we’re making it <span>simpler.</span>": "Wir haben die Arbeit gemacht.<br>Jetzt machen wir es <span>einfacher.</span>",
@@ -1273,6 +1274,7 @@
   "Bounce, decline, auto-reply, agency handoff, existing engagement and stop request need different statuses. Any reply should pause later automation and return the decision to an owner.\n\nKeep the final sent version, reviewer, send time and outcome in QuickKOL. Automation should reduce repetitive organization without hiding who approved external communication.": "Bounce, Ablehnung, automatische Antwort, Agentur-Übergabe, bestehendes Engagement und Stopp-Anfrage benötigen unterschiedliche Status. Jede Antwort sollte die spätere Automatisierung pausieren und die Entscheidung an einen Verantwortlichen zurückgeben.\n\nBehalte die endgültig versandte Version, Prüfer, Versandzeit und Ergebnis in QuickKOL. Automatisierung sollte sich wiederholende Organisation reduzieren, ohne zu verbergen, wer externe Kommunikation genehmigt hat.",
   "Turn your next idea into your next campaign.": "Verwandle deine nächste Idee in deine nächste Kampagne.",
   "Start with a brief. Let QuickKOL help you find the right creators.": "Beginne mit einem Briefing. Lass QuickKOL dir helfen, die richtigen Creator zu finden.",
+  "Try QuickKOL": "Probiere QuickKOL aus",
   "Try QuickKOL Agent": "Probiere QuickKOL Agent aus",
   "FROM INSIGHT TO ACTION": "VON EINER EINSICHT ZUR HANDLUNG",
   "audience quality": "Zielgruppenqualität",

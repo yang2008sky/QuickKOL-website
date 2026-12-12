@@ -31,10 +31,12 @@
 .contact-submit { width: 100%; margin-top: 16px; min-height: 44px; font-size: 14px; }
 .contact-privacy { margin-top: 8px; font-size: 10px; }
 .contact-privacy a { text-decoration: underline; text-underline-offset: 3px; }
-.contact-draft { margin-top: 20px; padding: 16px; border: 1px solid rgba(38, 128, 255, .25); border-radius: 12px; background: rgba(38, 128, 255, .05); }
-.contact-draft > p { margin: 0 0 12px; font-size: 13px; line-height: 1.8; }
-.contact-draft .button { min-height: 40px; padding: 10px 14px; font-size: 12px; }
-.contact-draft small { display: block; margin-top: 12px; color: var(--muted); font-size: 11px; line-height: 1.8; overflow-wrap: anywhere; }
+.contact-status { margin-top: 20px; padding: 16px; border: 1px solid rgba(38, 128, 255, .25); border-radius: 12px; background: rgba(38, 128, 255, .05); }
+.contact-status > p { margin: 0; font-size: 13px; line-height: 1.8; }
+.contact-status small { display: block; margin-top: 10px; color: var(--muted); font-size: 11px; line-height: 1.8; overflow-wrap: anywhere; }
+.contact-status.is-error { border-color: #e5b6b6; background: #fff4f4; color: #a43b3b; }
+.contact-trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.contact-submit:disabled { opacity: .65; cursor: default; }
 .contact-shortcuts { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .contact-shortcuts > p { margin: 0; color: var(--muted); font-size: 13px; }
 .contact-shortcuts > div { display: flex; flex-wrap: wrap; gap: 28px; }

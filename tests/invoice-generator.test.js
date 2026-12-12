@@ -35,6 +35,17 @@ test('saved templates survive remount, update independently, and preserve the le
     dom.localStorage.setItem('quickkol-invoice-template', JSON.stringify(legacy));
     mount();
     assert.deepEqual([...dom.document.querySelectorAll('.invoice-action-trigger > span:nth-child(2)')].map((label) => label.textContent), ['Templates', 'QuickKOL Blue', 'Download']);
+    const metadata = '.invoice-preview-meta dl > div';
+    assert.equal(dom.document.querySelector(`${metadata}:nth-child(4) dt`).textContent, 'Due date');
+    assert.equal(dom.document.querySelector(`${metadata}:last-child dt`).textContent, 'Currency');
+    assert.equal(dom.document.querySelector(`${metadata}:last-child dd`).textContent, 'USD');
+    assert.match(dom.document.querySelector('.invoice-balance dd').textContent, /^USD\s0\.00$/);
+    const currency = dom.document.querySelector('[name="currency"]');
+    currency.value = 'EUR';
+    currency.dispatchEvent(new dom.Event('input', { bubbles: true }));
+    assert.equal(dom.document.querySelector(`${metadata}:last-child dd`).textContent, 'EUR');
+    assert.match(dom.document.querySelector('.invoice-balance dd').textContent, /^EUR\s0\.00$/);
+    assert.equal(dom.document.querySelector('.invoice-preview tbody td:last-child').textContent, '€0.00');
     open();
     assert.equal(dom.document.querySelector('[data-template-id="legacy"] strong').textContent, 'OLD');
     click('[data-template-id="legacy"]');

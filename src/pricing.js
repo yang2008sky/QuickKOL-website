@@ -38,7 +38,6 @@ export function mountPricing(initialLocale) {
     const openFaqs = [...main.querySelectorAll('details[open]')].map((item) => item.id);
     main.innerHTML = `
       <section class="pricing-hero" aria-labelledby="pricing-title">
-        <p class="eyebrow">SIMPLE PLANS. MORE POSSIBILITIES.</p>
         <h1 id="pricing-title">${copy('为下一次达人合作，<br><span>选择合适的计划</span>', 'The right plan.<br><span>Your next creator campaign.</span>')}</h1>
         <p class="pricing-description">${copy('从第一次搜索到规模化合作，让每一步增长都有合适的支持。', 'From your first search to campaigns at scale, find the support you need to grow.')}</p>
         <div class="pricing-billing-toggle" role="group" aria-label="${copy('计费周期', 'Billing frequency')}" data-billing-toggle>
@@ -221,12 +220,6 @@ export function mountPricing(initialLocale) {
       menuButton.querySelector('i').className = `ph ${open ? 'ph-x' : 'ph-list'}`;
     }
     if (event.target.closest('[data-mobile-nav] a')) closeMenus();
-    if (event.target.closest('[data-footer-tool]')) {
-      const toast = document.querySelector('[data-toast]');
-      toast.textContent = copy('即将支持', 'Coming soon');
-      toast.classList.add('is-visible');
-      window.setTimeout(() => toast.classList.remove('is-visible'), 2600);
-    }
   });
   document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeMenus(); });
   function updateScroll() {

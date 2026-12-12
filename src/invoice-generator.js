@@ -2,7 +2,7 @@ import './invoice-generator.css';
 import markup from './invoice-generator.html?raw';
 import colorMenu from './invoice-colors.html?raw';
 import downloadMenu from './invoice-download.html?raw';
-import { buildInvoiceDocument, calculateInvoice, escapeInvoiceText as escape, invoiceCurrencies, invoiceFileName, invoiceMoney } from './invoice.js';
+import { buildInvoiceDocument, calculateInvoice, escapeInvoiceText as escape, invoiceCurrencies, invoiceCurrencyCode, invoiceFileName, invoiceMoney } from './invoice.js';
 import { initI18n, loadLocale, setPageLocale, currentLocale } from './i18n.js';
 
 const templateKey = 'quickkol-invoice-template';
@@ -47,7 +47,6 @@ export function mountInvoiceGenerator(initialLocale) {
   const fileName = () => invoiceFileName(readInvoice());
   window.addEventListener('beforeprint', () => { document.title = fileName(); });
   window.addEventListener('afterprint', () => { document.title = 'Invoice Generator | QuickKOL'; });
-  const money = (value) => invoiceMoney(value, readInvoice().currency);
   let noticeTimer;
   function notify(message) {
     main.querySelector('.invoice-notice')?.remove();
@@ -64,6 +63,7 @@ export function mountInvoiceGenerator(initialLocale) {
   }
   function updatePreview() {
     const invoice = readInvoice();
+    const money = (value) => invoiceMoney(value, invoice.currency);
     const totals = calculateInvoice(invoice);
     preview.className = `invoice-preview invoice-preview-${style}`;
     preview.querySelector('h2').textContent = invoice.title || 'Invoice';
@@ -75,12 +75,13 @@ export function mountInvoiceGenerator(initialLocale) {
       preview.querySelector('.invoice-preview-heading').append(image);
     }
     preview.querySelectorAll('.invoice-preview-meta p').forEach((paragraph, index) => { paragraph.textContent = (index ? invoice.billTo : invoice.from) || '—'; });
-    preview.querySelectorAll('.invoice-preview-meta dd').forEach((definition, index) => { definition.textContent = [invoice.number, invoice.po, invoice.date, invoice.due][index] || '—'; });
+    const metadata = [invoice.number, invoice.po, invoice.date, invoice.due, invoiceCurrencyCode(invoice.currency)];
+    preview.querySelectorAll('.invoice-preview-meta dd').forEach((definition, index) => { definition.textContent = metadata[index] || '—'; });
     preview.querySelector('tbody').innerHTML = invoice.items.map((item) => `<tr><td>${escape(item.description || '—')}</td><td>${escape(item.qty || 0)}</td><td>${money(Math.max(0, Number(item.price) || 0))}</td><td>${money(Math.max(0, Number(item.qty) || 0) * Math.max(0, Number(item.price) || 0))}</td></tr>`).join('');
     preview.querySelector('.invoice-payment p').textContent = invoice.payment || '—';
     preview.querySelector('.invoice-notes p').textContent = invoice.notes || '—';
-    const rows = [['Subtotal', totals.subtotal], [`Tax (${Math.max(0, Number(invoice.tax) || 0)}%)`, totals.tax], ['Shipping', totals.shipping], ['Discount', -totals.discount], ['Total', totals.total], ...(totals.paid ? [['Amount paid', -totals.paid]] : []), ['Total amount', totals.balance]];
-    preview.querySelector('.invoice-totals').innerHTML = rows.map(([label, value], index) => `<div${index === rows.length - 1 ? ' class="invoice-balance"' : ''}><dt>${escape(label)}</dt><dd>${money(value)}</dd></div>`).join('');
+    const rows = [['Subtotal', totals.subtotal], [`Tax (${Math.max(0, Number(invoice.tax) || 0)}%)`, totals.tax], ['Shipping', totals.shipping], ['Discount', -totals.discount], ['Total', totals.total], ...(totals.paid ? [['Amount paid', -totals.paid]] : [])];
+    preview.querySelector('.invoice-totals').innerHTML = rows.map(([label, value]) => `<div><dt>${escape(label)}</dt><dd>${money(value)}</dd></div>`).join('') + `<div class="invoice-balance"><dt>Total amount</dt><dd>${invoiceMoney(totals.balance, invoice.currency, 'code')}</dd></div>`;
     lines.querySelectorAll('.invoice-remove').forEach((button) => { button.disabled = lines.children.length === 1; });
     menus[0].querySelector('.invoice-action-trigger > span:nth-child(2)').textContent = styleNames[style];
     menus[0].querySelectorAll('[role="menuitem"]').forEach((button, index) => {
@@ -306,7 +307,6 @@ export function mountInvoiceGenerator(initialLocale) {
       document.querySelector('[data-menu] i').className = `ph ${open ? 'ph-x' : 'ph-list'}`;
     }
     if (event.target.closest('[data-mobile-nav] a')) closeSiteMenus();
-    if (event.target.closest('[data-footer-tool]')) notify('Coming soon');
   });
   document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeSiteMenus(); });
   function updateScroll() {

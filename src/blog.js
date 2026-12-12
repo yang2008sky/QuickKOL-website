@@ -81,7 +81,7 @@ export async function mountBlog(initialLocale, prepared, preserveContent = false
   const sitePath = (path) => localizedPath(path, pathLocale(window.location.pathname));
   const listUrl = () => sitePath(`/blog/${window.location.search}`);
   const postUrl = (item) => sitePath(`/blog/${item.slug}/${window.location.search}`);
-  const cta = () => `<section class="blog-cta"><div><p class="blog-kicker">FROM INSIGHT TO ACTION</p><h2>${post?.cta ? escapeHtml(text(post.cta.title)) : copy('把下一个想法，变成下一次合作。', 'Turn your next idea into your next campaign.')}</h2><p>${post?.cta ? escapeHtml(text(post.cta.body)) : copy('从一份 Brief 开始，让 QuickKOL 帮你连接合适的创作者。', 'Start with a brief. Let QuickKOL help you find the right creators.')}</p></div><a class="button button-primary" href="${escapeHtml(post?.cta?.href || '/#agent-team')}">${post?.cta ? escapeHtml(text(post.cta.label)) : copy('体验 QuickKOL Agent', 'Try QuickKOL Agent')} ${arrow}</a></section>`;
+  const cta = () => `<section class="blog-cta"><div><p class="blog-kicker">FROM INSIGHT TO ACTION</p><h2>${post?.cta ? escapeHtml(text(post.cta.title)) : copy('把下一个想法，变成下一次合作。', 'Turn your next idea into your next campaign.')}</h2><p>${post?.cta ? escapeHtml(text(post.cta.body)) : copy('从一份 Brief 开始，让 QuickKOL 帮你连接合适的创作者。', 'Start with a brief. Let QuickKOL help you find the right creators.')}</p></div><a class="button button-primary" href="${escapeHtml(post?.cta?.href || '/#agent-team')}">${post?.cta ? escapeHtml(text(post.cta.label)) : copy('体验 QuickKOL', 'Try QuickKOL')} ${arrow}</a></section>`;
   const sourceAnchorTerms = {
     iab2025: { zh: ['IAB'], en: ['IAB'] },
     ftcDisclosure: { zh: ['FTC'], en: ['FTC'] },
@@ -381,8 +381,7 @@ export async function mountBlog(initialLocale, prepared, preserveContent = false
         <form class="blog-page-jump" data-blog-jump action="${sitePath(blogPagePath(1, archive?.key))}" method="get">
           ${filters}<input type="number" name="page" min="1" max="${pages}" step="1" required placeholder="${copy('页码', 'Page')}" aria-label="${copy(`页码（1 到 ${pages}）`, `Page number (1 to ${pages})`)}" />
           <button type="submit">${copy('跳转', 'Go')}</button>
-        </form>
-        ${page === 1 && pages > 7 && !activeFilters().length ? `<details class="blog-page-directory"><summary>${copy('浏览其他页码', 'Browse other pages')}</summary><div class="blog-page-buttons">${Array.from({ length: pages - 1 }, (_, index) => pageLink(index + 2, index + 2, copy(`第 ${index + 2} 页`, `Page ${index + 2}`))).join('')}</div></details>` : ''}`;
+        </form>`;
     } else {
       pagination.innerHTML = '';
     }
@@ -732,14 +731,6 @@ export async function mountBlog(initialLocale, prepared, preserveContent = false
     metadata();
   }
 
-  function notify(message) {
-    const toast = document.querySelector('[data-toast]');
-    toast.textContent = message;
-    toast.classList.add('is-visible');
-    window.clearTimeout(notify.timer);
-    notify.timer = window.setTimeout(() => toast.classList.remove('is-visible'), 3000);
-  }
-
   function updateTheme() {
     const theme = document.documentElement.dataset.theme;
     document.querySelectorAll('[data-theme-value]').forEach((button) => {
@@ -817,7 +808,6 @@ export async function mountBlog(initialLocale, prepared, preserveContent = false
     }
     const menuButton = event.target.closest('[data-menu]');
     if (menuButton) { const open = document.querySelector('[data-mobile-nav]').classList.toggle('is-open'); menuButton.setAttribute('aria-expanded', String(open)); menuButton.querySelector('i').className = open ? 'ph ph-x' : 'ph ph-list'; }
-    if (event.target.closest('[data-footer-tool]')) notify(copy('即将支持', 'Coming soon'));
   });
   document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeMenus(); });
   window.addEventListener('scroll', () => {

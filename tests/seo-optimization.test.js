@@ -88,7 +88,7 @@ test('both blog libraries link to indexable topic archives and their older artic
     const older = `${topic}page/2/`;
     await withPage(blog, (document) => {
       assert.ok(document.querySelector(`nav.blog-topics a[href="${topic}"]`), topic);
-      assert.ok(document.querySelector(`details.blog-page-directory a[href="${blog}page/20/"]`));
+      assert.equal(document.querySelector('.blog-page-directory'), null);
     });
     for (const path of [topic, older]) {
       await withPage(path, (document) => {

@@ -1,4 +1,5 @@
 {
+  "For Creators": "クリエイター向け",
   "A creator and production team making product content together": "製品コンテンツを一緒に作るクリエイターと制作チーム",
   "Rooted in the work we know": "私たちが知っている仕事に根ざして",
   "We’ve done the work.<br>Now, we’re making it <span>simpler.</span>": "私たちはその仕事をやってきました。<br>今、私たちはそれを <span>よりシンプルにしています。</span>",
@@ -1123,6 +1124,7 @@
   "Bounce, decline, auto-reply, agency handoff, existing engagement and stop request need different statuses. Any reply should pause later automation and return the decision to an owner.\n\nKeep the final sent version, reviewer, send time and outcome in QuickKOL. Automation should reduce repetitive organization without hiding who approved external communication.": "バウンス、拒否、自動返信、代理店への引き渡し、既存の関与、停止リクエストはそれぞれ異なるステータスが必要です。返信があった場合は、後続の自動化を一時停止し、意思決定をオーナーに戻すべきです。\n\n最終送信バージョン、レビュアー、送信時間、結果はQuickKOLに保存してください。自動化は外部コミュニケーションの承認者を隠すことなく、繰り返し作業を減らすべきです。",
   "Turn your next idea into your next campaign.": "次のアイデアを次のキャンペーンに変えましょう。",
   "Start with a brief. Let QuickKOL help you find the right creators.": "ブリーフから始めましょう。QuickKOLが適切なクリエイターを見つけるのを手助けします。",
+  "Try QuickKOL": "QuickKOLを試す",
   "Try QuickKOL Agent": "QuickKOLエージェントを試してみてください。",
   "FROM INSIGHT TO ACTION": "インサイトからアクションへ",
   "audience quality": "オーディエンスの質",

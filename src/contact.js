@@ -12,6 +12,10 @@ const arrow = '<i class="ph ph-arrow-right" aria-hidden="true"></i>';
 
 export function mountContact(initialLocale) {
   let locale = initialLocale;
+  let submitting = false;
+  let submissionStatus = null;
+  let requestId = crypto.randomUUID();
+  let previousPayload = '';
   const main = document.querySelector('#main');
   const copy = localizeCopy;
   main.classList.add('contact-page');
@@ -23,9 +27,23 @@ export function mountContact(initialLocale) {
   document.querySelector('.site-footer').classList.add('is-visible');
   document.querySelector('[data-start]').addEventListener('click', () => { window.location.href = 'https://app.quickkol.com/en/login'; });
 
+  function updateSubmissionState() {
+    main.querySelectorAll('form input, form textarea, form select').forEach((field) => { field.disabled = submitting; });
+    const button = main.querySelector('.contact-submit');
+    button.disabled = submitting || submissionStatus?.kind === 'success';
+    button.innerHTML = `${submitting ? copy('正在提交…', 'Submitting…') : copy('提交消息', 'Send message')} ${arrow}`;
+    const status = main.querySelector('[data-contact-status]');
+    status.hidden = !submissionStatus;
+    status.classList.toggle('is-error', submissionStatus?.kind === 'error');
+    status.querySelector('p').textContent = submissionStatus?.kind === 'success'
+      ? copy('消息已提交，QuickKOL 团队会通过邮箱回复你。', 'Your message has been submitted. The QuickKOL team will reply by email.')
+      : copy('提交暂未完成，请稍后重试，或直接写信至 support@quickkol.com。', 'Your message could not be submitted. Please retry later or email support@quickkol.com.');
+    status.querySelector('small').textContent = submissionStatus?.reference ? `${copy('提交编号', 'Reference')}: ${submissionStatus.reference}` : '';
+  }
+
   function render() {
     const form = main.querySelector('form');
-    const values = form ? Object.fromEntries(new FormData(form)) : {};
+    const values = form ? Object.fromEntries(Array.from(form.elements).filter((field) => field.name).map((field) => [field.name, field.value])) : {};
     main.innerHTML = `
       <section class="contact-hero" aria-labelledby="contact-title">
         <p class="contact-kicker">CONTACT QUICKKOL</p>
@@ -53,12 +71,12 @@ export function mountContact(initialLocale) {
               <label class="contact-message-field" for="contact-message">${copy('你的消息', 'Your message')} <span aria-hidden="true">*</span><textarea id="contact-message" name="message" rows="5" maxlength="2000" placeholder="${copy('你希望 QuickKOL 帮你做什么？或者，使用中遇到了什么问题？', 'What would you like to do with QuickKOL, or what do you need help with?')}" aria-describedby="contact-account-note" required></textarea></label>
             </div>
             <p class="contact-field-note" id="contact-account-note">${copy('使用与账单问题，可在消息中注明操作步骤、发生时间或相关订单号。', 'For account or billing questions, include the steps, timing, or relevant order number in your message.')}</p>
-            <button class="button button-primary contact-submit" type="submit">${copy('准备邮件草稿', 'Prepare email draft')} ${arrow}</button>
+            <label class="contact-trap" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+            <button class="button button-primary contact-submit" type="submit">${copy('提交消息', 'Send message')} ${arrow}</button>
             <p class="contact-privacy">${copy('了解我们如何处理你的信息：', 'Learn how we handle your information:')} <a href="/privacy.html">${copy('隐私政策', 'Privacy policy')}</a></p>
-            <div class="contact-draft" data-contact-draft hidden>
-              <p role="status">${copy('邮件草稿已准备好，尚未发送。', 'Your email draft is ready. It has not been sent yet.')}</p>
-              <a class="button button-secondary" data-contact-send>${copy('打开邮件应用发送', 'Open email app to send')} <i class="ph ph-envelope-simple" aria-hidden="true"></i></a>
-              <small>${copy('若没有打开邮件应用，也可以直接写信至', 'If your email app doesn’t open, write directly to')} ${supportEmail}${copy('。', '.')}</small>
+            <div class="contact-status" data-contact-status hidden>
+              <p role="status"></p>
+              <small></small>
             </div>
           </form>
         </div>
@@ -75,27 +93,30 @@ export function mountContact(initialLocale) {
     });
     document.title = copy('联系 QuickKOL — 产品咨询与客户支持', 'Contact QuickKOL — Product questions & customer support');
     document.querySelector('meta[name="description"]').content = copy('联系 QuickKOL 团队，咨询达人营销功能与套餐，获取账户、搜索、Campaign 工作流、订阅和积分账单的帮助。', 'Talk to QuickKOL about creator marketing features and plans, or get help with your account, search, campaign workflows, subscriptions, and credits.');
+    updateSubmissionState();
   }
 
-  main.addEventListener('submit', (event) => {
+  main.addEventListener('submit', async (event) => {
     event.preventDefault();
+    if (submitting || submissionStatus?.kind === 'success') return;
     const form = event.target;
     const values = Object.fromEntries(new FormData(form));
-    const topic = topics.find(([value]) => value === values.topic);
-    const subject = `[QuickKOL] ${copy(topic[1], topic[2])} — ${values.name.trim()}`;
-    const body = [
-      `${copy('称呼', 'Name')}: ${values.name.trim()}`,
-      `${copy('邮箱', 'Email')}: ${values.email.trim()}`,
-      `${copy('QuickKOL 注册邮箱', 'QuickKOL account email')}: ${values.accountEmail.trim() || '—'}`,
-      `${copy('公司或品牌', 'Company or brand')}: ${values.company.trim() || '—'}`,
-      `${copy('问题类型', 'Topic')}: ${copy(topic[1], topic[2])}`,
-      '', values.message.trim(),
-    ].join('\n');
-    main.querySelector('[data-contact-send]').href = `mailto:${supportEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    main.querySelector('[data-contact-draft]').hidden = false;
+    const payload = JSON.stringify({ ...values, locale });
+    if (payload !== previousPayload) { previousPayload = payload; requestId = crypto.randomUUID(); }
+    submitting = true;
+    submissionStatus = null;
+    updateSubmissionState();
+    try {
+      const response = await fetch('/api/contact', { method: 'POST', signal: AbortSignal.timeout(30000), headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...values, locale, requestId }) });
+      const result = await response.json();
+      if (!response.ok || !result.ok || typeof result.reference !== 'string') throw new Error('Contact submission failed');
+      submissionStatus = { kind: 'success', reference: result.reference };
+    } catch { submissionStatus = { kind: 'error' }; }
+    finally { submitting = false; updateSubmissionState(); }
   });
   main.addEventListener('input', (event) => {
-    main.querySelector('[data-contact-draft]').hidden = true;
+    if (!submitting) { submissionStatus = null; updateSubmissionState(); }
     if (['name', 'message'].includes(event.target.name)) {
       event.target.setCustomValidity(event.target.value.trim() ? '' : copy('请填写此项。', 'Please fill out this field.'));
     }
@@ -149,12 +170,6 @@ export function mountContact(initialLocale) {
       document.querySelector('[data-menu] i').className = `ph ${open ? 'ph-x' : 'ph-list'}`;
     }
     if (event.target.closest('[data-mobile-nav] a')) closeMenus();
-    if (event.target.closest('[data-footer-tool]')) {
-      const toast = document.querySelector('[data-toast]');
-      toast.textContent = copy('即将支持', 'Coming soon');
-      toast.classList.add('is-visible');
-      window.setTimeout(() => toast.classList.remove('is-visible'), 2600);
-    }
   });
   document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeMenus(); });
   function updateScroll() {

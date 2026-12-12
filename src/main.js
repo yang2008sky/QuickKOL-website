@@ -237,11 +237,26 @@ const blogData = isBlogPage ? await blogModule.prepareBlog(currentLanguage) : nu
 const isPricingPage = /^\/pricing\/?$/.test(pathname);
 const isAboutPage = /^\/about\/?$/.test(pathname);
 const isContactPage = /^\/contact\/?$/.test(pathname);
+const isCreatorsPage = /^\/creators\/?$/.test(pathname);
 const isFaqPage = /^\/faq\/?$/.test(pathname);
 const isCampaignCalculatorPage = /^\/tools\/influencer-campaign-cost-calculator\/?$/.test(pathname);
 const isRateCalculatorPage = /^\/tools\/creator-rate-calculator\/?$/.test(pathname);
 const isInvoiceGeneratorPage = /^\/tools\/invoice-generator\/?$/.test(pathname);
 const legalPageType = pathname === "/terms.html" ? "terms" : pathname === "/privacy.html" ? "privacy" : null;
+const toolLinks = [
+  { path: "/tools/creator-rate-calculator/", label: "合作价格计算器" },
+  { path: "/tools/influencer-campaign-cost-calculator/", label: "Campaign 预算计算器" },
+  { path: "/tools/invoice-generator/", label: "Invoice generator", englishOnly: true },
+];
+const renderToolLinks = (markCurrent = false) => toolLinks.map(({ path, label, englishOnly }) => {
+  const current = markCurrent && (pathname === path || pathname === path.slice(0, -1));
+  return `<a href="${path}"${englishOnly ? " data-i18n-ignore" : ""}${current ? ' aria-current="page"' : ""}>${label}</a>`;
+}).join("");
+const toolsMenu = `
+  <details class="tools-menu" data-tools-menu>
+    <summary>Tools ${icon("keyboard_arrow_down")}</summary>
+    <div class="tools-menu-links">${renderToolLinks(true)}</div>
+  </details>`;
 const siteMarkup = `
   <a class="skip-link" href="#main">跳到主要内容</a>
   <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
@@ -252,8 +267,8 @@ const siteMarkup = `
     </a>
     <nav class="desktop-nav" aria-label="主要导航">
       <a href="/">首页</a>
-      <a href="/#tools">Tools</a>
-      <a href="https://chromewebstore.google.com/detail/quickkol/pibnaegnljjogommepodcjdgmaobpeag" target="_blank" rel="noopener noreferrer">Chrome 扩展</a>
+      <a href="/creators/"${isCreatorsPage ? ' aria-current="page"' : ''}>达人合作</a>
+      ${toolsMenu}
       <a href="/pricing/">定价</a>
       <a href="/blog/">Blog</a>
     </nav>
@@ -276,7 +291,7 @@ const siteMarkup = `
       <button class="icon-button mobile-menu-button" type="button" data-menu aria-expanded="false" aria-label="打开菜单">${icon("menu")}</button>
     </div>
     <nav class="mobile-nav" data-mobile-nav aria-label="移动端导航">
-    <a href="/">首页</a><a href="/#tools">Tools</a><a href="https://chromewebstore.google.com/detail/quickkol/pibnaegnljjogommepodcjdgmaobpeag" target="_blank" rel="noopener noreferrer">Chrome 扩展</a><a href="/pricing/">定价</a>
+      <a href="/">首页</a><a href="/creators/"${isCreatorsPage ? ' aria-current="page"' : ''}>达人合作</a>${toolsMenu}<a href="/pricing/">定价</a>
       <a href="/blog/">Blog</a>
       <div class="mobile-language-list" role="listbox" aria-label="选择语言">${renderLanguageOptions()}</div>
     </nav>
@@ -485,10 +500,7 @@ const siteMarkup = `
       </nav>
       <nav class="footer-column" id="tools" aria-label="工具导航">
         <span>Tools</span>
-        <a href="/tools/creator-rate-calculator/">合作价格计算器</a>
-        <a href="/tools/influencer-campaign-cost-calculator/">Campaign 预算计算器</a>
-        <a href="/tools/invoice-generator/" data-i18n-ignore>Invoice generator</a>
-        <button type="button" data-footer-tool title="即将支持">达人报价查询</button>
+        ${renderToolLinks()}
       </nav>
       <nav class="footer-column" aria-label="法律导航">
         <span>法律</span>
@@ -518,7 +530,22 @@ const siteMarkup = `
 `;
 
 const preserveBlogContent = isBlogPage && !!app.querySelector('.blog-library, .blog-article-content');
-if (!preserveBlogContent) app.innerHTML = isBlogPage || isPricingPage || isAboutPage || isContactPage || isFaqPage || isRateCalculatorPage || isCampaignCalculatorPage || isInvoiceGeneratorPage || legalPageType ? siteMarkup.replace(/<main id="main">[\s\S]*?<\/main>/, '<main id="main"></main>') : siteMarkup;
+if (!preserveBlogContent) app.innerHTML = isBlogPage || isPricingPage || isAboutPage || isContactPage || isCreatorsPage || isFaqPage || isRateCalculatorPage || isCampaignCalculatorPage || isInvoiceGeneratorPage || legalPageType ? siteMarkup.replace(/<main id="main">[\s\S]*?<\/main>/, '<main id="main"></main>') : siteMarkup;
+
+document.addEventListener("click", (event) => {
+  const clickedMenu = event.target.closest("[data-tools-menu]");
+  for (const menu of document.querySelectorAll("[data-tools-menu][open]")) {
+    if (menu !== clickedMenu) menu.open = false;
+  }
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape") return;
+  const menu = event.target.closest?.("[data-tools-menu][open]");
+  if (!menu) return;
+  menu.open = false;
+  menu.querySelector("summary").focus();
+  event.stopImmediatePropagation();
+});
 
 window.addEventListener("quickkol:locale", () => {
   for (const link of document.querySelectorAll("[data-footer-ai]")) {
@@ -546,6 +573,9 @@ if (isInvoiceGeneratorPage) {
 } else if (isContactPage) {
   const { mountContact } = await import("./contact.js");
   mountContact(currentLanguage);
+} else if (isCreatorsPage) {
+  const { mountCreators } = await import("./creators.js");
+  mountCreators(currentLanguage);
 } else if (isAboutPage) {
   const { mountAbout } = await import("./about.js");
   mountAbout(currentLanguage);
@@ -955,7 +985,6 @@ document.addEventListener("click", async (event) => {
   if (event.target.closest("[data-discovery-mode]")) startCapabilityPlayback("discover");
   const footerCapability = event.target.closest("[data-footer-capability]");
   if (footerCapability) selectCapability(footerCapability.dataset.footerCapability);
-  if (event.target.closest("[data-footer-tool]")) showToast("即将支持");
   const faqTrigger = event.target.closest("[data-faq-trigger]");
   if (faqTrigger) {
     const selectedItem = faqTrigger.closest("[data-faq-item]");

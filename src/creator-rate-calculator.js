@@ -266,12 +266,6 @@ export function mountCreatorRateCalculator(initialLocale) {
       document.querySelector('[data-menu] i').className = `ph ${open ? 'ph-x' : 'ph-list'}`;
     }
     if (event.target.closest('[data-mobile-nav] a')) closeMenus();
-    if (event.target.closest('[data-footer-tool]')) {
-      const toast = document.querySelector('[data-toast]');
-      toast.textContent = copy('即将支持', 'Coming soon');
-      toast.classList.add('is-visible');
-      window.setTimeout(() => toast.classList.remove('is-visible'), 2600);
-    }
   });
   document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeMenus(); });
   function updateScroll() {

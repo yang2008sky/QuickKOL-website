@@ -20,6 +20,7 @@ function pageHtml(source, page) {
     .replace('  </head>', `${renderSeoTags(page)}\n  </head>`);
 }
 const pages = [
+  { path: 'creators', title: 'For Creators | QuickKOL', description: 'Share your creator profile with QuickCare and help brands discover you for relevant collaborations.' },
   { path: 'tools/invoice-generator', title: 'Invoice Generator | QuickKOL', description: 'Create, customize, and export professional invoices in minutes with QuickKOL’s free Invoice Generator.' },
   { path: 'tools/influencer-campaign-cost-calculator', title: 'Influencer Campaign Cost Calculator | QuickKOL', description: 'Estimate your influencer campaign budget, or plan how many creators your budget can cover. Compare creator mix, expected views and campaign CPM.' },
   { path: 'tools/creator-rate-calculator', title: 'QuickKOL — 达人合作价格计算器', description: '结合平均播放量、平台、互动率、受众质量和内容质量，估算达人的单条内容合作价格区间。' },
